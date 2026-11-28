@@ -5,12 +5,12 @@
     "Windows": {
       "app_name": "504bf18950934ee197b398f97f2b95f5",
       "asset_id": "504bf18950934ee197b398f97f2b95f5",
-      "build_version": "1.5.6",
+      "build_version": "2.2.0",
       "catalog_item_id": "cb7ad2e2438c42bb965b950d67237090",
       "label_name": "Live-Windows",
       "metadata": {
         "installationPoolId": "b717af4e6cd7465baf3ea6dc2824fa13",
-        "update_type": "PATCH"
+        "update_type": "MAJOR"
       },
       "namespace": "6f8addca2fba41539d30094249b6aa91",
       "sidecar_rev": 1
@@ -94,7 +94,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2025-12-19T14:05:32.524Z",
+    "lastModifiedDate": "2026-11-05T07:06:15.657Z",
     "mainGameItemList": [],
     "namespace": "6f8addca2fba41539d30094249b6aa91",
     "releaseInfo": [

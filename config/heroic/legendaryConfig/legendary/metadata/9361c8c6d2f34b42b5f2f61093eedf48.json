@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "9361c8c6d2f34b42b5f2f61093eedf48",
       "asset_id": "9361c8c6d2f34b42b5f2f61093eedf48",
-      "build_version": "2609.1.1.93_1",
+      "build_version": "2611.1.2.11",
       "catalog_item_id": "498ff2997ac2491a9fc7c0e95991afd8",
       "label_name": "Live-Windows",
       "metadata": {
@@ -40,6 +40,7 @@
     "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -57,7 +58,7 @@
         "entitlementType": "AUDIENCE",
         "id": "59e7e1adf9774598a96da5f20ff31e93",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -78,6 +79,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -95,7 +97,7 @@
         "entitlementType": "AUDIENCE",
         "id": "cf32093d3f444167966b7d08a82062cc",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -116,6 +118,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -133,7 +136,7 @@
         "entitlementType": "AUDIENCE",
         "id": "5fe30d97bcac4130abbed745cb9e48c0",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -154,6 +157,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -171,7 +175,7 @@
         "entitlementType": "AUDIENCE",
         "id": "7df47cc650744d12829ed9995f8a167a",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -192,6 +196,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -209,7 +214,7 @@
         "entitlementType": "AUDIENCE",
         "id": "18f04d12c558442f87193545610b9ab8",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -230,6 +235,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -247,7 +253,7 @@
         "entitlementType": "AUDIENCE",
         "id": "15c6cc9b41e242859e028b1850a649fd",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -268,6 +274,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -285,7 +292,7 @@
         "entitlementType": "AUDIENCE",
         "id": "2173e8136e374afb833169723bf7325c",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-10T00:00:18.462Z",
+        "lastModifiedDate": "2026-11-04T00:00:08.865Z",
         "mainGameItem": {
           "id": "498ff2997ac2491a9fc7c0e95991afd8",
           "namespace": "eb99ee4694474e8da0b05a8ab391825c",
@@ -306,6 +313,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -344,6 +352,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -403,6 +412,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -462,6 +472,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -521,6 +532,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -559,6 +571,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -597,6 +610,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -656,6 +670,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -715,6 +730,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -774,6 +790,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -830,6 +847,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -886,6 +904,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -942,6 +961,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -979,6 +999,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1016,6 +1037,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1053,6 +1075,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1090,6 +1113,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1127,6 +1151,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1164,6 +1189,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1201,6 +1227,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1238,6 +1265,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1275,6 +1303,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1312,6 +1341,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1349,6 +1379,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1386,6 +1417,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -1445,6 +1477,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -1504,6 +1537,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1541,6 +1575,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1578,6 +1613,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1634,6 +1670,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1690,6 +1727,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1746,6 +1784,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1783,6 +1822,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1820,6 +1860,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1857,6 +1898,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1978,6 +2020,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2015,6 +2058,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2052,6 +2096,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2089,6 +2134,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2126,6 +2172,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2163,6 +2210,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2200,6 +2248,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2256,6 +2305,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2312,6 +2362,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2349,6 +2400,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2405,6 +2457,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2442,6 +2495,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2479,6 +2533,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2516,6 +2571,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2553,6 +2609,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2590,6 +2647,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2627,6 +2685,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2664,6 +2723,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2701,6 +2761,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2738,6 +2799,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2775,6 +2837,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2812,6 +2875,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2849,6 +2913,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2886,6 +2951,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2923,6 +2989,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2960,6 +3027,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2997,6 +3065,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3053,6 +3122,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3109,6 +3179,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3146,6 +3217,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3202,6 +3274,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3239,6 +3312,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3276,6 +3350,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3311,6 +3386,158 @@
         "status": "ACTIVE",
         "title": "V2609 Crafter Pass: Jujutsu Kaisen_SeasonPassAudience",
         "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-10-14T00:00:10.322Z",
+        "description": "v2610 Event Pass: TBD_SeasonPassAudience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "81b8ced792ac4f1fb76737023e61190e",
+        "entitlementType": "AUDIENCE",
+        "id": "81b8ced792ac4f1fb76737023e61190e",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-10-14T00:00:10.322Z",
+        "mainGameItem": {
+          "id": "498ff2997ac2491a9fc7c0e95991afd8",
+          "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "498ff2997ac2491a9fc7c0e95991afd8",
+            "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "v2610 Event Pass: TBD_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-10-14T00:00:10.314Z",
+        "description": "v2610 Survivor Pass: The Villains_SeasonPassAudience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "3315625de70742d9b3d3c90068660177",
+        "entitlementType": "AUDIENCE",
+        "id": "3315625de70742d9b3d3c90068660177",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-10-14T00:00:10.314Z",
+        "mainGameItem": {
+          "id": "498ff2997ac2491a9fc7c0e95991afd8",
+          "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "498ff2997ac2491a9fc7c0e95991afd8",
+            "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "v2610 Survivor Pass: The Villains_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-10-14T00:00:10.325Z",
+        "description": "v2610_SeasonPassAudience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "ac15624fda134bf5b525a6a58115f6a1",
+        "entitlementType": "AUDIENCE",
+        "id": "ac15624fda134bf5b525a6a58115f6a1",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-10-14T00:00:10.325Z",
+        "mainGameItem": {
+          "id": "498ff2997ac2491a9fc7c0e95991afd8",
+          "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "498ff2997ac2491a9fc7c0e95991afd8",
+            "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "v2610_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-11-04T00:00:08.904Z",
+        "description": "v2611 Eveent Pass: PGC 2026_SeasonPassAudience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "a46de37cf49746af96e03a1de7648e37",
+        "entitlementType": "AUDIENCE",
+        "id": "a46de37cf49746af96e03a1de7648e37",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-04T00:00:08.904Z",
+        "mainGameItem": {
+          "id": "498ff2997ac2491a9fc7c0e95991afd8",
+          "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "498ff2997ac2491a9fc7c0e95991afd8",
+            "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "eb99ee4694474e8da0b05a8ab391825c",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "v2611 Eveent Pass: PGC 2026_SeasonPassAudience",
+        "unsearchable": false
       }
     ],
     "endOfSupport": false,
@@ -3341,7 +3568,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-09-10T00:00:19.291Z",
+    "lastModifiedDate": "2026-11-04T00:00:09.753Z",
     "mainGameItemList": [],
     "namespace": "eb99ee4694474e8da0b05a8ab391825c",
     "releaseInfo": [
@@ -3359,5 +3586,10 @@
     "title": "PUBG: BATTLEGROUNDS",
     "unsearchable": false
   },
-  "sidecar": null
+  "sidecar": {
+    "config": {
+      "deploymentId": "0766d60b6de74c5aa0d190c2608cd2c6"
+    },
+    "rev": 1
+  }
 }

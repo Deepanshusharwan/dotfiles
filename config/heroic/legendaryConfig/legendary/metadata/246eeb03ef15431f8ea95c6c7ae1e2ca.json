@@ -12,11 +12,12 @@
         "installationPoolId": "98b74100db2c476082ee1340d9f6d974"
       },
       "namespace": "99e8ecbba8a34b95839498e98fbebeeb",
-      "sidecar_rev": 0
+      "sidecar_rev": 1
     }
   },
   "base_urls": [],
   "metadata": {
+    "ageGatings": {},
     "applicationId": "",
     "categories": [
       {
@@ -38,6 +39,7 @@
     "developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -76,7 +78,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-02-11T18:13:19.768Z",
+        "lastModifiedDate": "2026-10-22T13:34:12.542Z",
         "mainGameItem": {
           "id": "47a08b0b1ff64c57be4833fe76dd9468",
           "namespace": "99e8ecbba8a34b95839498e98fbebeeb",
@@ -105,6 +107,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -143,7 +146,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-02-11T18:13:19.768Z",
+        "lastModifiedDate": "2026-10-22T13:34:12.542Z",
         "mainGameItem": {
           "id": "47a08b0b1ff64c57be4833fe76dd9468",
           "namespace": "99e8ecbba8a34b95839498e98fbebeeb",
@@ -172,6 +175,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -192,25 +196,25 @@
           {
             "alt": "Poppy Playtime Poppy Playtime: Chapter 4 Offer",
             "height": 1440,
-            "md5": "5152466684102db6a340a15cc8ad6682",
-            "size": 236606,
+            "md5": "f2021b38919f93b67ff0002ae1f03b71",
+            "size": 259989,
             "type": "DieselGameBox",
-            "uploadedDate": "2025-01-23T15:26:16.672Z",
-            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-prjc9.jpg",
+            "uploadedDate": "2026-02-11T14:14:04.010Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-11unk.jpg",
             "width": 2560
           },
           {
             "alt": "Download Poppy Playtime Poppy Playtime: Chapter 4 Offer",
             "height": 1600,
-            "md5": "eb11862e5289e65975d63389110aaccb",
-            "size": 179365,
+            "md5": "e967363c55252d05a31d75b31be00af9",
+            "size": 163372,
             "type": "DieselGameBoxTall",
-            "uploadedDate": "2025-01-23T15:26:16.632Z",
-            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-zxf3j.jpg",
+            "uploadedDate": "2026-02-11T14:14:03.774Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1st0g.jpg",
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-02-11T18:13:19.768Z",
+        "lastModifiedDate": "2026-10-28T15:45:51.944Z",
         "mainGameItem": {
           "id": "47a08b0b1ff64c57be4833fe76dd9468",
           "namespace": "99e8ecbba8a34b95839498e98fbebeeb",
@@ -239,6 +243,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "applicationId": "",
         "categories": [
           {
@@ -247,7 +252,7 @@
         ],
         "creationDate": "2025-10-09T17:09:10.103Z",
         "customAttributes": {},
-        "description": "Poppy Playtime: Chapter 5",
+        "description": "Face off against the deadly puppetmaster behind the horrifying events of Playtime Co.",
         "developer": "Mob Entertainment",
         "developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
         "endOfSupport": false,
@@ -259,25 +264,25 @@
           {
             "alt": "Poppy Playtime Poppy Playtime: Chapter 5 Offer",
             "height": 1440,
-            "md5": "686343d60599fb499c884cf831acab74",
-            "size": 3177448,
+            "md5": "0742318fdc2fb714ac527db164cea003",
+            "size": 1523302,
             "type": "DieselGameBox",
-            "uploadedDate": "2025-10-15T16:52:47.724Z",
-            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-ma7ow.png",
+            "uploadedDate": "2026-02-10T14:32:13.874Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-b0oak.jpg",
             "width": 2560
           },
           {
             "alt": "Download Poppy Playtime Poppy Playtime: Chapter 5 Offer",
             "height": 1600,
-            "md5": "40b3505c0ca12f760035e5e915b49e6d",
-            "size": 1723588,
+            "md5": "fbc8a723539c6984395af0629f65f1c3",
+            "size": 951082,
             "type": "DieselGameBoxTall",
-            "uploadedDate": "2025-10-15T16:52:46.689Z",
-            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1sabv.png",
+            "uploadedDate": "2026-02-10T14:32:13.594Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-ka639.jpg",
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-02-11T18:13:19.768Z",
+        "lastModifiedDate": "2026-10-28T15:45:51.944Z",
         "mainGameItem": {
           "id": "47a08b0b1ff64c57be4833fe76dd9468",
           "namespace": "99e8ecbba8a34b95839498e98fbebeeb",
@@ -350,5 +355,10 @@
     "title": "Poppy Playtime",
     "unsearchable": false
   },
-  "sidecar": null
+  "sidecar": {
+    "config": {
+      "deploymentId": "3a25c77cdb034ec1b49855819f489ab0"
+    },
+    "rev": 1
+  }
 }

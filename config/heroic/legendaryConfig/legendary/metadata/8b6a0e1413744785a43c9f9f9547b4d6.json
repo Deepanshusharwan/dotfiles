@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "8b6a0e1413744785a43c9f9f9547b4d6",
       "asset_id": "8b6a0e1413744785a43c9f9f9547b4d6",
-      "build_version": "aircombat_store_windows_007746f7_2026-09-07_12-30",
+      "build_version": "aircombat_windows-epic_16158ef9_2026-11-19_13-03",
       "catalog_item_id": "37bdf2283730476b89fa027acfab7491",
       "label_name": "Live-Windows",
       "metadata": {},
@@ -57,6 +57,7 @@
     "developerId": "o-mcvmu82m6mwl5ja3he6e8mwwwsslx9",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -95,6 +96,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -133,6 +135,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -171,6 +174,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -209,6 +213,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -247,6 +252,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -285,6 +291,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -323,6 +330,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -361,6 +369,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -399,6 +408,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -437,6 +447,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -475,6 +486,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -513,6 +525,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -551,6 +564,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -589,6 +603,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -627,6 +642,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -665,6 +681,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -703,6 +720,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -741,6 +759,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -779,6 +798,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -817,6 +837,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -855,6 +876,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -893,6 +915,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -931,6 +954,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -969,6 +993,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1007,6 +1032,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1045,6 +1071,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1083,6 +1110,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1091,7 +1119,7 @@
             "path": "public"
           }
         ],
-        "creationDate": "2026-08-25T20:11:16.789Z",
+        "creationDate": "2026-08-24T19:59:50.380Z",
         "description": "Metalstorm - Special Offer_ConsumableAudience",
         "developer": "Starform Inc.",
         "developerId": "o-mcvmu82m6mwl5ja3he6e8mwwwsslx9",
@@ -1100,7 +1128,7 @@
         "entitlementType": "AUDIENCE",
         "id": "d45480ffa3cf48f4aacff6eb1d587319",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-08-25T20:11:16.789Z",
+        "lastModifiedDate": "2026-11-17T16:16:06.635Z",
         "mainGameItem": {
           "id": "37bdf2283730476b89fa027acfab7491",
           "namespace": "dc09ae8f1aa445b7853b5300c2345d81",
@@ -1117,6 +1145,45 @@
         "requiresSecureAccount": false,
         "status": "ACTIVE",
         "title": "Metalstorm - Special Offer_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-11-20T00:25:56.820Z",
+        "description": "Metalstorm - Mastery_ConsumableAudience",
+        "developer": "Starform Inc.",
+        "developerId": "o-mcvmu82m6mwl5ja3he6e8mwwwsslx9",
+        "endOfSupport": false,
+        "entitlementName": "eb0e0982e7a941b58548884111dc69ea",
+        "entitlementType": "AUDIENCE",
+        "id": "eb0e0982e7a941b58548884111dc69ea",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-11-20T00:25:56.820Z",
+        "mainGameItem": {
+          "id": "37bdf2283730476b89fa027acfab7491",
+          "namespace": "dc09ae8f1aa445b7853b5300c2345d81",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "37bdf2283730476b89fa027acfab7491",
+            "namespace": "dc09ae8f1aa445b7853b5300c2345d81",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "dc09ae8f1aa445b7853b5300c2345d81",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Metalstorm - Mastery_ConsumableAudience",
         "unsearchable": false,
         "useCount": 1
       }
@@ -1149,7 +1216,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-08-25T20:11:16.925Z",
+    "lastModifiedDate": "2026-11-20T00:25:56.969Z",
     "mainGameItemList": [],
     "namespace": "dc09ae8f1aa445b7853b5300c2345d81",
     "releaseInfo": [
@@ -1166,5 +1233,10 @@
     "title": "Metalstorm",
     "unsearchable": true
   },
-  "sidecar": null
+  "sidecar": {
+    "config": {
+      "deploymentId": "a9426d68fcea410d98d420fe6e1e3ef1"
+    },
+    "rev": 1
+  }
 }

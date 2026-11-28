@@ -14492,6 +14492,2975 @@
 			"endTime": 1787934173193,
 			"startTime": 1787933351629,
 			"status": "done"
+		},
+		{
+			"params": {
+				"appName": "246eeb03ef15431f8ea95c6c7ae1e2ca",
+				"path": "/home/deepanshu/Games/Heroic",
+				"installDlcs": [],
+				"sdlList": [],
+				"installLanguage": "",
+				"runner": "legendary",
+				"platformToInstall": "Windows",
+				"gameInfo": {
+					"app_name": "246eeb03ef15431f8ea95c6c7ae1e2ca",
+					"art_cover": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-19yci.jpg",
+					"art_square": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1uhg0.jpg",
+					"cloud_save_enabled": false,
+					"developer": "Mob Entertainment",
+					"extra": {
+						"about": {
+							"description": "Poppy Playtime",
+							"shortDescription": ""
+						},
+						"reqs": [],
+						"storeUrl": "https://www.epicgames.com/store/product/poppy-playtime"
+					},
+					"dlcList": [
+						{
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "addons"
+								}
+							],
+							"creationDate": "2024-03-26T17:59:22.998Z",
+							"customAttributes": {},
+							"description": "Your one-way ticket out of the factory awaits…",
+							"developer": "Mob Entertainment",
+							"developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
+							"endOfSupport": false,
+							"entitlementName": "851af2da86b548a793ba7d4b6d958160",
+							"entitlementType": "EXECUTABLE",
+							"id": "851af2da86b548a793ba7d4b6d958160",
+							"itemType": "DURABLE",
+							"keyImages": [
+								{
+									"alt": "Poppy Playtime Poppy Playtime: Chapter 2 Offer",
+									"height": 1440,
+									"md5": "388a3493872f09ac551a2644f4ee0b48",
+									"size": 3066304,
+									"type": "DieselGameBox",
+									"uploadedDate": "2024-07-29T17:05:53.405Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1dttk.png",
+									"width": 2560
+								},
+								{
+									"alt": "Download Poppy Playtime Poppy Playtime: Chapter 2 Offer",
+									"height": 1600,
+									"md5": "d49345920cc3c6487f30eb35e9dd5fdf",
+									"size": 2447891,
+									"type": "DieselGameBoxTall",
+									"uploadedDate": "2024-07-29T17:03:51.126Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1ljem.png",
+									"width": 1200
+								}
+							],
+							"lastModifiedDate": "2026-02-11T18:13:19.768Z",
+							"mainGameItem": {
+								"id": "47a08b0b1ff64c57be4833fe76dd9468",
+								"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "47a08b0b1ff64c57be4833fe76dd9468",
+									"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+									"unsearchable": false
+								}
+							],
+							"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+							"releaseInfo": [
+								{
+									"appId": "5fc7f8ece8ad43cc91b1b9dc0aa4fe50",
+									"id": "dfd62b41f63247d391850678258cec5f",
+									"platform": [
+										"Windows"
+									]
+								}
+							],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Poppy Playtime: Chapter 2",
+							"unsearchable": false
+						},
+						{
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "addons"
+								}
+							],
+							"creationDate": "2024-03-26T18:01:11.781Z",
+							"customAttributes": {},
+							"description": "Welcome to Playcare, where dreams come true…",
+							"developer": "Mob Entertainment",
+							"developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
+							"endOfSupport": false,
+							"entitlementName": "87a72c86564f4a1383da5930bb69fdac",
+							"entitlementType": "EXECUTABLE",
+							"id": "87a72c86564f4a1383da5930bb69fdac",
+							"itemType": "DURABLE",
+							"keyImages": [
+								{
+									"alt": "Poppy Playtime Poppy Playtime: Chapter 3 Offer",
+									"height": 1440,
+									"md5": "11c3ca08109a7448832765e90550028d",
+									"size": 3824410,
+									"type": "DieselGameBox",
+									"uploadedDate": "2024-10-10T20:37:06.016Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-77la9.png",
+									"width": 2560
+								},
+								{
+									"alt": "Download Poppy Playtime Poppy Playtime: Chapter 3 Offer",
+									"height": 1600,
+									"md5": "8050d8c427e0c716cc417649ee23a179",
+									"size": 2304988,
+									"type": "DieselGameBoxTall",
+									"uploadedDate": "2024-10-10T20:37:05.523Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1tqpu.png",
+									"width": 1200
+								}
+							],
+							"lastModifiedDate": "2026-02-11T18:13:19.768Z",
+							"mainGameItem": {
+								"id": "47a08b0b1ff64c57be4833fe76dd9468",
+								"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "47a08b0b1ff64c57be4833fe76dd9468",
+									"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+									"unsearchable": false
+								}
+							],
+							"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+							"releaseInfo": [
+								{
+									"appId": "6f02bb70aaac4d2ab7e18cfc4aa546b8",
+									"id": "66321f9fbb8e4781adcbd20a07dd6533",
+									"platform": [
+										"Windows"
+									]
+								}
+							],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Poppy Playtime: Chapter 3",
+							"unsearchable": false
+						},
+						{
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "addons"
+								}
+							],
+							"creationDate": "2024-11-11T20:39:36.496Z",
+							"customAttributes": {},
+							"description": "Survival isn’t guaranteed. Fear is.",
+							"developer": "Mob Entertainment",
+							"developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
+							"endOfSupport": false,
+							"entitlementName": "2feaccef6e6c4766bc86e44e9e70f302",
+							"entitlementType": "EXECUTABLE",
+							"id": "2feaccef6e6c4766bc86e44e9e70f302",
+							"itemType": "DURABLE",
+							"keyImages": [
+								{
+									"alt": "Poppy Playtime Poppy Playtime: Chapter 4 Offer",
+									"height": 1440,
+									"md5": "5152466684102db6a340a15cc8ad6682",
+									"size": 236606,
+									"type": "DieselGameBox",
+									"uploadedDate": "2025-01-23T15:26:16.672Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-prjc9.jpg",
+									"width": 2560
+								},
+								{
+									"alt": "Download Poppy Playtime Poppy Playtime: Chapter 4 Offer",
+									"height": 1600,
+									"md5": "eb11862e5289e65975d63389110aaccb",
+									"size": 179365,
+									"type": "DieselGameBoxTall",
+									"uploadedDate": "2025-01-23T15:26:16.632Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-zxf3j.jpg",
+									"width": 1200
+								}
+							],
+							"lastModifiedDate": "2026-02-11T18:13:19.768Z",
+							"mainGameItem": {
+								"id": "47a08b0b1ff64c57be4833fe76dd9468",
+								"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "47a08b0b1ff64c57be4833fe76dd9468",
+									"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+									"unsearchable": false
+								}
+							],
+							"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+							"releaseInfo": [
+								{
+									"appId": "8f5ca543007c482dbfe9976876c35c3a",
+									"id": "cc1ea3156d4f4ccabb15c5292856660c",
+									"platform": [
+										"Windows"
+									]
+								}
+							],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Poppy Playtime: Chapter 4",
+							"unsearchable": false
+						},
+						{
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "addons"
+								}
+							],
+							"creationDate": "2025-10-09T17:09:10.103Z",
+							"customAttributes": {},
+							"description": "Poppy Playtime: Chapter 5",
+							"developer": "Mob Entertainment",
+							"developerId": "o-yh7uc5sj8zhx8xcezu48l32b4dj7n4",
+							"endOfSupport": false,
+							"entitlementName": "dbfc6991175d483dae546a7e92387502",
+							"entitlementType": "EXECUTABLE",
+							"id": "dbfc6991175d483dae546a7e92387502",
+							"itemType": "DURABLE",
+							"keyImages": [
+								{
+									"alt": "Poppy Playtime Poppy Playtime: Chapter 5 Offer",
+									"height": 1440,
+									"md5": "686343d60599fb499c884cf831acab74",
+									"size": 3177448,
+									"type": "DieselGameBox",
+									"uploadedDate": "2025-10-15T16:52:47.724Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-ma7ow.png",
+									"width": 2560
+								},
+								{
+									"alt": "Download Poppy Playtime Poppy Playtime: Chapter 5 Offer",
+									"height": 1600,
+									"md5": "40b3505c0ca12f760035e5e915b49e6d",
+									"size": 1723588,
+									"type": "DieselGameBoxTall",
+									"uploadedDate": "2025-10-15T16:52:46.689Z",
+									"url": "https://cdn1.epicgames.com/spt-assets/465c0f6c95d04b1c86b280b4925fee2d/poppy-playtime-1sabv.png",
+									"width": 1200
+								}
+							],
+							"lastModifiedDate": "2026-02-11T18:13:19.768Z",
+							"mainGameItem": {
+								"id": "47a08b0b1ff64c57be4833fe76dd9468",
+								"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "47a08b0b1ff64c57be4833fe76dd9468",
+									"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+									"unsearchable": false
+								}
+							],
+							"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+							"releaseInfo": [
+								{
+									"appId": "0014a97b9ca6457191a9f7cbd31e6d6d",
+									"id": "7ff988e70df14463bbd177af043c401f",
+									"platform": [
+										"Windows"
+									]
+								}
+							],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Poppy Playtime: Chapter 5",
+							"unsearchable": false
+						}
+					],
+					"folder_name": "PoppyPlaytimeChapterOne",
+					"install": {
+						"install_size": "0",
+						"is_dlc": false
+					},
+					"is_installed": false,
+					"namespace": "99e8ecbba8a34b95839498e98fbebeeb",
+					"is_mac_native": false,
+					"save_folder": "",
+					"title": "Poppy Playtime",
+					"canRunOffline": false,
+					"isEAManaged": false,
+					"is_linux_native": false,
+					"runner": "legendary",
+					"store_url": "https://www.epicgames.com/store/product/poppy-playtime"
+				},
+				"size": "2.95 GiB"
+			},
+			"type": "install",
+			"addToQueueTime": 1791302691461,
+			"endTime": 1791302721876,
+			"startTime": 1791302691497,
+			"status": "abort"
+		},
+		{
+			"params": {
+				"appName": "86ae9acccf8443e18fca6950e0181288",
+				"path": "/home/deepanshu/Games/Heroic",
+				"installDlcs": [],
+				"sdlList": [],
+				"installLanguage": "",
+				"runner": "legendary",
+				"platformToInstall": "Windows",
+				"gameInfo": {
+					"app_name": "86ae9acccf8443e18fca6950e0181288",
+					"art_cover": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-sotnn.jpg",
+					"art_square": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-unb7u.jpg",
+					"cloud_save_enabled": false,
+					"developer": "COGNOSPHERE PTE. LTD.",
+					"extra": {
+						"about": {
+							"description": "Honkai: Star Rail is a HoYoverse space fantasy RPG.\nHop aboard the Astral Express and experience the galaxy's infinite wonders filled with adventure and thrills.",
+							"shortDescription": ""
+						},
+						"reqs": [],
+						"storeUrl": "https://www.epicgames.com/store/product/honkai-star-rail"
+					},
+					"dlcList": [
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:43:09.681Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×60 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "7022dd6751774f09bb801fb055008a68",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "7022dd6751774f09bb801fb055008a68",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×60 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:43:34.271Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×300 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "b7f1769c07c2479ba9f23860b645cb86",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "b7f1769c07c2479ba9f23860b645cb86",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×300 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:44:00.423Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Express Supply Pass audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "a577f5fad49d42fa89cdcd9f525cbf73",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "a577f5fad49d42fa89cdcd9f525cbf73",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Express Supply Pass audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:45:03.256Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "The Nameless Glory audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "3127e8d125cc41c0a95657c0f7d7f7d0",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "3127e8d125cc41c0a95657c0f7d7f7d0",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.156Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "The Nameless Glory audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:45:29.850Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Honor Badge audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "290f4aa6fb7c495dbf30e235a85cf655",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "290f4aa6fb7c495dbf30e235a85cf655",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.170Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Honor Badge audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:45:43.654Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×980 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "a94946fc2c7a496eac9c40d043fde561",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "a94946fc2c7a496eac9c40d043fde561",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×980 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:45:57.770Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "The Nameless Medal audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "895b8b8d0e35426bb51b676004a9f159",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "895b8b8d0e35426bb51b676004a9f159",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.199Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "The Nameless Medal audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:46:16.168Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×1980 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "6b9705d7d7cc40729547ad0b89394518",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "6b9705d7d7cc40729547ad0b89394518",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×1980 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:47:01.846Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×3280 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "6d45c503d62544c8bedbc70ad7211baa",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "6d45c503d62544c8bedbc70ad7211baa",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×3280 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:47:20.113Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Oneiric Shard ×6480 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "d99a5aa0c74747f8bf473b8f8c638a14",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "d99a5aa0c74747f8bf473b8f8c638a14",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-11-04T22:00:21.627Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Oneiric Shard ×6480 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:47:44.811Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×60 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "02bdb82577ce4719b0ea156042c4bf37",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "02bdb82577ce4719b0ea156042c4bf37",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.260Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×60 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:48:00.835Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×300 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "c3a7b8e70baf4b929d0911c217cddf23",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "c3a7b8e70baf4b929d0911c217cddf23",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.274Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×300 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:48:14.743Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Express Supply Pass audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "e1cdbcc90fe94ca99cdb6cfd43a50fb3",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "e1cdbcc90fe94ca99cdb6cfd43a50fb3",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.288Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Express Supply Pass audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:48:35.147Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_The Nameless Glory audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "da0cbaf5afcc4c29ba8da64e559731aa",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "da0cbaf5afcc4c29ba8da64e559731aa",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.304Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_The Nameless Glory audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:48:50.258Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Honor Badge audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "334516b8ce2b47d5a6742725d0a99b0b",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "334516b8ce2b47d5a6742725d0a99b0b",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.318Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Honor Badge audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:49:07.022Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×980 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "a1d8d01005f247fc9549f7afa9466df6",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "a1d8d01005f247fc9549f7afa9466df6",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.332Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×980 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:49:22.916Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_The Nameless Medal audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "9e1069060fba4f119db0de10da5e5fe1",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "9e1069060fba4f119db0de10da5e5fe1",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.347Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_The Nameless Medal audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "audience"
+								}
+							],
+							"creationDate": "2023-07-18T18:49:39.036Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×1980 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "d15a3b7f84274f29b1c7b880f439181e",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "d15a3b7f84274f29b1c7b880f439181e",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T19:10:28.807Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"releaseInfo": [],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×1980 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:49:54.777Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×3280 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "02d230fe0f5e4feda2dc184b6cef4e70",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "02d230fe0f5e4feda2dc184b6cef4e70",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.378Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×3280 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2023-07-18T18:50:16.454Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "test_Oneiric Shard ×6480 audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "079e87d1b2f041738ea5e5ccff3ed813",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "079e87d1b2f041738ea5e5ccff3ed813",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.392Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "test_Oneiric Shard ×6480 audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2024-04-18T18:35:45.749Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "Honkai: Star Rail Epic Mega Sales event bundle audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "23cc4089d7074303b8718296607d52d1",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "23cc4089d7074303b8718296607d52d1",
+							"itemType": "DURABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.468Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"releaseInfo": [],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Honkai: Star Rail Epic Mega Sales event bundle audience",
+							"unsearchable": true
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-01-20T03:34:04.283Z",
+							"description": "Special Ticket Pack_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "0f8a8a3a56f34cb3924a3e244c373a30",
+							"entitlementType": "AUDIENCE",
+							"id": "0f8a8a3a56f34cb3924a3e244c373a30",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-03-21T11:19:25.447Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Special Ticket Pack_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-03-20T07:23:00.725Z",
+							"description": "\"Trailblaze Assistance\" Pack_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "82ba6603104f449595e7ac94b1a99c6a",
+							"entitlementType": "AUDIENCE",
+							"id": "82ba6603104f449595e7ac94b1a99c6a",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-03-20T07:23:00.725Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "\"Trailblaze Assistance\" Pack_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-24T02:02:04.396Z",
+							"description": "Star Rail Pass ×10_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "d58289ad95934ecca89f213b69dddb05",
+							"entitlementType": "AUDIENCE",
+							"id": "d58289ad95934ecca89f213b69dddb05",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-24T02:02:04.396Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Star Rail Pass ×10_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-24T02:02:04.395Z",
+							"description": "Star Rail Pass ×1_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "11f78c456a6c44ed8c2f8d6cdccfbc41",
+							"entitlementType": "AUDIENCE",
+							"id": "11f78c456a6c44ed8c2f8d6cdccfbc41",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-24T02:02:04.395Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Star Rail Pass ×1_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-24T02:02:04.394Z",
+							"description": "Star Rail Special Pass ×1_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "0d5d71fde1ab442484dc0a168cdc7d53",
+							"entitlementType": "AUDIENCE",
+							"id": "0d5d71fde1ab442484dc0a168cdc7d53",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-24T02:02:04.394Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Star Rail Special Pass ×1_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-24T02:02:04.396Z",
+							"description": "Star Rail Special Pass ×10_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "d5ea738eadd543258037a0223397cd1e",
+							"entitlementType": "AUDIENCE",
+							"id": "d5ea738eadd543258037a0223397cd1e",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-24T02:02:04.396Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Star Rail Special Pass ×10_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-06-16T06:17:08.519Z",
+							"description": "Trailblaze Assistance Pack 3.4_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "4b2cd00724734cbe822f03bc9ab6cedc",
+							"entitlementType": "AUDIENCE",
+							"id": "4b2cd00724734cbe822f03bc9ab6cedc",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-06-16T06:17:08.519Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Trailblaze Assistance Pack 3.4_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-06-16T06:17:08.518Z",
+							"description": "Special Ticket Pack 3.4_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "0b5896d6c1814eb0848bdd16dc61cd9b",
+							"entitlementType": "AUDIENCE",
+							"id": "0b5896d6c1814eb0848bdd16dc61cd9b",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-06-16T06:17:08.518Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Special Ticket Pack 3.4_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-21T08:35:52.461Z",
+							"description": "Speical Ticket Gift Box 3.4_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "8acbc59499854c59a829fa314fc653c4",
+							"entitlementType": "AUDIENCE",
+							"id": "8acbc59499854c59a829fa314fc653c4",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-02-13T01:58:03.984Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Speical Ticket Gift Box 3.4_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-10-22T06:29:59.576Z",
+							"description": "Trailblaze Assistance Pack_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "1c6f9c1346f94340a32b73eacd254cab",
+							"entitlementType": "AUDIENCE",
+							"id": "1c6f9c1346f94340a32b73eacd254cab",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-10-22T06:29:59.576Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Trailblaze Assistance Pack_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-10-22T06:29:59.578Z",
+							"description": "Special Ticket Pack_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "e120a69952014df39c32b6d12c18ce09",
+							"entitlementType": "AUDIENCE",
+							"id": "e120a69952014df39c32b6d12c18ce09",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-10-22T06:29:59.578Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Special Ticket Pack_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-12-01T08:38:55.334Z",
+							"description": "4.0 Main Character Headgear_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "4be9ec97b6d04596915a7eb8f62c5715",
+							"entitlementType": "AUDIENCE",
+							"id": "4be9ec97b6d04596915a7eb8f62c5715",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-02-06T11:13:18.886Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "4.0 Main Character Headgear_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-12-10T05:58:24.863Z",
+							"description": "rpgglbskintier4_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "1821f204b83749e4a12c3117fc54ed80",
+							"entitlementType": "AUDIENCE",
+							"id": "1821f204b83749e4a12c3117fc54ed80",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-02-06T11:13:18.886Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbskintier4_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-02-13T01:58:04.008Z",
+							"description": "Special Pass Exclusive Giftbox_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "b4cfec97603a41da9402677f36beff77",
+							"entitlementType": "AUDIENCE",
+							"id": "b4cfec97603a41da9402677f36beff77",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-02-13T01:58:04.008Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Special Pass Exclusive Giftbox_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-04-09T08:53:54.898Z",
+							"description": "rpgglbreturn1tierusd599_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "15afd695de9b45da99d54c6037ec8741",
+							"entitlementType": "AUDIENCE",
+							"id": "15afd695de9b45da99d54c6037ec8741",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-04-09T08:53:54.898Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbreturn1tierusd599_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-04-09T08:53:54.901Z",
+							"description": "rpgglbyear4tierusd029_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "3533048b2c10422cafbd2e1d45771646",
+							"entitlementType": "AUDIENCE",
+							"id": "3533048b2c10422cafbd2e1d45771646",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-04-09T08:53:54.901Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbyear4tierusd029_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-07-20T06:22:05.408Z",
+							"description": "rpgglbcattickettier3_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "55030764db924b6aaf2b1925bc9069d2",
+							"entitlementType": "AUDIENCE",
+							"id": "55030764db924b6aaf2b1925bc9069d2",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-09-22T09:43:46.392Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbcattickettier3_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-07-20T06:22:17.717Z",
+							"description": "rpgglbcattickettier15_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "1785333048704b6abca04351b49d8235",
+							"entitlementType": "AUDIENCE",
+							"id": "1785333048704b6abca04351b49d8235",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-09-22T09:43:46.392Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbcattickettier15_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2026-10-22T02:18:05.216Z",
+							"description": "rpgglbskintickettierusd169_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "b9603b2485844504a1a3bf4395f4821b",
+							"entitlementType": "AUDIENCE",
+							"id": "b9603b2485844504a1a3bf4395f4821b",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2026-10-22T02:18:05.216Z",
+							"mainGameItem": {
+								"id": "101391ece6024e069a7cb8cf22104399",
+								"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "101391ece6024e069a7cb8cf22104399",
+									"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+									"unsearchable": false
+								}
+							],
+							"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "rpgglbskintickettierusd169_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						}
+					],
+					"folder_name": "HonkaiStarRail",
+					"install": {
+						"install_size": "0",
+						"is_dlc": false
+					},
+					"is_installed": false,
+					"namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+					"is_mac_native": false,
+					"save_folder": "",
+					"title": "Honkai: Star Rail",
+					"canRunOffline": false,
+					"isEAManaged": false,
+					"is_linux_native": false,
+					"runner": "legendary",
+					"store_url": "https://www.epicgames.com/store/product/honkai-star-rail"
+				},
+				"size": "219.22 MiB"
+			},
+			"type": "install",
+			"addToQueueTime": 1795880385720,
+			"endTime": 1795880437568,
+			"startTime": 1795880385740,
+			"status": "done"
+		},
+		{
+			"params": {
+				"appName": "41869934302e4b8cafac2d3c0e7c293d",
+				"path": "/home/deepanshu/Games/Heroic",
+				"installDlcs": [],
+				"sdlList": [],
+				"installLanguage": "",
+				"runner": "legendary",
+				"platformToInstall": "Windows",
+				"gameInfo": {
+					"app_name": "41869934302e4b8cafac2d3c0e7c293d",
+					"art_cover": "https://cdn1.epicgames.com/spt-assets/99dc46c68ea14324964a856d18dcac5b/genshin-impact-y8r0c.jpg",
+					"art_square": "https://cdn1.epicgames.com/spt-assets/99dc46c68ea14324964a856d18dcac5b/genshin-impact-1bso7.jpg",
+					"cloud_save_enabled": false,
+					"developer": "COGNOSPHERE PTE. LTD.",
+					"extra": {
+						"about": {
+							"description": "Embark on a journey across Teyvat to find your lost sibling and seek answers from The Seven — the gods of each element. Explore this wondrous world, join forces with a diverse range of characters, and unravel the countless mysteries that Teyvat holds...",
+							"shortDescription": ""
+						},
+						"reqs": [],
+						"storeUrl": "https://www.epicgames.com/store/product/genshin-impact"
+					},
+					"dlcList": [
+						{
+							"ageGatings": {},
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2021-07-15T20:18:31.037Z",
+							"customAttributes": {
+								"SupportedPlatforms": {
+									"type": "STRING",
+									"value": "Windows"
+								}
+							},
+							"description": "DLC11 Audience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "468a3a89128640faa443c80628ac680b",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "468a3a89128640faa443c80628ac680b",
+							"itemType": "CONSUMABLE",
+							"keyImages": [],
+							"lastModifiedDate": "2024-07-26T09:09:46.199Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"releaseInfo": [],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "DLC11 Audience",
+							"unsearchable": true,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "addons"
+								}
+							],
+							"creationDate": "2024-04-18T18:18:35.537Z",
+							"customAttributes": {
+								"CanRunOffline": {
+									"type": "STRING",
+									"value": "true"
+								}
+							},
+							"description": "Genshin Impact MEGA Sale Bundle",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "ef2cb524c64a425c9e7758cd5c9f185d",
+							"entitlementType": "EXECUTABLE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "ef2cb524c64a425c9e7758cd5c9f185d",
+							"itemType": "DURABLE",
+							"lastModifiedDate": "2024-07-26T09:09:48.453Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"releaseInfo": [],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Genshin Impact MEGA Sale Bundle",
+							"unsearchable": true
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-08T03:01:01.293Z",
+							"description": "Acquaint Fate ×1_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "7a2f1ccc4b32432a96cf579c3cbcf67f",
+							"entitlementType": "AUDIENCE",
+							"id": "7a2f1ccc4b32432a96cf579c3cbcf67f",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-08T03:01:01.293Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Acquaint Fate ×1_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-08T03:01:01.294Z",
+							"description": "Intertwined Fate ×1_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "e1d5311dc0b54c9fb0881ee40bf8de4f",
+							"entitlementType": "AUDIENCE",
+							"id": "e1d5311dc0b54c9fb0881ee40bf8de4f",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-08T03:01:01.294Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Intertwined Fate ×1_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-08T03:01:01.292Z",
+							"description": "Intertwined Fate ×10_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "42b198be1e0941c5aa98af79f2e0885a",
+							"entitlementType": "AUDIENCE",
+							"id": "42b198be1e0941c5aa98af79f2e0885a",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-08T03:01:01.292Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Intertwined Fate ×10_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-04-08T03:01:01.291Z",
+							"description": "Acquaint Fate ×10_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "27351744292642ed970641ade2a3b440",
+							"entitlementType": "AUDIENCE",
+							"id": "27351744292642ed970641ade2a3b440",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-04-08T03:01:01.291Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Acquaint Fate ×10_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"applicationId": "",
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-07-08T03:02:29.608Z",
+							"customAttributes": {},
+							"description": "Gnostic Hymn_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "036f9732b9f545fb9fe18da345574a0c",
+							"entitlementType": "AUDIENCE",
+							"eulaIds": [
+								"egstore"
+							],
+							"id": "036f9732b9f545fb9fe18da345574a0c",
+							"itemType": "CONSUMABLE",
+							"keyImages": [],
+							"lastModifiedDate": "2025-07-29T21:51:29.145Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"releaseInfo": [],
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Gnostic Hymn_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.904Z",
+							"description": "Arcane Keystones ×1,600_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "10a2c4e3b57e4d8ea887557fde631c8e",
+							"entitlementType": "AUDIENCE",
+							"id": "10a2c4e3b57e4d8ea887557fde631c8e",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.904Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Arcane Keystones ×1,600_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.912Z",
+							"description": "980 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "9980c34561eb46ce9bf413f7e9dc084e",
+							"entitlementType": "AUDIENCE",
+							"id": "9980c34561eb46ce9bf413f7e9dc084e",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.912Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "980 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.901Z",
+							"description": "Epic of the Realms_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "068c97ddc3304b5d8acbfec4e3aad895",
+							"entitlementType": "AUDIENCE",
+							"id": "068c97ddc3304b5d8acbfec4e3aad895",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.901Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Epic of the Realms_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.909Z",
+							"description": "60 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "36beae3819d74fe996c7220e682f3ffb",
+							"entitlementType": "AUDIENCE",
+							"id": "36beae3819d74fe996c7220e682f3ffb",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.909Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "60 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.917Z",
+							"description": "1,980 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "a26614a082824331a14e63a8020c0e93",
+							"entitlementType": "AUDIENCE",
+							"id": "a26614a082824331a14e63a8020c0e93",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.917Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "1,980 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.918Z",
+							"description": "3,280 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "f2339aadc1104d668a5381bb4d31dec0",
+							"entitlementType": "AUDIENCE",
+							"id": "f2339aadc1104d668a5381bb4d31dec0",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.918Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "3,280 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.910Z",
+							"description": "300 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "8f5d5b8f4ae24f67b17d5dd902c85b23",
+							"entitlementType": "AUDIENCE",
+							"id": "8f5d5b8f4ae24f67b17d5dd902c85b23",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.910Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "300 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.906Z",
+							"description": "6,480 Chronal Nexus_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "13b5296d69a04ddca8b5598fb75df7dc",
+							"entitlementType": "AUDIENCE",
+							"id": "13b5296d69a04ddca8b5598fb75df7dc",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.906Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "6,480 Chronal Nexus_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.914Z",
+							"description": "Gnostic Chorus — Special Offer_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "9a85ddabb13d46e3b4db0fa7761a9214",
+							"entitlementType": "AUDIENCE",
+							"id": "9a85ddabb13d46e3b4db0fa7761a9214",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.914Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Gnostic Chorus — Special Offer_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:04.915Z",
+							"description": "Arcane Keystones ×160_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "a10e6ee3d6434b62b89cfa3fb369af77",
+							"entitlementType": "AUDIENCE",
+							"id": "a10e6ee3d6434b62b89cfa3fb369af77",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:04.915Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Arcane Keystones ×160_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:05.801Z",
+							"description": "Chronicles of the Realms_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "36f8d5d5a40b4ff68b01ae3627c49fc6",
+							"entitlementType": "AUDIENCE",
+							"id": "36f8d5d5a40b4ff68b01ae3627c49fc6",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:05.801Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Chronicles of the Realms_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:05.799Z",
+							"description": "Gnostic Hymn — Special Offer_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "3069edab615749969b923467daa8fd24",
+							"entitlementType": "AUDIENCE",
+							"id": "3069edab615749969b923467daa8fd24",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:05.799Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Gnostic Hymn — Special Offer_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						},
+						{
+							"ageGatings": {},
+							"categories": [
+								{
+									"path": "audience"
+								},
+								{
+									"path": "public"
+								}
+							],
+							"creationDate": "2025-09-25T08:36:05.803Z",
+							"description": "Chronicle Recompilation_ConsumableAudience",
+							"developer": "COGNOSPHERE PTE. LTD.",
+							"developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+							"endOfSupport": false,
+							"entitlementName": "69f6ad57d94640de9b4bc1f42fdaf689",
+							"entitlementType": "AUDIENCE",
+							"id": "69f6ad57d94640de9b4bc1f42fdaf689",
+							"itemType": "CONSUMABLE",
+							"lastModifiedDate": "2025-09-25T08:36:05.803Z",
+							"mainGameItem": {
+								"id": "7d690c122fde4c60bed85405f343ad10",
+								"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+								"unsearchable": false
+							},
+							"mainGameItemList": [
+								{
+									"id": "7d690c122fde4c60bed85405f343ad10",
+									"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+									"unsearchable": false
+								}
+							],
+							"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+							"requiresSecureAccount": false,
+							"status": "ACTIVE",
+							"title": "Chronicle Recompilation_ConsumableAudience",
+							"unsearchable": false,
+							"useCount": 1
+						}
+					],
+					"folder_name": "GenshinImpact",
+					"install": {
+						"install_size": "0",
+						"is_dlc": false
+					},
+					"is_installed": false,
+					"namespace": "879b0d8776ab46a59a129983ba78f0ce",
+					"is_mac_native": false,
+					"save_folder": "",
+					"title": "Genshin Impact",
+					"canRunOffline": true,
+					"isEAManaged": false,
+					"is_linux_native": false,
+					"runner": "legendary",
+					"store_url": "https://www.epicgames.com/store/product/genshin-impact"
+				},
+				"size": "217.72 MiB"
+			},
+			"type": "install",
+			"addToQueueTime": 1795880512189,
+			"endTime": 1795880585998,
+			"startTime": 1795880512215,
+			"status": "done"
 		}
 	],
 	"queue": []

@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "a7d28f0e0935490b9d6f92dda1a7a75b",
       "asset_id": "a7d28f0e0935490b9d6f92dda1a7a75b",
-      "build_version": "62419_2026-09-13-16-45-25",
+      "build_version": "65319_2026-11-24-13-57-12",
       "catalog_item_id": "d53f8dc5825748849ca0890279c3dad7",
       "label_name": "Live-Windows",
       "metadata": {
@@ -44,6 +44,7 @@
     "developerId": "o-gu4vm2ewcmjpsfj73h5az9j6y8pwej",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -82,6 +83,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -120,6 +122,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -158,6 +161,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -196,6 +200,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -234,6 +239,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -272,6 +278,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -310,6 +317,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -348,6 +356,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -386,6 +395,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -424,6 +434,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -462,6 +473,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -500,6 +512,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -538,6 +551,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -594,6 +608,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -632,6 +647,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -698,7 +714,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-07-27T03:43:30.694Z",
+    "lastModifiedDate": "2026-11-20T04:42:00.464Z",
     "mainGameItemList": [],
     "namespace": "4806012311744989a5f96d97a42f7829",
     "releaseInfo": [
@@ -715,5 +731,10 @@
     "title": "Where Winds Meet",
     "unsearchable": false
   },
-  "sidecar": null
+  "sidecar": {
+    "config": {
+      "deploymentId": "993c236d056541fd84a0ac41f616662a"
+    },
+    "rev": 1
+  }
 }

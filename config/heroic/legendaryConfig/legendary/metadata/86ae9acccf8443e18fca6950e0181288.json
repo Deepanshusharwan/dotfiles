@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "86ae9acccf8443e18fca6950e0181288",
       "asset_id": "86ae9acccf8443e18fca6950e0181288",
-      "build_version": "4.5.0",
+      "build_version": "4.7.0",
       "catalog_item_id": "101391ece6024e069a7cb8cf22104399",
       "label_name": "Live-Windows",
       "metadata": {
@@ -15,7 +15,11 @@
       "sidecar_rev": 1
     }
   },
-  "base_urls": [],
+  "base_urls": [
+    "https://egdownload.fastly-edge.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default",
+    "https://epicgames-download1.akamaized.net/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default",
+    "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default"
+  ],
   "metadata": {
     "ageGatings": {},
     "applicationId": "fghi4567LtKxgSPxsV3jJoX8A4QNO30H",
@@ -59,6 +63,7 @@
     "developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -106,6 +111,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -153,6 +159,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -200,6 +207,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -247,6 +255,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -294,6 +303,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -341,6 +351,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -388,6 +399,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -435,6 +447,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -482,6 +495,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -529,6 +543,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -576,6 +591,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -623,6 +639,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -670,6 +687,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -717,6 +735,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -764,6 +783,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -811,6 +831,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -905,6 +926,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -952,6 +974,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1048,6 +1071,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1086,6 +1110,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1124,6 +1149,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1162,6 +1188,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1200,6 +1227,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1238,6 +1266,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1276,6 +1305,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1314,6 +1344,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1352,6 +1383,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1390,6 +1422,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1428,6 +1461,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1466,6 +1500,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1504,6 +1539,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1542,6 +1578,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1580,6 +1617,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1618,6 +1656,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1656,6 +1695,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1664,7 +1704,7 @@
             "path": "public"
           }
         ],
-        "creationDate": "2026-09-14T07:28:52.788Z",
+        "creationDate": "2026-07-20T06:22:05.408Z",
         "description": "rpgglbcattickettier3_ConsumableAudience",
         "developer": "COGNOSPHERE PTE. LTD.",
         "developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
@@ -1673,7 +1713,7 @@
         "entitlementType": "AUDIENCE",
         "id": "55030764db924b6aaf2b1925bc9069d2",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-14T07:28:52.788Z",
+        "lastModifiedDate": "2026-09-22T09:43:46.392Z",
         "mainGameItem": {
           "id": "101391ece6024e069a7cb8cf22104399",
           "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
@@ -1694,6 +1734,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1702,7 +1743,7 @@
             "path": "public"
           }
         ],
-        "creationDate": "2026-09-14T07:28:52.786Z",
+        "creationDate": "2026-07-20T06:22:17.717Z",
         "description": "rpgglbcattickettier15_ConsumableAudience",
         "developer": "COGNOSPHERE PTE. LTD.",
         "developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
@@ -1711,7 +1752,7 @@
         "entitlementType": "AUDIENCE",
         "id": "1785333048704b6abca04351b49d8235",
         "itemType": "CONSUMABLE",
-        "lastModifiedDate": "2026-09-14T07:28:52.786Z",
+        "lastModifiedDate": "2026-09-22T09:43:46.392Z",
         "mainGameItem": {
           "id": "101391ece6024e069a7cb8cf22104399",
           "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
@@ -1730,6 +1771,45 @@
         "title": "rpgglbcattickettier15_ConsumableAudience",
         "unsearchable": false,
         "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-10-22T02:18:05.216Z",
+        "description": "rpgglbskintickettierusd169_ConsumableAudience",
+        "developer": "COGNOSPHERE PTE. LTD.",
+        "developerId": "o-wlaqew5gv79ufa3slnqhhsqbpjdvnb",
+        "endOfSupport": false,
+        "entitlementName": "b9603b2485844504a1a3bf4395f4821b",
+        "entitlementType": "AUDIENCE",
+        "id": "b9603b2485844504a1a3bf4395f4821b",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-10-22T02:18:05.216Z",
+        "mainGameItem": {
+          "id": "101391ece6024e069a7cb8cf22104399",
+          "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "101391ece6024e069a7cb8cf22104399",
+            "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "rpgglbskintickettierusd169_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
       }
     ],
     "endOfSupport": false,
@@ -1744,25 +1824,25 @@
       {
         "alt": "Honkai Star Rail Offer",
         "height": 1440,
-        "md5": "160a84d28e8e87cff7841b563dcc6b62",
-        "size": 1480529,
+        "md5": "2658b70f16224b2a7cbec734916c45ef",
+        "size": 1118572,
         "type": "DieselGameBox",
-        "uploadedDate": "2026-08-17T07:36:37.621Z",
-        "url": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-wa2qa.jpg",
+        "uploadedDate": "2026-11-26T15:05:03.174Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-sotnn.jpg",
         "width": 2560
       },
       {
         "alt": "Download Honkai Star Rail Offer",
         "height": 1600,
-        "md5": "37c4472bd9c822c8274e6eed54adadf5",
-        "size": 431891,
+        "md5": "fe1b92be363615aab06cd8d2aacd0e33",
+        "size": 361443,
         "type": "DieselGameBoxTall",
-        "uploadedDate": "2026-08-17T07:36:48.812Z",
-        "url": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-149qk.jpg",
+        "uploadedDate": "2026-09-21T06:09:17.998Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/6f3979ff608f42e286c83507a69b27f5/honkai-star-rail-unb7u.jpg",
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-09-14T07:28:52.998Z",
+    "lastModifiedDate": "2026-11-27T07:45:02.680Z",
     "mainGameItemList": [],
     "namespace": "a2dcbb9e34204bda9da8415f97b3f4ea",
     "releaseInfo": [
@@ -1779,5 +1859,10 @@
     "title": "Honkai: Star Rail",
     "unsearchable": true
   },
-  "sidecar": null
+  "sidecar": {
+    "config": {
+      "deploymentId": "972749e4c951406aaf5fd8552910b8af"
+    },
+    "rev": 1
+  }
 }

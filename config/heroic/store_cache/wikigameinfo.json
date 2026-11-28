@@ -42,13 +42,19 @@
 		"Tom Clancy’s Rainbow Six Siege": "Thu Apr 30 2026 23:17:13 GMT+0530 (India Standard Time)",
 		"Rocket League": "Mon May 04 2026 01:02:09 GMT+0530 (India Standard Time)",
 		"Fall Guys": "Wed May 13 2026 23:12:14 GMT+0530 (India Standard Time)",
-		"Neverwinter": "Sun May 17 2026 17:19:02 GMT+0530 (India Standard Time)",
 		"need for speed most wanted": "Sun May 17 2026 17:19:55 GMT+0530 (India Standard Time)",
 		"Hone": "Sun May 17 2026 17:53:53 GMT+0530 (India Standard Time)",
 		"silksong": "Wed Jun 10 2026 20:23:53 GMT+0530 (India Standard Time)",
 		"Lethal Company": "Wed Aug 05 2026 11:16:24 GMT+0530 (India Standard Time)",
 		"Targeted - 10 Days": "Fri Aug 28 2026 21:36:43 GMT+0530 (India Standard Time)",
-		"Breathedge": "Fri Aug 28 2026 22:39:44 GMT+0530 (India Standard Time)"
+		"Breathedge": "Fri Aug 28 2026 22:39:44 GMT+0530 (India Standard Time)",
+		"Poppy Playtime": "Tue Oct 06 2026 21:34:41 GMT+0530 (India Standard Time)",
+		"Neverwinter": "Tue Oct 06 2026 21:35:29 GMT+0530 (India Standard Time)",
+		"skate": {
+			"": "Sat Nov 28 2026 20:43:25 GMT+0530 (India Standard Time)"
+		},
+		"Honkai Star Rail": "Sat Nov 28 2026 21:09:32 GMT+0530 (India Standard Time)",
+		"Genshin Impact": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)"
 	},
 	"Tom Clancy’s Rainbow Six Siege": {
 		"pcgamingwiki": null,
@@ -87,19 +93,6 @@
 			"steamDeckCatagory": 2
 		},
 		"umuId": null
-	},
-	"Neverwinter": {
-		"pcgamingwiki": null,
-		"applegamingwiki": null,
-		"howlongtobeat": null,
-		"gamesdb": {
-			"steamID": "109600"
-		},
-		"steamInfo": {
-			"compatibilityLevel": "gold",
-			"steamDeckCatagory": 2
-		},
-		"umuId": "umu-109600"
 	},
 	"need for speed most wanted": {
 		"pcgamingwiki": null,
@@ -166,5 +159,60 @@
 			"steamDeckCatagory": 1
 		},
 		"umuId": "umu-738520"
+	},
+	"Poppy Playtime": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": ""
+		},
+		"steamInfo": null,
+		"umuId": null
+	},
+	"Neverwinter": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": "109600"
+		},
+		"steamInfo": {
+			"compatibilityLevel": "gold",
+			"steamDeckCatagory": 2
+		},
+		"umuId": "umu-109600"
+	},
+	"skate": {
+		"": {
+			"pcgamingwiki": null,
+			"applegamingwiki": null,
+			"howlongtobeat": null,
+			"gamesdb": {
+				"steamID": ""
+			},
+			"steamInfo": null,
+			"umuId": null
+		}
+	},
+	"Honkai Star Rail": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": ""
+		},
+		"steamInfo": null,
+		"umuId": null
+	},
+	"Genshin Impact": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": ""
+		},
+		"steamInfo": null,
+		"umuId": "umu-7d690c122fde4c60bed85405f343ad10"
 	}
 }

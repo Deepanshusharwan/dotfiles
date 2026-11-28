@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "aa7093efba5b4760ad413c01fbdd0fae",
       "asset_id": "aa7093efba5b4760ad413c01fbdd0fae",
-      "build_version": "52.1.2a",
+      "build_version": "53.5.3a_rebuild",
       "catalog_item_id": "0073e920c0ca49bc8da9cde44836ebe1",
       "label_name": "Live-Windows",
       "metadata": {
@@ -17,6 +17,7 @@
   },
   "base_urls": [],
   "metadata": {
+    "ageGatings": {},
     "applicationId": "",
     "categories": [
       {
@@ -38,6 +39,7 @@
     "developerId": "o-p55z3hey6z3yqmg4f475wbbcznxvxh",
     "dlcItemList": [
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -76,6 +78,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -114,6 +117,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -152,6 +156,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -190,6 +195,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -228,6 +234,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -266,6 +273,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -304,6 +312,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -342,6 +351,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -380,6 +390,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -418,6 +429,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -456,6 +468,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -494,6 +507,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -532,6 +546,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -570,6 +585,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -608,6 +624,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -646,6 +663,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -684,6 +702,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -722,6 +741,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -760,6 +780,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -798,6 +819,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -836,6 +858,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -874,6 +897,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -912,6 +936,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -950,6 +975,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -988,6 +1014,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1026,6 +1053,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1064,6 +1092,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1102,6 +1131,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1140,6 +1170,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1178,6 +1209,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1216,6 +1248,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1254,6 +1287,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1292,6 +1326,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1330,6 +1365,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1368,6 +1404,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1406,6 +1443,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1444,6 +1482,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1482,6 +1521,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1520,6 +1560,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1558,6 +1599,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1596,6 +1638,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1652,6 +1695,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1690,6 +1734,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1728,6 +1773,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1766,6 +1812,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1804,6 +1851,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1842,6 +1890,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1880,6 +1929,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1918,6 +1968,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1956,6 +2007,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -1994,6 +2046,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2032,6 +2085,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2070,6 +2124,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2108,6 +2163,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2146,6 +2202,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2184,6 +2241,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2222,6 +2280,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2260,6 +2319,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2298,6 +2358,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2336,6 +2397,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2374,6 +2436,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2410,7 +2473,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2025-10-01T07:35:11.366Z",
+        "lastModifiedDate": "2026-10-19T09:58:24.389Z",
         "mainGameItem": {
           "id": "0073e920c0ca49bc8da9cde44836ebe1",
           "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
@@ -2430,6 +2493,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2466,7 +2530,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-05-26T10:55:34.622Z",
+        "lastModifiedDate": "2026-10-19T09:58:24.389Z",
         "mainGameItem": {
           "id": "0073e920c0ca49bc8da9cde44836ebe1",
           "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
@@ -2486,6 +2550,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2522,7 +2587,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2025-10-01T07:35:11.366Z",
+        "lastModifiedDate": "2026-10-19T09:58:24.389Z",
         "mainGameItem": {
           "id": "0073e920c0ca49bc8da9cde44836ebe1",
           "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
@@ -2542,6 +2607,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2578,7 +2644,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2025-10-01T07:35:11.366Z",
+        "lastModifiedDate": "2026-10-19T09:58:24.389Z",
         "mainGameItem": {
           "id": "0073e920c0ca49bc8da9cde44836ebe1",
           "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
@@ -2598,6 +2664,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2634,7 +2701,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2025-10-01T07:35:11.366Z",
+        "lastModifiedDate": "2026-10-19T09:58:24.389Z",
         "mainGameItem": {
           "id": "0073e920c0ca49bc8da9cde44836ebe1",
           "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
@@ -2654,6 +2721,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2692,6 +2760,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2730,6 +2799,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2768,6 +2838,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2806,6 +2877,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2844,6 +2916,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2882,6 +2955,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2920,6 +2994,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2958,6 +3033,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -2996,6 +3072,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3034,6 +3111,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3072,6 +3150,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3110,6 +3189,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3148,6 +3228,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3186,6 +3267,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3224,6 +3306,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3262,6 +3345,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3300,6 +3384,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3338,6 +3423,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3376,6 +3462,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3414,6 +3501,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3452,6 +3540,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3490,6 +3579,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3528,6 +3618,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3566,6 +3657,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3604,6 +3696,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3642,6 +3735,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3680,6 +3774,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3718,6 +3813,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3774,6 +3870,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3812,6 +3909,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3850,6 +3948,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3888,6 +3987,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3926,6 +4026,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -3964,6 +4065,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4002,6 +4104,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4040,6 +4143,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4078,6 +4182,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4116,6 +4221,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4154,6 +4260,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4192,6 +4299,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -4246,6 +4354,45 @@
         "status": "ACTIVE",
         "title": "Asphalt Legends -- Decal Pack",
         "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-10-13T09:54:50.155Z",
+        "description": "Fast Track_ConsumableAudience",
+        "developer": "Gameloft SE",
+        "developerId": "o-p55z3hey6z3yqmg4f475wbbcznxvxh",
+        "endOfSupport": false,
+        "entitlementName": "1cd2a6630571416bb5846f43cc17f8cb",
+        "entitlementType": "AUDIENCE",
+        "id": "1cd2a6630571416bb5846f43cc17f8cb",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-10-13T09:54:50.155Z",
+        "mainGameItem": {
+          "id": "0073e920c0ca49bc8da9cde44836ebe1",
+          "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0073e920c0ca49bc8da9cde44836ebe1",
+            "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Fast Track_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
       }
     ],
     "endOfSupport": false,
@@ -4275,7 +4422,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-05-14T15:00:11.581Z",
+    "lastModifiedDate": "2026-10-13T09:54:50.325Z",
     "mainGameItemList": [],
     "namespace": "9159cceaae3e48bc9a5ec237d7a4f388",
     "releaseInfo": [

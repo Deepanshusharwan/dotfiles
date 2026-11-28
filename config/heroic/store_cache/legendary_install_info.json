@@ -4,10 +4,13 @@
 		"602eb4abc8764c87b7f2607a1ef8c18e": "Sun May 03 2026 23:35:58 GMT+0530 (India Standard Time)",
 		"Sugar": "Mon May 04 2026 01:03:15 GMT+0530 (India Standard Time)",
 		"0a2d9f6403244d12969e11da6713137b": "Wed May 13 2026 23:12:19 GMT+0530 (India Standard Time)",
-		"87be9bd6707748888bce1f79b025c5dd": "Sun May 17 2026 17:19:06 GMT+0530 (India Standard Time)",
 		"504bf18950934ee197b398f97f2b95f5": "Sun May 17 2026 17:54:03 GMT+0530 (India Standard Time)",
 		"a3f73f8dcd81421eb2eacce130aa0ca7": "Fri Aug 28 2026 21:36:47 GMT+0530 (India Standard Time)",
-		"0a20ccd3f1b3464da750a4dbf8c80d7c": "Fri Aug 28 2026 21:38:13 GMT+0530 (India Standard Time)"
+		"0a20ccd3f1b3464da750a4dbf8c80d7c": "Fri Aug 28 2026 21:38:13 GMT+0530 (India Standard Time)",
+		"246eeb03ef15431f8ea95c6c7ae1e2ca": "Tue Oct 06 2026 21:34:47 GMT+0530 (India Standard Time)",
+		"87be9bd6707748888bce1f79b025c5dd": "Tue Oct 06 2026 21:35:33 GMT+0530 (India Standard Time)",
+		"86ae9acccf8443e18fca6950e0181288": "Sat Nov 28 2026 21:09:36 GMT+0530 (India Standard Time)",
+		"41869934302e4b8cafac2d3c0e7c293d": "Sat Nov 28 2026 21:10:29 GMT+0530 (India Standard Time)"
 	},
 	"Fortnite": {
 		"game": {
@@ -872,48 +875,6 @@
 			"use_signed_urls": false
 		}
 	},
-	"87be9bd6707748888bce1f79b025c5dd": {
-		"game": {
-			"app_name": "87be9bd6707748888bce1f79b025c5dd",
-			"title": "Neverwinter",
-			"version": "CL_2023_07_14_17_29",
-			"platform_versions": {
-				"Windows": "CL_2023_07_14_17_29"
-			},
-			"cloud_saves_supported": false,
-			"cloud_save_folder": null,
-			"cloud_save_folder_mac": null,
-			"is_dlc": false,
-			"external_activation": null,
-			"launch_options": [],
-			"command_line": null,
-			"owned_dlc": []
-		},
-		"install": null,
-		"manifest": {
-			"size": 23654,
-			"type": "binary",
-			"version": 17,
-			"feature_level": 17,
-			"app_name": "87be9bd6707748888bce1f79b025c5dd",
-			"launch_exe": "Neverwinter.exe",
-			"launch_command": "-launchedfrom Epic",
-			"build_version": "CL_2023_07_14_17_29",
-			"build_id": "9D8kcU0_8viuBoRR9ElQCTvaFfA",
-			"prerequisites": null,
-			"uninstaller": null,
-			"install_tags": [
-				""
-			],
-			"num_files": 21,
-			"num_chunks": 424,
-			"disk_size": 443182085,
-			"download_size": 216170769,
-			"tag_disk_size": [],
-			"tag_download_size": [],
-			"use_signed_urls": false
-		}
-	},
 	"504bf18950934ee197b398f97f2b95f5": {
 		"game": {
 			"app_name": "504bf18950934ee197b398f97f2b95f5",
@@ -1045,6 +1006,174 @@
 			"num_chunks": 11286,
 			"disk_size": 11963473485,
 			"download_size": 7621051170,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"246eeb03ef15431f8ea95c6c7ae1e2ca": {
+		"game": {
+			"app_name": "246eeb03ef15431f8ea95c6c7ae1e2ca",
+			"title": "Poppy Playtime",
+			"version": "2.1",
+			"platform_versions": {
+				"Windows": "2.1"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 217233,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "246eeb03ef15431f8ea95c6c7ae1e2ca",
+			"launch_exe": "PlaytimeLauncher.exe",
+			"launch_command": "",
+			"build_version": "2.1",
+			"build_id": "qbFWpNvL1UeUYFhKkRWeGQ",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 81,
+			"num_chunks": 3212,
+			"disk_size": 3426562052,
+			"download_size": 3164372844,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"87be9bd6707748888bce1f79b025c5dd": {
+		"game": {
+			"app_name": "87be9bd6707748888bce1f79b025c5dd",
+			"title": "Neverwinter",
+			"version": "CL_2023_07_14_17_29",
+			"platform_versions": {
+				"Windows": "CL_2023_07_14_17_29"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 23654,
+			"type": "binary",
+			"version": 17,
+			"feature_level": 17,
+			"app_name": "87be9bd6707748888bce1f79b025c5dd",
+			"launch_exe": "Neverwinter.exe",
+			"launch_command": "-launchedfrom Epic",
+			"build_version": "CL_2023_07_14_17_29",
+			"build_id": "9D8kcU0_8viuBoRR9ElQCTvaFfA",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 21,
+			"num_chunks": 424,
+			"disk_size": 443182085,
+			"download_size": 216170769,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"86ae9acccf8443e18fca6950e0181288": {
+		"game": {
+			"app_name": "86ae9acccf8443e18fca6950e0181288",
+			"title": "Honkai: Star Rail",
+			"version": "4.7.0",
+			"platform_versions": {
+				"Windows": "4.7.0"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 34603,
+			"type": "binary",
+			"version": 17,
+			"feature_level": 17,
+			"app_name": "86ae9acccf8443e18fca6950e0181288",
+			"launch_exe": "launcher_epic.exe",
+			"launch_command": "{enable_pay:true}",
+			"build_version": "4.7.0",
+			"build_id": "OSyaV6oM-n1CxWEWCm0cHYaiC-c",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 131,
+			"num_chunks": 455,
+			"disk_size": 499698974,
+			"download_size": 229865245,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"41869934302e4b8cafac2d3c0e7c293d": {
+		"game": {
+			"app_name": "41869934302e4b8cafac2d3c0e7c293d",
+			"title": "Genshin Impact",
+			"version": "129",
+			"platform_versions": {
+				"Windows": "129"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 42406,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "41869934302e4b8cafac2d3c0e7c293d",
+			"launch_exe": "launcher_epic.exe",
+			"launch_command": "",
+			"build_version": "129",
+			"build_id": "OToK_YYp7kOHmlPkcqTxKA",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 131,
+			"num_chunks": 459,
+			"disk_size": 507766470,
+			"download_size": 228294769,
 			"tag_disk_size": [],
 			"tag_download_size": [],
 			"use_signed_urls": false

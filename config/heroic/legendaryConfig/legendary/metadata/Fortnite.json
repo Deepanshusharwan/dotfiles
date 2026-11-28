@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "Fortnite",
       "asset_id": "Fortnite",
-      "build_version": "++Fortnite+Release-42.20-CL-58011042-Windows",
+      "build_version": "++Fortnite+Release-43.11-CL-60803671-Windows",
       "catalog_item_id": "4fe75bbc5a674f4f9b356b5c90567da5",
       "label_name": "Live-Windows",
       "metadata": {
@@ -99,10 +99,10 @@
         "ageControl": 12,
         "descriptor": "",
         "descriptorIds": [],
-        "element": "Users Interact,In-App Purchases",
+        "element": "Users Interact,In-Game Purchases (Includes Random Items)",
         "elementIds": [
           11,
-          22
+          23
         ],
         "gameRating": "PARENTAL GUIDANCE RECOMMENDED",
         "isIARC": false,
@@ -120,7 +120,7 @@
           458,
           975
         ],
-        "element": "Chats,In-Game-K\u00e4ufe",
+        "element": "Chats,K\u00e4ufe im Spiel",
         "elementIds": [
           11,
           21
@@ -152,7 +152,7 @@
       },
       "AllowUriCmdArgsSanitized": {
         "type": "STRING",
-        "value": "^-IslandOverride=(\\d{4}-\\d{4}-\\d{4}|\\w{1,50})$|^-src=\\d{1,4}$|^-pl=[A-Za-z0-9]{1,10}$|^-v=[A-Za-z0-9]{1,10}$"
+        "value": "^-IslandOverride=(\\d{4}-\\d{4}-\\d{4}|\\w{1,50})$|^-src=\\d{1,4}$|^-pl=[A-Za-z0-9]{1,10}$|^-v=[A-Za-z0-9]{1,10}$|^-VkFork=[A-Za-z0-9_-]{1,64}$|^-VkResolutionId=[A-Za-z0-9_-]{1,64}$"
       },
       "AppAccessType": {
         "type": "STRING",
@@ -298,31 +298,37 @@
             "descriptor": "General,Online Interactivity,In-Game Purchases",
             "descriptorIds": [
               196,
-              198,
+              181,
               964
             ],
+            "element": "",
             "elementIds": [],
             "gameRating": "General",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ACB_G_192_192x192-7b943fb85a42a888515791340eff2366",
             "ratingSystem": "ACB",
+            "ratingSystemDescription": "Australian Classification Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/AUS-G_530x530-8de1de50350653f6bf4b2a55fbc1fa05",
             "title": "General"
           },
           "CERO": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "\u5168\u5e74\u9f62\u5bfe\u8c61",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/cero_a_208x256-0a7bc37aeba34b1c641c1f3812fcf7d1",
             "ratingSystem": "CERO",
+            "ratingSystemDescription": "Computer Entertainment Rating Organization",
             "title": "\u5168\u5e74\u9f62\u5bfe\u8c61"
           },
           "ClassInd": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
             "element": "Usu\u00e1rios Interagem,Compras on-line (Inclui itens aleat\u00f3rios)",
             "elementIds": [
@@ -332,13 +338,15 @@
             "gameRating": "Livre",
             "isIARC": false,
             "isTrad": true,
-            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ClassInd_L_192_192x192-aa1269028601dc012f85035c1d7d7051",
+            "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ClassInd_L_272_272x272-b21f38edc08d48f8805f674a7aae6136",
             "ratingSystem": "ClassInd",
+            "ratingSystemDescription": "Classifica\u00e7\u00e3o Indicativa",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/CLASSIND-L_530x530-c5b29e0ece4d40ec2f4ebea341c60e23",
             "title": "Livre"
           },
           "ESRB": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
             "element": "Users Interact,In-Game Purchases",
             "elementIds": [
@@ -350,34 +358,42 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ESRB_E_192_192x192-d19524ed4facfee97d7372b6e5cd51f8",
             "ratingSystem": "ESRB",
+            "ratingSystemDescription": "Entertainment Software Rating Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ESRB-EN-E_354x530-77d61f8b877ae9687a4a40985a5f0105",
             "title": "Everyone"
           },
           "GRAC": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "\uc804\uccb4\uc774\uc6a9\uac00",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/GRAC_All_192_192x192-0973b9b3768114fdfa4d864efd697ae2",
             "ratingSystem": "GRAC",
+            "ratingSystemDescription": "Game Rating and Administration Committee",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/GRAC-ALL_396x530-56fd85544364d3eab30fe93ed24e9394",
             "title": "\uc804\uccb4\uc774\uc6a9\uac00"
           },
           "OFLC": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "G",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/oflc_g_256x256-764f8356f86a1b98da62bda28b8d2792",
             "ratingSystem": "OFLC",
+            "ratingSystemDescription": "Office of Film and Literature Classification",
             "title": "G"
           },
           "PEGI": {
             "ageControl": 3,
+            "descriptor": "",
             "descriptorIds": [],
             "element": "In-Game Purchases",
             "elementIds": [
@@ -388,13 +404,15 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
             "ratingSystem": "PEGI",
+            "ratingSystemDescription": "Pan European Game Information",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
             "title": "PEGI 3"
           },
           "USK": {
             "ageControl": 12,
+            "descriptor": "",
             "descriptorIds": [],
-            "element": "In-Game-K\u00e4ufe,Chats",
+            "element": "K\u00e4ufe im Spiel,Chats",
             "elementIds": [
               21,
               11
@@ -404,6 +422,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/USK_12_192_192x192-656fa1e0a9c59f9495ee94c58ffbebf5",
             "ratingSystem": "USK",
+            "ratingSystemDescription": "Unterhaltungssoftware Selbstkontrolle",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/USK-12_530x530-dc467955d1aaff843843ee070d83c596",
             "title": "USK ab 12"
           }
@@ -560,9 +579,11 @@
           },
           "ESRB": {
             "ageControl": 13,
-            "descriptor": "Lyrics",
+            "descriptor": "Lyrics,Suggestive Themes,Animated Blood",
             "descriptorIds": [
-              217
+              217,
+              29,
+              2
             ],
             "element": "Users Interact,In-Game Purchases",
             "elementIds": [
@@ -630,7 +651,7 @@
             "ageControl": 12,
             "descriptor": "",
             "descriptorIds": [],
-            "element": "In-Game-K\u00e4ufe,Chats",
+            "element": "K\u00e4ufe im Spiel,Chats",
             "elementIds": [
               21,
               11
@@ -709,7 +730,7 @@
             "width": 1200
           }
         ],
-        "lastModifiedDate": "2026-07-30T08:01:01.051Z",
+        "lastModifiedDate": "2026-10-15T15:00:50.802Z",
         "mainGameItem": {
           "id": "4fe75bbc5a674f4f9b356b5c90567da5",
           "namespace": "fn",
@@ -748,27 +769,32 @@
             "descriptor": "Mild Violence,Online Interactivity,In-Game Purchases",
             "descriptorIds": [
               140,
-              198,
+              181,
               964
             ],
+            "element": "",
             "elementIds": [],
             "gameRating": "Parental guidance",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ACB_PG_192_192x192-e0cb71e555d104463b8cb6ace89895d9",
             "ratingSystem": "ACB",
+            "ratingSystemDescription": "Australian Classification Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/AUS-PG_530x530-b3b0143b27b1e3837cca000e7d5f2912",
             "title": "Parental guidance"
           },
           "CERO": {
             "ageControl": 0,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "\u5168\u5e74\u9f62\u5bfe\u8c61",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/cero_a_208x256-0a7bc37aeba34b1c641c1f3812fcf7d1",
             "ratingSystem": "CERO",
+            "ratingSystemDescription": "Computer Entertainment Rating Organization",
             "title": "\u5168\u5e74\u9f62\u5bfe\u8c61"
           },
           "ClassInd": {
@@ -785,8 +811,9 @@
             "gameRating": "10 anos",
             "isIARC": false,
             "isTrad": true,
-            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ClassInd_10_192_192x192-a212678a1fe969ab23f35930abfb75c1",
+            "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ClassInd_10_272_272x272-9df249cbc5a84d65b3865e7587fe144c",
             "ratingSystem": "ClassInd",
+            "ratingSystemDescription": "Classifica\u00e7\u00e3o Indicativa",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/CLASSIND-10_530x530-2e90e467e1a24e63b4fd4804ca9e7931",
             "title": "10 anos"
           },
@@ -806,6 +833,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ESRB_E10_192_192x192-a046506419451571f45dad71361cf56d",
             "ratingSystem": "ESRB",
+            "ratingSystemDescription": "Entertainment Software Rating Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ESRB-EN-E10_354x530-75085475e398dc8aa8b84fa7040f6119",
             "title": "Everyone 10+"
           },
@@ -815,24 +843,29 @@
             "descriptorIds": [
               440
             ],
+            "element": "",
             "elementIds": [],
             "gameRating": "12\uc138\uc774\uc6a9\uac00",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/GRAC_12_192_192x192-2873c81e2512ccd4d3fb02a00458ab19",
             "ratingSystem": "GRAC",
+            "ratingSystemDescription": "Game Rating and Administration Committee",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/GRAC-12_397x530-84396e7355c346dd8875a2f9afdfce89",
             "title": "12\uc138\uc774\uc6a9\uac00"
           },
           "OFLC": {
             "ageControl": 8,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "PG",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/oflc_pg_256x256-ba3755202c132b84708dadf34e17b930",
             "ratingSystem": "OFLC",
+            "ratingSystemDescription": "Office of Film and Literature Classification",
             "title": "PG"
           },
           "PEGI": {
@@ -842,24 +875,29 @@
               51,
               895
             ],
+            "element": "",
             "elementIds": [],
             "gameRating": "PEGI 7",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_7_192_192x192-30e2e712d0682dad01add90a6ccbed5b",
             "ratingSystem": "PEGI",
+            "ratingSystemDescription": "Pan European Game Information",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-7_435x530-9439a136999d3dd762c7a61c3b8c7683",
             "title": "PEGI 7"
           },
           "USK": {
             "ageControl": 12,
+            "descriptor": "",
             "descriptorIds": [],
+            "element": "",
             "elementIds": [],
             "gameRating": "USK ab 12",
             "isIARC": false,
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/USK_12_192_192x192-656fa1e0a9c59f9495ee94c58ffbebf5",
             "ratingSystem": "USK",
+            "ratingSystemDescription": "Unterhaltungssoftware Selbstkontrolle",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/USK-12_530x530-dc467955d1aaff843843ee070d83c596",
             "title": "USK ab 12"
           }
@@ -1098,24 +1136,24 @@
         "keyImages": [
           {
             "height": 1600,
-            "md5": "1cc8f4d407be96d434fe56294a755408",
-            "size": 631000,
+            "md5": "d00ae618dd0976c481f57db74eae1569",
+            "size": 497012,
             "type": "DieselGameBoxTall",
-            "uploadedDate": "2026-07-29T19:34:23.981Z",
-            "url": "https://cdn1.epicgames.com/item/fn/EN_FNBR_Reload_41-30_Ropesmile_EGS_Launcher_Blade_1200x1600_1200x1600-e00a298062754bfd89ad0b9478258bcd",
+            "uploadedDate": "2026-10-22T01:43:09.177Z",
+            "url": "https://cdn1.epicgames.com/item/fn/EN_FNBR_42-30_Reload_NitemareIsland_EGS_Launcher_Blade_1200x1600_1200x1600-e2398f75f2fb475dbbe4b4a227c2d18e",
             "width": 1200
           },
           {
             "height": 1440,
-            "md5": "5272bd921482c15a84230701f0ac9152",
-            "size": 808110,
+            "md5": "43c3618e13457d9309eb0ce7bc346d3f",
+            "size": 993418,
             "type": "DieselGameBox",
-            "uploadedDate": "2026-07-29T19:34:27.867Z",
-            "url": "https://cdn1.epicgames.com/item/fn/EN_FNBR_Reload_41-30_Ropesmile_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-9fede3e68fa84499996dfb10f9b015c0",
+            "uploadedDate": "2026-10-22T01:43:13.743Z",
+            "url": "https://cdn1.epicgames.com/item/fn/EN_FNBR_42-30_Reload_NitemareIsland_Logo_EGS_Launcher_PDPCarousel_2560x1440_2560x1440-7c50d316546c414eb2bb3ffbd75bc83b",
             "width": 2560
           }
         ],
-        "lastModifiedDate": "2026-07-30T08:01:00.728Z",
+        "lastModifiedDate": "2026-10-22T01:43:18.915Z",
         "mainGameItem": {
           "id": "4fe75bbc5a674f4f9b356b5c90567da5",
           "namespace": "fn",
@@ -1338,6 +1376,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ACB_PG_192_192x192-e0cb71e555d104463b8cb6ace89895d9",
             "ratingSystem": "ACB",
+            "ratingSystemDescription": "Australian Classification Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/AUS-PG_530x530-b3b0143b27b1e3837cca000e7d5f2912",
             "title": "Parental guidance"
           },
@@ -1352,8 +1391,9 @@
             "gameRating": "Livre",
             "isIARC": false,
             "isTrad": true,
-            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ClassInd_L_192_192x192-aa1269028601dc012f85035c1d7d7051",
+            "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ClassInd_L_272_272x272-b21f38edc08d48f8805f674a7aae6136",
             "ratingSystem": "ClassInd",
+            "ratingSystemDescription": "Classifica\u00e7\u00e3o Indicativa",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/CLASSIND-L_530x530-c5b29e0ece4d40ec2f4ebea341c60e23",
             "title": "Livre"
           },
@@ -1371,6 +1411,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ESRB_E10_192_192x192-a046506419451571f45dad71361cf56d",
             "ratingSystem": "ESRB",
+            "ratingSystemDescription": "Entertainment Software Rating Board",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ESRB-EN-E10_354x530-75085475e398dc8aa8b84fa7040f6119",
             "title": "Everyone 10+"
           },
@@ -1387,11 +1428,13 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/GRAC_All_192_192x192-0973b9b3768114fdfa4d864efd697ae2",
             "ratingSystem": "GRAC",
+            "ratingSystemDescription": "Game Rating and Administration Committee",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/GRAC-ALL_396x530-56fd85544364d3eab30fe93ed24e9394",
             "title": "\uc804\uccb4\uc774\uc6a9\uac00"
           },
           "OFLC": {
             "ageControl": 8,
+            "descriptor": "",
             "descriptorIds": [],
             "element": "",
             "elementIds": [],
@@ -1400,6 +1443,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/oflc_pg_256x256-ba3755202c132b84708dadf34e17b930",
             "ratingSystem": "OFLC",
+            "ratingSystemDescription": "Office of Film and Literature Classification",
             "title": "PG"
           },
           "PEGI": {
@@ -1416,6 +1460,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
             "ratingSystem": "PEGI",
+            "ratingSystemDescription": "Pan European Game Information",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
             "title": "PEGI 3"
           },
@@ -1430,6 +1475,7 @@
             "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/USK_6_192_192x192-0e4126fd64745c56a34d5abfb0586390",
             "ratingSystem": "USK",
+            "ratingSystemDescription": "Unterhaltungssoftware Selbstkontrolle",
             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/USK-6_530x530-4607360a9f3e1b1b06f334db4aefe16d",
             "title": "USK ab 6"
           }
@@ -1535,7 +1581,7 @@
             "elementIds": [],
             "gameRating": "Mature",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ACB_M_192_192x192-b702f1ebcbc6daa7458356527d4bba16",
             "ratingSystem": "ACB",
             "ratingSystemDescription": "Australian Classification Board",
@@ -1546,13 +1592,13 @@
             "ageControl": 15,
             "descriptor": "\u66b4\u529b",
             "descriptorIds": [
-              583
+              -10583
             ],
             "element": "",
             "elementIds": [],
             "gameRating": "15\u6b73\u4ee5\u4e0a\u5bfe\u8c61",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/cero_c_208x256-7f584efa1d7598aa018ac6b52f5f9df3",
             "ratingSystem": "CERO",
             "ratingSystemDescription": "Computer Entertainment Rating Organization",
@@ -1566,7 +1612,7 @@
             "elementIds": [],
             "gameRating": "12 anos",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/ClassInd_12_272_272x272-8d50e21d94aa492292a7db4c5f8f5eb1",
             "ratingSystem": "ClassInd",
             "ratingSystemDescription": "Classifica\u00e7\u00e3o Indicativa",
@@ -1575,10 +1621,11 @@
           },
           "ESRB": {
             "ageControl": 13,
-            "descriptor": "Violence,Suggestive Themes",
+            "descriptor": "Violence,Suggestive Themes,Animated Blood",
             "descriptorIds": [
               34,
-              29
+              29,
+              2
             ],
             "element": "Users Interact,In-Game Purchases",
             "elementIds": [
@@ -1587,7 +1634,7 @@
             ],
             "gameRating": "Teen",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/ESRB_T_192_192x192-a0885066a34083cd647dc10db21717f1",
             "ratingSystem": "ESRB",
             "ratingSystemDescription": "Entertainment Software Rating Board",
@@ -1602,7 +1649,7 @@
             "elementIds": [],
             "gameRating": "12\uc138\uc774\uc6a9\uac00",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/GRAC_12_192_192x192-2873c81e2512ccd4d3fb02a00458ab19",
             "ratingSystem": "GRAC",
             "ratingSystemDescription": "Game Rating and Administration Committee",
@@ -1617,7 +1664,7 @@
             "elementIds": [],
             "gameRating": "M",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/oflc_m_256x256-964c7e676583c9c490ec45fbbc792621",
             "ratingSystem": "OFLC",
             "ratingSystemDescription": "Office of Film and Literature Classification",
@@ -1635,7 +1682,7 @@
             ],
             "gameRating": "PEGI 12",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
             "ratingSystem": "PEGI",
             "ratingSystemDescription": "Pan European Game Information",
@@ -1649,14 +1696,14 @@
               975,
               458
             ],
-            "element": "Chats,In-Game-K\u00e4ufe",
+            "element": "Chats,K\u00e4ufe im Spiel",
             "elementIds": [
               11,
               21
             ],
             "gameRating": "USK ab 12",
             "isIARC": false,
-            "isTrad": false,
+            "isTrad": true,
             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/USK_12_192_192x192-656fa1e0a9c59f9495ee94c58ffbebf5",
             "ratingSystem": "USK",
             "ratingSystemDescription": "Unterhaltungssoftware Selbstkontrolle",
@@ -1720,7 +1767,7 @@
             "width": 2560
           }
         ],
-        "lastModifiedDate": "2026-09-09T16:21:35.715Z",
+        "lastModifiedDate": "2026-10-15T15:06:55.746Z",
         "mainGameItem": {
           "id": "4fe75bbc5a674f4f9b356b5c90567da5",
           "namespace": "fn",
@@ -1939,42 +1986,42 @@
     "keyImages": [
       {
         "height": 800,
-        "md5": "5d54a15b1df458783f4954ae75cc9c86",
-        "size": 152933,
+        "md5": "4da9cade1a99753a19bc7d8326efc07e",
+        "size": 443774,
         "type": "Featured",
-        "uploadedDate": "2026-09-16T17:27:35.120Z",
-        "url": "https://cdn1.epicgames.com/item/fn/FNECO_42-10_Tailgate_EGS_Mobile_FeatArt_800x800_800x800-e1770d69b7e148879730b3d63a04b5ac",
+        "uploadedDate": "2026-10-27T19:32:32.826Z",
+        "url": "https://cdn1.epicgames.com/item/fn/FNBR_43-00_MSEE_KeyArt_FN_EGS_Mobile_FeatArt_800x800_800x800-23c7b0e73e9f440289b4d8e67cfc0780",
         "width": 800
       },
       {
         "height": 1600,
-        "md5": "3a08058891de750842ad013b06f8dad7",
-        "size": 456144,
+        "md5": "565b5a9a8818ace8ab0fd0f9f78cca39",
+        "size": 409226,
         "type": "DieselGameBoxTall",
-        "uploadedDate": "2026-09-16T17:27:40.376Z",
-        "url": "https://cdn1.epicgames.com/item/fn/FNECO_42-10_Tailgate_EGS_Launcher_Blade_1200x1600_1200x1600-b5529513c06043209b181655f1f4c2fe",
+        "uploadedDate": "2026-10-27T19:32:42.056Z",
+        "url": "https://cdn1.epicgames.com/item/fn/FNBR_43-00_MSEE_KeyArt_FN_EGS_Launcher_Blade_1200x1600_1200x1600-6c88e2d63466451ba341e67e08c33dbc",
         "width": 1200
       },
       {
         "height": 1440,
-        "md5": "cab1bbca1eace1fd04c05dbfeab5a0b2",
-        "size": 432201,
+        "md5": "ee780d3b5f00d957e0fe3b165331b96c",
+        "size": 511729,
         "type": "DieselGameBox",
-        "uploadedDate": "2026-09-16T17:27:44.659Z",
-        "url": "https://cdn1.epicgames.com/item/fn/FNECO_42-10_Tailgate_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-0cb6c57adde0479280e62a6218b15dca",
+        "uploadedDate": "2026-10-27T19:33:03.409Z",
+        "url": "https://cdn1.epicgames.com/item/fn/FNBR_43-00_MSEE_KeyArt_FN_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-a9895631b9894a25a1ff84906fa38610",
         "width": 2560
       },
       {
         "height": 512,
-        "md5": "cca2915e95d46a8dc63693b3f6c6b72d",
-        "size": 538646,
+        "md5": "0d1b770636199331e0a5b78805e73c74",
+        "size": 428129,
         "type": "AndroidIcon",
-        "uploadedDate": "2026-09-16T17:31:19.269Z",
-        "url": "https://cdn1.epicgames.com/item/fn/FNECO_42-10_Tailgate_Android_AppIcon_512x512_512x512-a5d56ffae8ff4b8aaa42214e6b4c5ce6",
+        "uploadedDate": "2026-11-23T20:24:47.229Z",
+        "url": "https://cdn1.epicgames.com/item/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-77a7d3d5b53f40688d8ef61110cf8d2e",
         "width": 512
       }
     ],
-    "lastModifiedDate": "2026-09-17T08:01:00.043Z",
+    "lastModifiedDate": "2026-11-24T17:31:04.201Z",
     "legalFooterText": "\u00a92026 Epic Games, Inc. All rights reserved. Epic, Epic Games, the Epic Games logo, Unreal, Unreal Engine, UE5, the Unreal Engine logo, Fortnite, the Fortnite logo, Fortnite Festival, and Rocket Racing are trademarks or registered trademarks of Epic Games, Inc. in the USA and elsewhere. Rocket League \u00a92026 Psyonix LLC. LEGO and the LEGO logo are trademarks of the LEGO Group. \u00a92026 The LEGO Group. All other trademarks are the property of their respective owners.",
     "longDescription": "Fortnite on mobile brings everything you love about the game onto your favorite on-the-go device. Join and chat with your friends -- regardless of what platform they\u2019re on -- and make progress on your Battle Pass the same way you would on a PC or console!\n\nRequires an internet connection.\n\nPowered by Unreal Engine.",
     "mainGameItemList": [],
@@ -1987,8 +2034,8 @@
         "id": "6eec1fba0c494bb8bf157073483ffc4e",
         "platform": [
           "Windows",
-          "Mac",
-          "Android"
+          "Android",
+          "iOS"
         ]
       }
     ],

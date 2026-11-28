@@ -4,10 +4,14 @@
 		"carnation": "Thu Apr 30 2026 23:17:13 GMT+0530 (India Standard Time)",
 		"9773aa1aa54f4f7b80e44bef04986cea": "Mon May 04 2026 01:02:18 GMT+0530 (India Standard Time)",
 		"50118b7f954e450f8823df1614b24e80": "Wed May 13 2026 23:12:15 GMT+0530 (India Standard Time)",
-		"9a4a6536096c4307bfb235d811f754ce": "Sun May 17 2026 17:19:02 GMT+0530 (India Standard Time)",
 		"6f8addca2fba41539d30094249b6aa91": "Sun May 17 2026 17:53:59 GMT+0530 (India Standard Time)",
 		"e02939ef2acc407bb4713ee52e63ea35": "Fri Aug 28 2026 21:36:43 GMT+0530 (India Standard Time)",
-		"08ae29e4f70a4b62aa055e383381aa82": "Fri Aug 28 2026 22:39:44 GMT+0530 (India Standard Time)"
+		"08ae29e4f70a4b62aa055e383381aa82": "Fri Aug 28 2026 22:39:44 GMT+0530 (India Standard Time)",
+		"99e8ecbba8a34b95839498e98fbebeeb": "Tue Oct 06 2026 21:34:42 GMT+0530 (India Standard Time)",
+		"9a4a6536096c4307bfb235d811f754ce": "Tue Oct 06 2026 21:35:29 GMT+0530 (India Standard Time)",
+		"952a41ababd44432b9958babf7d78f22": "Sat Nov 28 2026 20:43:27 GMT+0530 (India Standard Time)",
+		"a2dcbb9e34204bda9da8415f97b3f4ea": "Sat Nov 28 2026 21:09:41 GMT+0530 (India Standard Time)",
+		"879b0d8776ab46a59a129983ba78f0ce": "Sat Nov 28 2026 21:10:24 GMT+0530 (India Standard Time)"
 	},
 	"fn": {
 		"about": {
@@ -237,45 +241,6 @@
 		],
 		"storeUrl": "https://www.epicgames.com/store/product/fall-guys"
 	},
-	"9a4a6536096c4307bfb235d811f754ce": {
-		"about": {
-			"description": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. Epic stories, action combat and classic roleplaying await those heroes courageous enough to enter the fantastic world of Neverwinter!",
-			"shortDescription": ""
-		},
-		"reqs": [
-			{
-				"minimum": "Windows® 10/11 (64-bit)",
-				"recommended": "Windows® 10/11 (64-bit)",
-				"title": "OS version"
-			},
-			{
-				"minimum": "Core 2 Duo 2.2Ghz (or equivalent AMD CPU)",
-				"recommended": "Core i5-6xxx Quad Core or better",
-				"title": "CPU"
-			},
-			{
-				"minimum": "4 GB RAM",
-				"recommended": "6 GB RAM or better",
-				"title": "Memory"
-			},
-			{
-				"minimum": "NVidia GeForce GTX 4xx, ATI/AMD Radeon HD 5xxx, or Intel HD Graphics 4xxx (Direct3D Hardware Feature Level 11)",
-				"recommended": "NVidia GeForce GTX 9xx or AMD Radeon RX 4xx or better",
-				"title": "GPU"
-			},
-			{
-				"minimum": null,
-				"recommended": null,
-				"title": "DirectX"
-			},
-			{
-				"minimum": "21 GB available space",
-				"recommended": "21 GB available space",
-				"title": "Storage"
-			}
-		],
-		"storeUrl": "https://www.epicgames.com/store/product/neverwinter"
-	},
 	"6f8addca2fba41539d30094249b6aa91": {
 		"about": {
 			"description": "Unlock your PCs true potential, Hone provides you the tools to achieve ultimate gameplay & boost FPS by rescuing your PC from bloated software.",
@@ -410,5 +375,222 @@
 		],
 		"releaseDate": "2021-02-25T18:00:00",
 		"storeUrl": "https://www.epicgames.com/store/product/breathedge"
+	},
+	"99e8ecbba8a34b95839498e98fbebeeb": {
+		"about": {
+			"description": "You must stay alive in this horror/puzzle adventure. Try to survive the vengeful toys waiting for you in the abandoned toy factory. Use your GrabPack to hack electrical circuits or nab items from afar. Explore the mysterious facility… and don’t get caught.",
+			"shortDescription": ""
+		},
+		"reqs": [
+			{
+				"minimum": "Windows 11",
+				"recommended": "Windows 11",
+				"title": "OS version"
+			},
+			{
+				"minimum": "Core i3-8100 or Ryzen 3 1200",
+				"recommended": "Core i5-10600 or Ryzen 5 2600",
+				"title": "CPU"
+			},
+			{
+				"minimum": "8 GB RAM",
+				"recommended": "16 GB RAM",
+				"title": "Memory"
+			},
+			{
+				"minimum": "GeForce GT 1030 2GB or RX 550 2GB",
+				"recommended": "Geforce RTX 2060 8GB or Radeon RX 6600XT 8GB",
+				"title": "GPU"
+			},
+			{
+				"minimum": "DirectX 12",
+				"recommended": "DirectX 12",
+				"title": "DirectX"
+			},
+			{
+				"minimum": "20GB",
+				"recommended": "60GB",
+				"title": "Storage"
+			}
+		],
+		"storeUrl": "https://www.epicgames.com/store/product/poppy-playtime-chapter-1-88240e"
+	},
+	"9a4a6536096c4307bfb235d811f754ce": {
+		"about": {
+			"description": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. Epic stories, action combat and classic roleplaying await those heroes courageous enough to enter the fantastic world of Neverwinter!",
+			"shortDescription": ""
+		},
+		"reqs": [
+			{
+				"minimum": "Windows® 10/11 (64-bit)",
+				"recommended": "Windows® 10/11 (64-bit)",
+				"title": "OS version"
+			},
+			{
+				"minimum": "Core 2 Duo 2.2Ghz (or equivalent AMD CPU)",
+				"recommended": "Core i5-6xxx Quad Core or better",
+				"title": "CPU"
+			},
+			{
+				"minimum": "4 GB RAM",
+				"recommended": "6 GB RAM or better",
+				"title": "Memory"
+			},
+			{
+				"minimum": "NVidia GeForce GTX 4xx, ATI/AMD Radeon HD 5xxx, or Intel HD Graphics 4xxx (Direct3D Hardware Feature Level 11)",
+				"recommended": "NVidia GeForce GTX 9xx or AMD Radeon RX 4xx or better",
+				"title": "GPU"
+			},
+			{
+				"minimum": null,
+				"recommended": null,
+				"title": "DirectX"
+			},
+			{
+				"minimum": "21 GB available space",
+				"recommended": "21 GB available space",
+				"title": "Storage"
+			}
+		],
+		"storeUrl": "https://www.epicgames.com/store/product/neverwinter"
+	},
+	"952a41ababd44432b9958babf7d78f22": {
+		"about": {
+			"description": "Experience improved Flick-It controls, the rich physics based skateboarding gameplay that provides those “only in skate.™“ moments and off-board exploration for full freedom in the online multiplayer world of San Vansterdam.",
+			"shortDescription": ""
+		},
+		"reqs": [
+			{
+				"minimum": "Win 10 64 Bit, non-launch version",
+				"recommended": "Win 10 64 Bit, non-launch version",
+				"title": "OS version"
+			},
+			{
+				"minimum": "Intel Core i5-6600k or AMD Ryzen 3 3100",
+				"recommended": "Intel Core i7 9700 or AMD Ryzen 5 3600",
+				"title": "CPU"
+			},
+			{
+				"minimum": "8 GB",
+				"recommended": "16 GB",
+				"title": "Memory"
+			},
+			{
+				"minimum": "GeForce GTX 1050 Ti or Radeon RX 460 (4GB)",
+				"recommended": "GeForce RTX 3060 (12GB) or Radeon RX 6600 XT (8GB)",
+				"title": "GPU"
+			},
+			{
+				"minimum": "DirectX 12",
+				"recommended": "DirectX 12",
+				"title": "DirectX"
+			},
+			{
+				"minimum": "25 GB",
+				"recommended": "25 GB",
+				"title": "Storage"
+			},
+			{
+				"minimum": "Online broadband connection required to play, Controller Required",
+				"recommended": null,
+				"title": "Additional Notes"
+			}
+		],
+		"storeUrl": "https://www.epicgames.com/store/product/skate-2ddbd6"
+	},
+	"a2dcbb9e34204bda9da8415f97b3f4ea": {
+		"about": {
+			"image": {
+				"src": "https://cdn2.unrealengine.com/2-6-1200x1600-en-1200x1600-f43aa119f1b3.jpg",
+				"_type": "Diesel Image"
+			},
+			"developerAttribution": "Shanghai miHoYo HaiYuancheng Technology Co., Ltd",
+			"_type": "Diesel Product About",
+			"publisherAttribution": "COGNOSPHERE PTE. LTD.",
+			"description": "# The brand-new Version 2.6 \"Annals of Pinecany's Mappou Age\" is now live!\n\nNew Character: Rappa (Erudition: Imaginary)\nCharacter Rerun: Dan Heng • Imbibitor Lunae (Destruction: Imaginary), Acheron (Nihility: Lightning), Aventurine (Preservation: Imaginary)\nNew Light Cone: Ninjutsu Inscription: Dazzling Evilbreaker (Erudition)\nNew Storyline: Trailblaze Continuance \"Penacony — Banana Outrage: Battles Without Ninja and Humanity\"\nNew Gameplay Mode: Simulated Universe: Unknowable Domain\nVersion Event: Sound Hunt Ninjutsu Inscription, Mr. Cold Feet's Pop-Up Shop, Shadow of the Ranger, etc.\nOther Content: New maps, enemies, and system optimizations\n\n# □ Explore Distinct Worlds — Discover the boundless universe filled with wonder\n\n3, 2, 1, initiating warp! A space station with Curios sealed away, a foreign planet with an eternal winter, a starship hunting down abominations... Every stop of the Astral Express is a never-before-seen view of the galaxy! Explore fantastical worlds and civilizations, uncover mysteries beyond imagination, and set out on a journey of wonder!\n\n# □ Riveting RPG Experience — A best-in-class immersive adventure beyond the stars\n\nEmbark on a galactic adventure where you shape the story. Our cutting-edge engine renders high-quality cinematics in real-time, our innovative facial expression system concocts genuine sentiments, and HOYO-MiX's original score sets the stage. Join us now and journey through a universe of conflict and collaboration, where your choices define the outcome!\n\n# □ Compelling Allies — Go on a trailblazing venture with new friends\n\nIn the ocean of stars, there are endless encounters that come along with endless adventures. Prepare tickets for your companions and embark on this wondrous journey together! A spunky and eccentric amnesiac girl, a noble and upright Silvermane Guard, an indolent Cloud Knight general, and even a mysterious and secretive professional beauty... Confront the Stellaron crisis together and weave your past, present, and future with laughter and tears.\n\n# □ Reimagining Tactical Combat — Exploit weaknesses, battle to your heart's desire\n\nGet ready for exciting battles with a satisfying rhythm! Use a brand-new command combat system that enables simple yet strategic controls, employ Techniques and suppress enemies with different Types' Weakness Breaks, then finish the fight with style via a stunning Ultimate. In the randomly-generated mazes of the Simulated Universe, surprising random events and nearly 100 different Blessings and Curios will grant you an incredible boost in abilities, allowing you to challenge a more unpredictable combat environment.\n\n# □ Top-Tier Voice Actors for an Immersive Experience — A dream team of multiple language dubs assembled for the entire story\n\nWhen words come alive, when stories give you a choice, when characters possess a soul... We present to you dozens of emotions, hundreds of facial expressions, thousands of lore pieces, and a million words that make up this universe's beating heart. With full voice-over in four languages, the characters will transcend their virtual existences and become your tangible companions, creating a new chapter in this tale together with you.",
+			"shortDescription": "Honkai: Star Rail is a new HoYoverse space fantasy RPG. Hop aboard the Astral Express and experience the galaxy's infinite wonders on this journey filled with adventure and thrills.",
+			"title": "",
+			"developerLogo": {
+				"_type": "Diesel Image"
+			}
+		},
+		"reqs": [
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "OS",
+				"minimum": "Windows 7 SP1 64-bit",
+				"recommended": "Windows 7 SP1 64-bit"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Processor",
+				"minimum": "Intel® Core™ i5 Processor",
+				"recommended": "Intel® Core™ i5 Processor"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Memory",
+				"minimum": "8 GB",
+				"recommended": "8 GB"
+			}
+		],
+		"storeUrl": "https://www.epicgames.com/store/product/honkai-star-rail"
+	},
+	"879b0d8776ab46a59a129983ba78f0ce": {
+		"about": {
+			"image": {
+				"src": "https://cdn2.unrealengine.com/egs-genshinimpact-cognospherepteltd-s2-1200x1600-f33338ee244c.jpg",
+				"_type": "Diesel Image"
+			},
+			"developerAttribution": "COGNOSPHERE PTE. LTD.",
+			"_type": "Diesel Product About",
+			"publisherAttribution": "COGNOSPHERE PTE. LTD.",
+			"description": "# Version 5.2 \"Tapestry of Spirit and Flame\" is available!\n\nNew Areas: Tezcatepetonco Range, Quahuacan Cliff, Ochkanatlan\nNew Characters: Chasca, Ororon\nNew Events: Version Main Event \"Iktomi Spiritseeking Scrolls,\" Phased Events \"Exercise Surging Storm,\" \"Claw Convoy,\" \"Adventurer's Trials: Metamorphosis\"\nNew Stories: New Archon Quest & Tribal Chronicles\nNew Weapons: Astral Vulture's Crimson Plumage, Waveriding Whirl, Flower-Wreathed Feathers, Calamity of Eshu\nNew Monster: Tenebrous Papilla\n\n# MASSIVE OPEN WORLD\n\nClimb any mountain, swim across any river, and glide over the world below, taking in the jaw-dropping scenery each step of the way. And if you stop to investigate a wandering Seelie or strange mechanism, who knows what you might discover?\n\n# ELEMENTAL COMBAT SYSTEM\n\nHarness the seven elements to unleash elemental reactions. Anemo, Electro, Hydro, Pyro, Cryo, Dendro, and Geo interact in all sorts of ways, and Vision wielders have the power to turn this to their advantage.\n\nWill you vaporize Hydro with Pyro, electro-charge it with Electro, or freeze it with Cryo? Your mastery of the elements will give you the upper hand in battle and exploration.\n\n# BEAUTIFUL VISUALS\n\nFeast your eyes on the world around you, with a stunning art style, real-time rendering, and finely tuned character animations delivering you a truly immersive visual experience. Lighting and weather all change naturally over time, bringing every detail of this world to life.\n\n# SOOTHING SOUNDTRACK\n\nLet the beautiful sounds of Teyvat draw you in as you explore the expansive world around you. Performed by the world's top orchestras such as London Philharmonic Orchestra and Shanghai Symphony Orchestra, the soundtrack changes seamlessly with the time and gameplay to match the mood.\n\n# BUILD YOUR DREAM TEAM\n\nTeam up with a diverse cast of characters in Teyvat, each with their own unique personalities, stories, and abilities. Discover your favorite party combinations and level up your characters to help you conquer even the most daunting of enemies and domains.\n\n# JOURNEY WITH FRIENDS\n\nTeam up with friends across various platforms to trigger more elemental action, tackle tricky boss fights, and conquer challenging domains together to reap rich rewards.\n\nAs you stand atop the peaks of Jueyun Karst and take in the rolling clouds and vast terrain stretching out before you, you may wish to stay in Teyvat a little longer... But until you are reunited with your lost sibling, how can you rest? Go forth, Traveler, and begin your adventure!\n\n# SUPPORT\n\nIf you encounter any issues during the game, you can send us feedback via the in-game Customer Service Center.\nCustomer Service Email: genshin_cs@hoyoverse.com\n",
+			"shortDescription": "Embark on a journey across Teyvat to find your lost sibling and seek answers from The Seven — the gods of each element. Explore this wondrous world, join forces with a diverse range of characters, and unravel the countless mysteries that Teyvat holds...",
+			"title": "Genshin Impact",
+			"developerLogo": {
+				"_type": "Diesel Image"
+			}
+		},
+		"reqs": [
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "OS",
+				"minimum": "Windows 7 SP1 64-bit, Windows 8.1 64-bit, or Windows  10 64-bit (Windows 10 dev builds are not currently supported)",
+				"recommended": "Windows 7 SP1 64-bit, Windows 8.1 64-bit, or Windows  10 64-bit (Windows 10 dev builds are not currently supported)"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Processor",
+				"minimum": "Intel Core i5 or equivalent",
+				"recommended": "Intel Core i7 or equivalent"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Memory",
+				"minimum": "8 GB",
+				"recommended": "16 GB"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Storage",
+				"minimum": "100 GB",
+				"recommended": "150 GB"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Direct X",
+				"minimum": "11",
+				"recommended": "11"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Graphics",
+				"minimum": "NVIDIA® GeForce® GT 1030 or better",
+				"recommended": "NVIDIA® GeForce® GTX 1060 6GB or better"
+			}
+		],
+		"releaseDate": "2021-06-08T23:00:00",
+		"storeUrl": "https://www.epicgames.com/store/product/genshin-impact"
 	}
 }

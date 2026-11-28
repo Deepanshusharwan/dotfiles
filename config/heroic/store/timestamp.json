@@ -26,8 +26,8 @@
 	},
 	"iF34kg1P1ePHfAEE5weSmp": {
 		"firstPlayed": "2025-12-22T04:43:17.694Z",
-		"lastPlayed": "2026-08-05T05:47:00.812Z",
-		"totalPlayed": 5792
+		"lastPlayed": "2026-11-28T15:38:13.589Z",
+		"totalPlayed": 5815
 	},
 	"Fortnite": {
 		"firstPlayed": "2025-12-23T11:04:45.393Z",
@@ -63,5 +63,10 @@
 		"firstPlayed": "2026-08-28T16:46:00.547Z",
 		"lastPlayed": "2026-08-28T17:11:29.795Z",
 		"totalPlayed": 3
+	},
+	"41869934302e4b8cafac2d3c0e7c293d": {
+		"firstPlayed": "2026-11-28T15:43:13.001Z",
+		"lastPlayed": "2026-11-28T15:45:30.978Z",
+		"totalPlayed": 0
 	}
 }

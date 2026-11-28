@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "Sugar",
       "asset_id": "Sugar",
-      "build_version": "++Prime+Update59.1-CL-526531-splice1",
+      "build_version": "++Prime+Update60.1-CL-533021",
       "catalog_item_id": "530145df28a24424923f5828cc9031a1",
       "label_name": "Live-Windows",
       "metadata": {},
@@ -221,6 +221,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -265,6 +266,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -309,6 +311,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -400,6 +403,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -491,6 +495,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -535,6 +540,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -626,6 +632,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -764,6 +771,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -808,6 +816,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -899,6 +908,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -990,6 +1000,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1081,6 +1092,7 @@
         "unsearchable": false
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1125,6 +1137,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1216,6 +1229,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1260,6 +1274,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1398,6 +1413,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1442,6 +1458,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1723,6 +1740,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -1955,6 +1973,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2187,6 +2206,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2954,6 +2974,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -2998,6 +3019,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3042,6 +3064,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3086,6 +3109,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3392,6 +3416,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3502,6 +3527,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3546,6 +3572,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3590,6 +3617,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3634,6 +3662,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3678,6 +3707,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3722,6 +3752,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3766,6 +3797,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3810,6 +3842,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3854,6 +3887,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -3898,6 +3932,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -4036,6 +4071,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -4080,6 +4116,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -4124,6 +4161,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4171,6 +4209,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4218,6 +4257,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4265,6 +4305,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4312,6 +4353,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4359,6 +4401,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4406,6 +4449,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4453,6 +4497,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4500,6 +4545,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4547,6 +4593,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4594,6 +4641,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4641,6 +4689,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4688,6 +4737,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4735,6 +4785,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4782,6 +4833,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4829,6 +4881,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4876,6 +4929,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4923,6 +4977,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -4970,6 +5025,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5017,6 +5073,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5064,6 +5121,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5111,6 +5169,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5158,6 +5217,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5205,6 +5265,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5252,6 +5313,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5299,6 +5361,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5346,6 +5409,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5393,6 +5457,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5440,6 +5505,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5487,6 +5553,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5534,6 +5601,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5581,6 +5649,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5628,6 +5697,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5675,6 +5745,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5722,6 +5793,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5769,6 +5841,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5816,6 +5889,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5863,6 +5937,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5910,6 +5985,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -5957,6 +6033,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6004,6 +6081,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6051,6 +6129,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6098,6 +6177,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6145,6 +6225,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6192,6 +6273,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6239,6 +6321,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6286,6 +6369,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6333,6 +6417,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6380,6 +6465,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6427,6 +6513,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6474,6 +6561,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6521,6 +6609,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6568,6 +6657,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6615,6 +6705,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6662,6 +6753,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6709,6 +6801,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6756,6 +6849,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6803,6 +6897,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6850,6 +6945,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6897,6 +6993,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6944,6 +7041,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -6991,6 +7089,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7038,6 +7137,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7085,6 +7185,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7132,6 +7233,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7179,6 +7281,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7226,6 +7329,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7273,6 +7377,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7320,6 +7425,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7367,6 +7473,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7414,6 +7521,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7461,6 +7569,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7508,6 +7617,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7555,6 +7665,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7602,6 +7713,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7649,6 +7761,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7696,6 +7809,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -7743,6 +7857,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -7787,6 +7902,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -7831,6 +7947,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -7875,6 +7992,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -7919,6 +8037,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -7963,6 +8082,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8007,6 +8127,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8051,6 +8172,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8095,6 +8217,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8139,6 +8262,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8183,6 +8307,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8230,6 +8355,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8277,6 +8403,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8324,6 +8451,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8371,6 +8499,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8418,6 +8547,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8465,6 +8595,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8512,6 +8643,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8559,6 +8691,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8606,6 +8739,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -8653,6 +8787,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8697,6 +8832,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8741,6 +8877,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8785,6 +8922,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -8829,6 +8967,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9137,6 +9276,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9228,6 +9368,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9272,6 +9413,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9316,6 +9458,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9360,6 +9503,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9404,6 +9548,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9448,6 +9593,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9471,7 +9617,7 @@
         ],
         "id": "45970875c76f4151a379fa4b23ee6511",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2026-09-02T14:32:54.287Z",
+        "lastModifiedDate": "2026-09-23T15:14:47.782Z",
         "mainGameItem": {
           "id": "530145df28a24424923f5828cc9031a1",
           "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
@@ -9492,6 +9638,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9515,7 +9662,7 @@
         ],
         "id": "0b002daea770410a8755f52398d5646c",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2026-09-02T14:47:40.279Z",
+        "lastModifiedDate": "2026-10-31T15:44:21.670Z",
         "mainGameItem": {
           "id": "530145df28a24424923f5828cc9031a1",
           "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
@@ -9536,6 +9683,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9559,7 +9707,7 @@
         ],
         "id": "a7e0e4e3983e430e8f0c37d3f4b68b85",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2026-09-02T14:57:22.208Z",
+        "lastModifiedDate": "2026-09-23T15:14:47.782Z",
         "mainGameItem": {
           "id": "530145df28a24424923f5828cc9031a1",
           "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
@@ -9580,6 +9728,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -9603,7 +9752,7 @@
         ],
         "id": "bd376560a914478994e627ff17ec6705",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2026-09-02T14:59:27.528Z",
+        "lastModifiedDate": "2026-10-31T15:44:21.670Z",
         "mainGameItem": {
           "id": "530145df28a24424923f5828cc9031a1",
           "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
@@ -9622,6 +9771,231 @@
         "status": "ACTIVE",
         "title": "Rocket League\u00ae  - Season 24 Rocketeer Pack",
         "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-11-16T19:36:16.394Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Ragdoll",
+        "developer": "Psyonix LLC",
+        "developerId": "o-98larctxyhn55kqjq5xjb9wzjl9hf9",
+        "endOfSupport": false,
+        "entitlementName": "0459c530a9814fa2918d082b7f096347",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "0459c530a9814fa2918d082b7f096347",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-16T19:36:16.394Z",
+        "mainGameItem": {
+          "id": "530145df28a24424923f5828cc9031a1",
+          "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "530145df28a24424923f5828cc9031a1",
+            "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Ragdoll",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-11-17T14:07:21.875Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Rocket League\u00ae  - Season 25 Rookie Pack",
+        "developer": "Psyonix LLC",
+        "developerId": "o-98larctxyhn55kqjq5xjb9wzjl9hf9",
+        "endOfSupport": false,
+        "entitlementName": "86b0d876655842e0a23f02818cc9fa20",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "86b0d876655842e0a23f02818cc9fa20",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-17T14:07:21.875Z",
+        "mainGameItem": {
+          "id": "530145df28a24424923f5828cc9031a1",
+          "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "530145df28a24424923f5828cc9031a1",
+            "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rocket League\u00ae  - Season 25 Rookie Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-11-17T14:13:55.265Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Rocket League\u00ae  - Season  25 Veteran Pack",
+        "developer": "Psyonix LLC",
+        "developerId": "o-98larctxyhn55kqjq5xjb9wzjl9hf9",
+        "endOfSupport": false,
+        "entitlementName": "4125a0de6cec429bad95511c84568441",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "4125a0de6cec429bad95511c84568441",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-17T14:13:55.265Z",
+        "mainGameItem": {
+          "id": "530145df28a24424923f5828cc9031a1",
+          "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "530145df28a24424923f5828cc9031a1",
+            "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rocket League\u00ae  - Season  25 Veteran Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-11-17T14:17:20.943Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Rocket League\u00ae  - Season  25 Elite Pack",
+        "developer": "Psyonix LLC",
+        "developerId": "o-98larctxyhn55kqjq5xjb9wzjl9hf9",
+        "endOfSupport": false,
+        "entitlementName": "1a430da536594651a01a7682fd724d69",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "1a430da536594651a01a7682fd724d69",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-17T14:17:20.943Z",
+        "mainGameItem": {
+          "id": "530145df28a24424923f5828cc9031a1",
+          "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "530145df28a24424923f5828cc9031a1",
+            "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rocket League\u00ae  - Season  25 Elite Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-11-17T14:18:01.096Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Rocket League\u00ae  - Season 25 Rocketeer Pack",
+        "developer": "Psyonix LLC",
+        "developerId": "o-98larctxyhn55kqjq5xjb9wzjl9hf9",
+        "endOfSupport": false,
+        "entitlementName": "497d763d62c9484693f2fcd3f46ee914",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "497d763d62c9484693f2fcd3f46ee914",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-11-17T14:18:01.096Z",
+        "mainGameItem": {
+          "id": "530145df28a24424923f5828cc9031a1",
+          "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "530145df28a24424923f5828cc9031a1",
+            "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rocket League\u00ae  - Season 25 Rocketeer Pack",
+        "unsearchable": true
       }
     ],
     "endOfSupport": false,
@@ -9634,25 +10008,25 @@
     "itemType": "DURABLE",
     "keyImages": [
       {
-        "height": 1440,
-        "md5": "6258c9be86bb1c34c5899bdb6114ab8a",
-        "size": 594798,
-        "type": "DieselGameBox",
-        "uploadedDate": "2026-06-10T17:35:45.584Z",
-        "url": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S1_2560x1440-210388d6fcf24369aa34461f9544c0b1",
-        "width": 2560
+        "height": 1600,
+        "md5": "b9e2062248d7ac053c3b822fe7ee9ff9",
+        "size": 291314,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-09-25T17:53:40.519Z",
+        "url": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/RocketTall_1200x1600-fab62ea387aa4da2a1e67835db3bb300",
+        "width": 1200
       },
       {
-        "height": 1600,
-        "md5": "7ae2a59b98715cd7868f21bcdaa77578",
-        "size": 318652,
-        "type": "DieselGameBoxTall",
-        "uploadedDate": "2026-06-10T17:35:49.975Z",
-        "url": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S2_1200x1600-f91b1d8f2edb4a2c8ab77e538397cd0c",
-        "width": 1200
+        "height": 1440,
+        "md5": "db8af634179771afd08195355f7ada46",
+        "size": 568572,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-09-25T17:53:45.058Z",
+        "url": "https://cdn1.epicgames.com/item/9773aa1aa54f4f7b80e44bef04986cea/Rocket_Wide_2560x1440-b102a5ee64c64a9199673ad09fae6e42",
+        "width": 2560
       }
     ],
-    "lastModifiedDate": "2026-09-02T14:59:27.543Z",
+    "lastModifiedDate": "2026-11-17T14:18:01.109Z",
     "mainGameItemList": [],
     "namespace": "9773aa1aa54f4f7b80e44bef04986cea",
     "releaseInfo": [

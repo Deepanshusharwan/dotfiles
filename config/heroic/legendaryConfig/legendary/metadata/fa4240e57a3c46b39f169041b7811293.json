@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "fa4240e57a3c46b39f169041b7811293",
       "asset_id": "fa4240e57a3c46b39f169041b7811293",
-      "build_version": "2013408",
+      "build_version": "2153883",
       "catalog_item_id": "864c7bc2c2394f7dbd1b534aa068ff56",
       "label_name": "Live-Windows",
       "metadata": {},
@@ -194,7 +194,7 @@
         ],
         "id": "eccd101a90424793aba327a56209e795",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2023-02-07T17:55:28.518Z",
+        "lastModifiedDate": "2026-09-01T01:23:29.900Z",
         "mainGameItem": {
           "id": "864c7bc2c2394f7dbd1b534aa068ff56",
           "namespace": "e97659b501af4e3981d5430dad170911",
@@ -264,6 +264,8 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
+        "applicationId": "",
         "categories": [
           {
             "path": "addons"
@@ -276,7 +278,7 @@
             "value": "true"
           }
         },
-        "description": "phoenix ah",
+        "description": "Hogwarts Legacy: Astronomer's Hat",
         "developer": "Warner Bros.",
         "developerId": "o-7kyv8uwtz74njnl544kbxzt5xqephw",
         "endOfSupport": false,
@@ -287,7 +289,27 @@
         ],
         "id": "9315c4a990854e6da47fee859a7722de",
         "itemType": "DURABLE",
-        "lastModifiedDate": "2026-08-06T18:17:49.144Z",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "47dce7e3dd4c96d5ba43f4381c277081",
+            "size": 663714,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-08-31T19:11:05.717Z",
+            "url": "https://cdn1.epicgames.com/item/e97659b501af4e3981d5430dad170911/astronomer_wide_2560x1440-e741625bb9414e96894b7bd825625b0b",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "256afe0f205a3109f21fc81accd640d8",
+            "size": 807234,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-08-31T19:11:11.380Z",
+            "url": "https://cdn1.epicgames.com/item/e97659b501af4e3981d5430dad170911/astronomer_tall_1200x1600-92899d872ceb4ac4ae4854bd15d4decf",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-01T01:24:15.064Z",
         "mainGameItem": {
           "id": "864c7bc2c2394f7dbd1b534aa068ff56",
           "namespace": "e97659b501af4e3981d5430dad170911",
@@ -304,7 +326,7 @@
         "releaseInfo": [],
         "requiresSecureAccount": false,
         "status": "ACTIVE",
-        "title": "phoenix ah",
+        "title": "Hogwarts Legacy: Astronomer's Hat",
         "unsearchable": true
       }
     ],

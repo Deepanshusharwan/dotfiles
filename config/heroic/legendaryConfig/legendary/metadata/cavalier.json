@@ -1,0 +1,530 @@
+{
+  "app_name": "cavalier",
+  "app_title": "skate.\u2122",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "cavalier",
+      "asset_id": "cavalier",
+      "build_version": "v01.00",
+      "catalog_item_id": "586caad839e14ef29977322a48aa4d9e",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "952a41ababd44432b9958babf7d78f22",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-11-15T14:30:32.127Z",
+    "customAttributes": {
+      "AdditionalCommandline": {
+        "type": "STRING",
+        "value": "&platform=epic"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "SkatecKfHR"
+      },
+      "MainWindowProcessName": {
+        "type": "STRING",
+        "value": "Skate.exe"
+      },
+      "ProcessNames": {
+        "type": "STRING",
+        "value": "Skate.exe"
+      },
+      "RegistryKey": {
+        "type": "STRING",
+        "value": "Install Dir"
+      },
+      "RegistryPath": {
+        "type": "STRING",
+        "value": "SOFTWARE\\WOW6432Node\\Full Circle\\Skate"
+      },
+      "ThirdPartyManagedApp": {
+        "type": "STRING",
+        "value": "The EA App"
+      }
+    },
+    "description": "Experience improved Flick-It controls, the rich physics based skateboarding gameplay that provides those \u201conly in skate.\u2122\u201c moments and off-board exploration for full freedom in the online multiplayer world of San Vansterdam.",
+    "developer": "Electronic Arts",
+    "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-04-07T20:13:38.636Z",
+        "customAttributes": {},
+        "description": "Includes:\n-6 Meatman Cosmetics\n-Vans Founders Old Skool Shoes\n-3 skate T-Shirts\n-3,100 San Van Bucks\n\nPlease note that this upgrade requires ownership of the skate.\u2122 - Founder\u2019s Pack.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "6165f4063fe54566b8401bf1c7f0c6b3",
+        "entitlementType": "EXECUTABLE",
+        "id": "6165f4063fe54566b8401bf1c7f0c6b3",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Founder\u2019s Deluxe Pack Upgrade Offer",
+            "height": 1440,
+            "md5": "ada45d221ea5387f2f3fc1cca5ba265d",
+            "size": 723823,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-09-10T05:38:49.370Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-7iz65.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Founder\u2019s Deluxe Pack Upgrade Offer",
+            "height": 1600,
+            "md5": "7644a1d68c7c66350f37c719c1f4bdf4",
+            "size": 627953,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-09-10T05:39:01.716Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-r7udw.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-16T17:59:39.608Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Founder\u2019s Deluxe Pack Upgrade",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-10-30T14:51:56.974Z",
+        "customAttributes": {},
+        "description": "Get set up with some of the newest gear in skate.\u2122 with the Season 2 Starter Pack\u2020 and receive these in-game items:\n\n1 Hear Speak See Deck\n1 Everglades Button Up\n1 Fluoro Yellow Pants\n1 Set Supergraphic Wheels\n500 San Van Bucks",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "b1ea46eb76564a8799606d9c6a5e13e0",
+        "entitlementType": "EXECUTABLE",
+        "id": "b1ea46eb76564a8799606d9c6a5e13e0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Season 2 Starter Pack Offer",
+            "height": 1440,
+            "md5": "a45dec60854cadbac1b3c084af4038fb",
+            "size": 925948,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-12T13:00:25.202Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-1ihuc.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Season 2 Starter Pack Offer",
+            "height": 1600,
+            "md5": "227c466340ac28ef748c3f537ae90f9b",
+            "size": 537637,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-12T13:00:28.638Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-f3nqs.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-03-10T17:00:05.808Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Season 2 Starter Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-01-07T07:49:09.942Z",
+        "customAttributes": {},
+        "description": "Find your flow with the newest gear in skate.\u2122 with the Season 3 Starter Pack\u2020 to receive these in-game items: 1 Psychedelic Steps Deck, 1 Extravert Vintage Puffer, 1 Summer '75 Flared Jeans, 1 Set of Snake Eater Wheels, 500 San Van Bucks.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "324f00358d4a41cb8025998eddca832b",
+        "entitlementType": "EXECUTABLE",
+        "id": "324f00358d4a41cb8025998eddca832b",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate. Season 3 Starter Pack Offer",
+            "height": 1440,
+            "md5": "1c9e2d631c457550633417848c032a04",
+            "size": 981527,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-24T20:03:23.769Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-115xx.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate. Season 3 Starter Pack Offer",
+            "height": 1600,
+            "md5": "5647fd25fcba59355413cde39b2c6ecd",
+            "size": 568437,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-24T20:03:53.103Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-nrov9.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-02T17:00:23.608Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Season 3 Starter Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T14:54:14.922Z",
+        "customAttributes": {},
+        "description": "Deck out your skater with cosmetics inspired by the iconic Dem Bones costume. Dem Bones Pack includes a costume, eyewear, deck, set of wheels, set of trucks, 3 stickers, and 2500 San Van Bucks.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "f5fd0d50efbc4dafa32d7228ae094e46",
+        "entitlementType": "EXECUTABLE",
+        "id": "f5fd0d50efbc4dafa32d7228ae094e46",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Dem Bones Pack Offer",
+            "height": 1440,
+            "md5": "641b5f6802d9a95b37e5c4025a24473a",
+            "size": 893210,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-05-22T13:41:59.947Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-1pgld.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Dem Bones Pack Offer",
+            "height": 1600,
+            "md5": "cadf562984ee689fd05843e27a35d8f3",
+            "size": 747084,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-05-22T13:42:07.858Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-17xuo.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-10-02T14:58:17.843Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Dem Bones Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-01-07T08:20:43.875Z",
+        "customAttributes": {},
+        "description": "Build your closet with Thrasher and gear up with some of the newest cosmetics in skate.\u2122. Get the Thrasher Season 4 Starter Pack to receive a shirt, shorts, deck, 3 stickers, and 500 San Van Bucks.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "db2e60e632f14c04a955d776ca247ed1",
+        "entitlementType": "EXECUTABLE",
+        "id": "db2e60e632f14c04a955d776ca247ed1",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Thrasher Season 4 Starter Pack Offer",
+            "height": 1440,
+            "md5": "02436019a91a2176eb4131a5c2224e0a",
+            "size": 990917,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-05-22T13:17:25.126Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-nwctm.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Thrasher Season 4 Starter Pack Offer",
+            "height": 1600,
+            "md5": "6527e065d2dda5efbd11972c68588132",
+            "size": 592433,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-05-22T13:17:28.066Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-1j412.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-08T17:00:21.685Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Thrasher Season 4 Starter Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T14:54:37.085Z",
+        "customAttributes": {},
+        "description": "Get 5000 San Van Bucks, latest season\u2019s skate. Premium Pass (receive one season\u2019s pass based on log-in date)\u2020 and a collection of cosmetics themed to the iconic Dem Bones costume.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "b91dd9ee0ea54706b13cd8142c754b66",
+        "entitlementType": "EXECUTABLE",
+        "id": "b91dd9ee0ea54706b13cd8142c754b66",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Dem Bones Deluxe Pack Offer",
+            "height": 1440,
+            "md5": "183100067d2dcb77dcb56f6a910bcd37",
+            "size": 801311,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-05-22T13:52:00.846Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-v8ip3.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Dem Bones Deluxe Pack Offer",
+            "height": 1600,
+            "md5": "99aa683edbc2f29b7aad753d1991f982",
+            "size": 631953,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-05-22T13:52:01.240Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-1e9ez.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-10-02T14:58:17.843Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Dem Bones Deluxe Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T14:57:52.416Z",
+        "customAttributes": {},
+        "description": "Roll through skate.\u2122 with signature Vans style and exclusive new cosmetics you won't find anywhere else. Get the Vans Season 5 Starter Pack to receive a pair of Vans shoes, 1 Top, 1 Bottom, 1 Hat and 500 San Van Bucks.",
+        "developer": "Electronic Arts",
+        "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+        "endOfSupport": false,
+        "entitlementName": "4b5ccffc86324c4a92db5faace2398c8",
+        "entitlementType": "EXECUTABLE",
+        "id": "4b5ccffc86324c4a92db5faace2398c8",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Skate skate.\u2122 - Vans Season 5 Starter Pack Offer",
+            "height": 1440,
+            "md5": "0cc472c182fefa17ee9d8e81504e3ff7",
+            "size": 836822,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-09-01T18:40:48.550Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-3w0ip.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Skate skate.\u2122 - Vans Season 5 Starter Pack Offer",
+            "height": 1600,
+            "md5": "590b18e85139dd9332f0d1472d491b78",
+            "size": 763878,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-09-01T18:40:51.640Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-ce3de.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-11T22:21:18.721Z",
+        "mainGameItem": {
+          "id": "586caad839e14ef29977322a48aa4d9e",
+          "namespace": "952a41ababd44432b9958babf7d78f22",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "586caad839e14ef29977322a48aa4d9e",
+            "namespace": "952a41ababd44432b9958babf7d78f22",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "952a41ababd44432b9958babf7d78f22",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "skate.\u2122 - Vans Season 5 Starter Pack",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "586caad839e14ef29977322a48aa4d9e",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "586caad839e14ef29977322a48aa4d9e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Skate Offer",
+        "height": 1440,
+        "md5": "3cb81e4fa7b13461330896618583fa74",
+        "size": 909652,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-08-29T11:39:53.645Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-simv0.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Skate Offer",
+        "height": 1600,
+        "md5": "62f739f10cd80133e31683e201dc8db1",
+        "size": 652804,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-08-29T11:39:58.392Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/79c56b7b7fa5447ba6e76ab0e1b5f799/skate-9ikbb.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-11T22:21:18.721Z",
+    "mainGameItemList": [],
+    "namespace": "952a41ababd44432b9958babf7d78f22",
+    "releaseInfo": [
+      {
+        "appId": "cavalier",
+        "id": "1c6dcbd4dda947d28810a4f407a788a6",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "skate.\u2122",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

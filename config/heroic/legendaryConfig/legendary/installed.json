@@ -61,6 +61,60 @@
     "use_signed_url": false,
     "version": "EGS_11323"
   },
+  "41869934302e4b8cafac2d3c0e7c293d": {
+    "app_name": "41869934302e4b8cafac2d3c0e7c293d",
+    "base_urls": [
+      "https://egdownload.fastly-edge.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default",
+      "https://epicgames-download1.akamaized.net/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default",
+      "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default"
+    ],
+    "can_run_offline": true,
+    "egl_guid": "",
+    "executable": "launcher_epic.exe",
+    "install_path": "/home/deepanshu/Games/Heroic/GenshinImpact",
+    "install_size": 507766470,
+    "install_tags": [],
+    "is_dlc": false,
+    "launch_parameters": "",
+    "manifest_path": null,
+    "needs_verification": false,
+    "platform": "Windows",
+    "prereq_info": null,
+    "requires_ot": false,
+    "save_path": null,
+    "save_timestamp": null,
+    "title": "Genshin Impact",
+    "uninstaller": null,
+    "use_signed_url": false,
+    "version": "129"
+  },
+  "86ae9acccf8443e18fca6950e0181288": {
+    "app_name": "86ae9acccf8443e18fca6950e0181288",
+    "base_urls": [
+      "https://egdownload.fastly-edge.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default",
+      "https://epicgames-download1.akamaized.net/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default",
+      "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/6f3979ff608f42e286c83507a69b27f5/default"
+    ],
+    "can_run_offline": true,
+    "egl_guid": "",
+    "executable": "launcher_epic.exe",
+    "install_path": "/home/deepanshu/Games/Heroic/HonkaiStarRail",
+    "install_size": 499698974,
+    "install_tags": [],
+    "is_dlc": false,
+    "launch_parameters": "{enable_pay:true}",
+    "manifest_path": null,
+    "needs_verification": false,
+    "platform": "Windows",
+    "prereq_info": null,
+    "requires_ot": false,
+    "save_path": null,
+    "save_timestamp": null,
+    "title": "Honkai: Star Rail",
+    "uninstaller": null,
+    "use_signed_url": false,
+    "version": "4.7.0"
+  },
   "Sugar": {
     "app_name": "Sugar",
     "base_urls": [

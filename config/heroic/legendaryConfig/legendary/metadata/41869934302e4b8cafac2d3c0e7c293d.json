@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "41869934302e4b8cafac2d3c0e7c293d",
       "asset_id": "41869934302e4b8cafac2d3c0e7c293d",
-      "build_version": "123",
+      "build_version": "129",
       "catalog_item_id": "7d690c122fde4c60bed85405f343ad10",
       "label_name": "Live-Windows",
       "metadata": {
@@ -15,7 +15,11 @@
       "sidecar_rev": 1
     }
   },
-  "base_urls": [],
+  "base_urls": [
+    "https://egdownload.fastly-edge.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default",
+    "https://epicgames-download1.akamaized.net/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default",
+    "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-wlaqew5gv79ufa3slnqhhsqbpjdvnb/99dc46c68ea14324964a856d18dcac5b/default"
+  ],
   "metadata": {
     "ageGatings": {},
     "applicationId": "fghi4567wTpi8eThGK1VsSmDIRr7pcy2",
@@ -121,6 +125,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "addons"
@@ -165,6 +170,7 @@
         "unsearchable": true
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -203,6 +209,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -241,6 +248,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -279,6 +287,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -363,6 +372,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -401,6 +411,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -439,6 +450,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -477,6 +489,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -515,6 +528,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -553,6 +567,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -591,6 +606,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -629,6 +645,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -667,6 +684,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -705,6 +723,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -743,6 +762,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -781,6 +801,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -819,6 +840,7 @@
         "useCount": 1
       },
       {
+        "ageGatings": {},
         "categories": [
           {
             "path": "audience"
@@ -887,7 +909,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-06-30T21:50:25.510Z",
+    "lastModifiedDate": "2026-11-03T21:50:43.017Z",
     "mainGameItemList": [],
     "namespace": "879b0d8776ab46a59a129983ba78f0ce",
     "releaseInfo": [
