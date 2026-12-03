@@ -40,7 +40,6 @@
 	"__timestamp": {
 		"Fortnite": "Fri Apr 17 2026 08:46:09 GMT+0530 (India Standard Time)",
 		"Tom Clancy’s Rainbow Six Siege": "Thu Apr 30 2026 23:17:13 GMT+0530 (India Standard Time)",
-		"Rocket League": "Mon May 04 2026 01:02:09 GMT+0530 (India Standard Time)",
 		"Fall Guys": "Wed May 13 2026 23:12:14 GMT+0530 (India Standard Time)",
 		"need for speed most wanted": "Sun May 17 2026 17:19:55 GMT+0530 (India Standard Time)",
 		"Hone": "Sun May 17 2026 17:53:53 GMT+0530 (India Standard Time)",
@@ -56,7 +55,8 @@
 		"Genshin Impact": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)",
 		"Aniimo": "Thu Dec 03 2026 17:07:30 GMT+0530 (India Standard Time)",
 		"Bread and Fred": "Thu Dec 03 2026 17:10:00 GMT+0530 (India Standard Time)",
-		"Breathedge": "Thu Dec 03 2026 18:28:53 GMT+0530 (India Standard Time)"
+		"Breathedge": "Thu Dec 03 2026 18:28:53 GMT+0530 (India Standard Time)",
+		"Rocket League": "Thu Dec 03 2026 19:06:02 GMT+0530 (India Standard Time)"
 	},
 	"Tom Clancy’s Rainbow Six Siege": {
 		"pcgamingwiki": null,
@@ -70,18 +70,6 @@
 			"steamDeckCatagory": 1
 		},
 		"umuId": null
-	},
-	"Rocket League": {
-		"pcgamingwiki": null,
-		"applegamingwiki": null,
-		"howlongtobeat": null,
-		"gamesdb": {
-			"steamID": "252950"
-		},
-		"steamInfo": {
-			"steamDeckCatagory": 3
-		},
-		"umuId": "umu-252950"
 	},
 	"Fall Guys": {
 		"pcgamingwiki": null,
@@ -242,5 +230,18 @@
 			"steamDeckCatagory": 1
 		},
 		"umuId": "umu-738520"
+	},
+	"Rocket League": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": "252950"
+		},
+		"steamInfo": {
+			"compatibilityLevel": "platinum",
+			"steamDeckCatagory": 3
+		},
+		"umuId": "umu-252950"
 	}
 }

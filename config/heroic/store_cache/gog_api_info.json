@@ -796,7 +796,7 @@
 	"__timestamp": {
 		"epic_Fortnite": "Fri Apr 17 2026 08:46:06 GMT+0530 (India Standard Time)",
 		"epic_Carnation": "Thu Apr 30 2026 23:17:12 GMT+0530 (India Standard Time)",
-		"epic_Sugar": "Mon May 04 2026 01:02:08 GMT+0530 (India Standard Time)",
+		"epic_Sugar": "Thu Dec 03 2026 19:06:01 GMT+0530 (India Standard Time)",
 		"epic_0a2d9f6403244d12969e11da6713137b": "Wed May 13 2026 23:12:13 GMT+0530 (India Standard Time)",
 		"epic_87be9bd6707748888bce1f79b025c5dd": "Tue Oct 06 2026 21:35:28 GMT+0530 (India Standard Time)",
 		"epic_a3f73f8dcd81421eb2eacce130aa0ca7": "Fri Aug 28 2026 21:36:42 GMT+0530 (India Standard Time)",
@@ -1802,7 +1802,9 @@
 				"55484181907094322",
 				"55487209929209827"
 			],
-			"mods_ids": [],
+			"mods_ids": {
+				"17": "59679918786446607"
+			},
 			"first_release_date": "2015-07-06T00:00:00+0000",
 			"releases": [
 				{
@@ -2065,6 +2067,76 @@
 					"availability": 0
 				},
 				{
+					"id": "59795794736212431",
+					"platform_id": "psn",
+					"external_id": "CUSA02837_00",
+					"release_per_platform_id": "psn_CUSA02837_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794738109284",
+					"platform_id": "psn",
+					"external_id": "CUSA13031_00",
+					"release_per_platform_id": "psn_CUSA13031_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794738234058",
+					"platform_id": "psn",
+					"external_id": "CUSA03686_00",
+					"release_per_platform_id": "psn_CUSA03686_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794739258566",
+					"platform_id": "psn",
+					"external_id": "CUSA05270_00",
+					"release_per_platform_id": "psn_CUSA05270_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794741539684",
+					"platform_id": "psn",
+					"external_id": "CUSA10695_00",
+					"release_per_platform_id": "psn_CUSA10695_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794742239010",
+					"platform_id": "psn",
+					"external_id": "CUSA05310_00",
+					"release_per_platform_id": "psn_CUSA05310_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794749989457",
+					"platform_id": "psn",
+					"external_id": "CUSA10690_00",
+					"release_per_platform_id": "psn_CUSA10690_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794751993733",
+					"platform_id": "psn",
+					"external_id": "CUSA12970_00",
+					"release_per_platform_id": "psn_CUSA12970_00",
+					"availability": 0
+				},
+				{
+					"id": "59795794753290337",
+					"platform_id": "psn",
+					"external_id": "CUSA12808_00",
+					"release_per_platform_id": "psn_CUSA12808_00",
+					"availability": 0
+				},
+				{
+					"id": "59830359370083063",
+					"platform_id": "winstore",
+					"external_id": "C125W9BG2K0V",
+					"release_per_platform_id": "winstore_C125W9BG2K0V",
+					"availability": 0
+				},
+				{
 					"id": "51154132383216479",
 					"platform_id": "generic",
 					"external_id": "51154132383216479",
@@ -2263,16 +2335,16 @@
 				"url_format": "https://images.gog.com/ca8df85fb30e736ecb20f757e33255f6b5eaae65fa1fbf24237e6297decf2c97{formatter}.{ext}?namespace=gamesdb"
 			},
 			"vertical_cover": {
-				"url_format": "https://images.gog.com/4b59cb2ead25846e322642d1284c9ca550e8dd9d9eec398d08b3c5a420286d92{formatter}.{ext}?namespace=gamesdb"
+				"url_format": "https://images.gog.com/f6a41d91909d5def89b962ed16ad069080f4055c379a062b206f9cd0a68f6b85{formatter}.{ext}?namespace=gamesdb"
 			},
 			"cover": {
-				"url_format": "https://images.gog.com/4b59cb2ead25846e322642d1284c9ca550e8dd9d9eec398d08b3c5a420286d92{formatter}.{ext}?namespace=gamesdb"
+				"url_format": "https://images.gog.com/f6a41d91909d5def89b962ed16ad069080f4055c379a062b206f9cd0a68f6b85{formatter}.{ext}?namespace=gamesdb"
 			},
 			"logo": {
 				"url_format": "https://images.gog.com/9c475b568ab1624d9a02b82f64b4d62f0ae90b5adf9d9f4a3de618df63036a91{formatter}.{ext}?namespace=gamesdb"
 			},
 			"square_icon": {
-				"url_format": "https://images.gog.com/7e08a2f3f5128e356fc628a93b92f6cd0be0bb944b6402a600080734f73e3ea0{formatter}.{ext}?namespace=gamesdb"
+				"url_format": "https://images.gog.com/b0f188e7b339410b0cae33ab90734d65bc046d3bbd86a7051e35cb2882a76049{formatter}.{ext}?namespace=gamesdb"
 			},
 			"global_popularity_all_time": 0,
 			"global_popularity_current": 0,
@@ -2327,7 +2399,7 @@
 			"name": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
 			"slug": "supersonic-acrobatic-rocket-powered-battle-cars"
 		},
-		"etag": "W/\"003b9bde55bca845df71f7caf00bf305\""
+		"etag": "W/\"7cd3a2652528193e723c73b8e66e56f2\""
 	},
 	"epic_0a2d9f6403244d12969e11da6713137b": {
 		"id": "55559377005440060",

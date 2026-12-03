@@ -2,7 +2,6 @@
 	"__timestamp": {
 		"Fortnite": "Sat Apr 25 2026 01:44:03 GMT+0530 (India Standard Time)",
 		"602eb4abc8764c87b7f2607a1ef8c18e": "Sun May 03 2026 23:35:58 GMT+0530 (India Standard Time)",
-		"Sugar": "Mon May 04 2026 01:03:15 GMT+0530 (India Standard Time)",
 		"0a2d9f6403244d12969e11da6713137b": "Wed May 13 2026 23:12:19 GMT+0530 (India Standard Time)",
 		"504bf18950934ee197b398f97f2b95f5": "Sun May 17 2026 17:54:03 GMT+0530 (India Standard Time)",
 		"a3f73f8dcd81421eb2eacce130aa0ca7": "Fri Aug 28 2026 21:36:47 GMT+0530 (India Standard Time)",
@@ -12,7 +11,8 @@
 		"2a86a842f0fa46d38228b590b9ea3dc5": "Thu Dec 03 2026 17:07:43 GMT+0530 (India Standard Time)",
 		"0a20ccd3f1b3464da750a4dbf8c80d7c": "Thu Dec 03 2026 18:28:59 GMT+0530 (India Standard Time)",
 		"86ae9acccf8443e18fca6950e0181288": "Thu Dec 03 2026 18:29:18 GMT+0530 (India Standard Time)",
-		"41869934302e4b8cafac2d3c0e7c293d": "Thu Dec 03 2026 18:29:22 GMT+0530 (India Standard Time)"
+		"41869934302e4b8cafac2d3c0e7c293d": "Thu Dec 03 2026 18:29:22 GMT+0530 (India Standard Time)",
+		"Sugar": "Thu Dec 03 2026 19:06:08 GMT+0530 (India Standard Time)"
 	},
 	"Fortnite": {
 		"game": {
@@ -751,73 +751,6 @@
 			"use_signed_urls": false
 		}
 	},
-	"Sugar": {
-		"game": {
-			"app_name": "Sugar",
-			"title": "Rocket League®",
-			"version": "++Prime+Update58.1-CL-515605",
-			"platform_versions": {
-				"Windows": "++Prime+Update58.1-CL-515605"
-			},
-			"cloud_saves_supported": false,
-			"cloud_save_folder": null,
-			"cloud_save_folder_mac": null,
-			"is_dlc": false,
-			"external_activation": null,
-			"launch_options": [
-				{
-					"name": "Launch without Anti-Cheat",
-					"parameters": "-noeac"
-				}
-			],
-			"command_line": null,
-			"owned_dlc": []
-		},
-		"install": {
-			"platform": "Windows",
-			"version": "BC2_Update57+504897",
-			"disk_size": 40035838803,
-			"install_path": "/home/deepanshu/Games/Heroic/rocketleague",
-			"save_path": null,
-			"synced_egl_guid": "",
-			"install_tags": [],
-			"requires_ovt": false,
-			"installed_dlc": []
-		},
-		"manifest": {
-			"size": 4187331,
-			"type": "binary",
-			"version": 21,
-			"feature_level": 21,
-			"app_name": "SugarStaging",
-			"launch_exe": "Binaries/Win64/Launcher.exe",
-			"launch_command": "",
-			"build_version": "++Prime+Update58.1-CL-515605",
-			"build_id": "4XSeKIn4Qk6Ky2ugbTAWIw",
-			"prerequisites": {
-				"ids": [
-					"EAC_Service"
-				],
-				"name": "",
-				"path": "Binaries/Win64/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe",
-				"args": "install e6bcca5b37d0457ca881aec508205542"
-			},
-			"uninstaller": {
-				"path": "Binaries/Win64/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe",
-				"args": "uninstall e6bcca5b37d0457ca881aec508205542"
-			},
-			"install_tags": [
-				""
-			],
-			"num_files": 19909,
-			"num_chunks": 36983,
-			"disk_size": 41227791062,
-			"download_size": 38049337461,
-			"tag_disk_size": [],
-			"tag_download_size": [],
-			"use_signed_urls": false
-		}
-	},
 	"0a2d9f6403244d12969e11da6713137b": {
 		"game": {
 			"app_name": "0a2d9f6403244d12969e11da6713137b",
@@ -1293,6 +1226,73 @@
 			"num_chunks": 459,
 			"disk_size": 507766470,
 			"download_size": 228294769,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"Sugar": {
+		"game": {
+			"app_name": "Sugar",
+			"title": "Rocket League®",
+			"version": "++Prime+Update60.1-CL-533021",
+			"platform_versions": {
+				"Windows": "++Prime+Update60.1-CL-533021"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [
+				{
+					"name": "Launch without Anti-Cheat",
+					"parameters": "-noeac"
+				}
+			],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": {
+			"platform": "Windows",
+			"version": "++Prime+Update58.1-CL-515605",
+			"disk_size": 41227791062,
+			"install_path": "/home/deepanshu/Games/Heroic/rocketleague",
+			"save_path": null,
+			"synced_egl_guid": "",
+			"install_tags": [],
+			"requires_ovt": false,
+			"installed_dlc": []
+		},
+		"manifest": {
+			"size": 4470549,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "SugarStaging",
+			"launch_exe": "Binaries/Win64/Launcher.exe",
+			"launch_command": "",
+			"build_version": "++Prime+Update60.1-CL-533021",
+			"build_id": "ZQZ8wk3IWUi9fUzwjlL3_w",
+			"prerequisites": {
+				"ids": [
+					"EAC_Service"
+				],
+				"name": "",
+				"path": "Binaries/Win64/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe",
+				"args": "install e6bcca5b37d0457ca881aec508205542"
+			},
+			"uninstaller": {
+				"path": "Binaries/Win64/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe",
+				"args": "uninstall e6bcca5b37d0457ca881aec508205542"
+			},
+			"install_tags": [
+				""
+			],
+			"num_files": 21124,
+			"num_chunks": 39625,
+			"disk_size": 44267336990,
+			"download_size": 40778528323,
 			"tag_disk_size": [],
 			"tag_download_size": [],
 			"use_signed_urls": false

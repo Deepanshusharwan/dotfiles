@@ -36,36 +36,6 @@
 			"store_url": "https://www.epicgames.com/store/product/bread-and-fred"
 		},
 		{
-			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
-			"art_cover": "https://cdn1.epicgames.com/08ae29e4f70a4b62aa055e383381aa82/item/egs-breathedge-redruinssoftworks-s1-2560x1440-76fd08cd9c2d-2560x1440-783424f6d4a7f32a0e75fc074f2f928e.jpg",
-			"art_square": "https://cdn1.epicgames.com/08ae29e4f70a4b62aa055e383381aa82/item/EGS_Breathedge_RedRuinsSoftworks_S2-1200x1600-c0559585221ea11c9d48273c3a79b1ba.jpg",
-			"cloud_save_enabled": true,
-			"developer": "Hypetrain Digital",
-			"extra": {
-				"about": {
-					"description": "Breathedge",
-					"shortDescription": ""
-				},
-				"reqs": [],
-				"storeUrl": "https://www.epicgames.com/store/product/breathedge"
-			},
-			"folder_name": "Breathedge",
-			"install": {
-				"install_size": "0",
-				"is_dlc": false
-			},
-			"is_installed": false,
-			"namespace": "08ae29e4f70a4b62aa055e383381aa82",
-			"is_mac_native": false,
-			"save_folder": "{InstallDir}/Breathedge/Saved/SaveGames/",
-			"title": "Breathedge",
-			"canRunOffline": true,
-			"isEAManaged": false,
-			"is_linux_native": false,
-			"runner": "legendary",
-			"store_url": "https://www.epicgames.com/store/product/breathedge"
-		},
-		{
 			"app_name": "0a2d9f6403244d12969e11da6713137b",
 			"art_cover": "https://cdn1.epicgames.com/item/50118b7f954e450f8823df1614b24e80/FGSS04_KeyArt_OfferImageLandscape_2560x1440_2560x1440-89c8edd4ffe307f5d760f286a28c3404",
 			"art_square": "https://cdn1.epicgames.com/item/50118b7f954e450f8823df1614b24e80/FGSS04_KeyArt_OfferImagePortrait_1200x1600_1200x1600-4bd46574e78464352e1f2c55714701f7",
@@ -17345,6 +17315,36 @@
 			"is_linux_native": false,
 			"runner": "legendary",
 			"store_url": "https://www.epicgames.com/store/product/asphalt-legends"
+		},
+		{
+			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
+			"art_cover": "https://cdn1.epicgames.com/08ae29e4f70a4b62aa055e383381aa82/item/egs-breathedge-redruinssoftworks-s1-2560x1440-76fd08cd9c2d-2560x1440-783424f6d4a7f32a0e75fc074f2f928e.jpg",
+			"art_square": "https://cdn1.epicgames.com/08ae29e4f70a4b62aa055e383381aa82/item/EGS_Breathedge_RedRuinsSoftworks_S2-1200x1600-c0559585221ea11c9d48273c3a79b1ba.jpg",
+			"cloud_save_enabled": true,
+			"developer": "Hypetrain Digital",
+			"extra": {
+				"about": {
+					"description": "Breathedge",
+					"shortDescription": ""
+				},
+				"reqs": [],
+				"storeUrl": "https://www.epicgames.com/store/product/breathedge"
+			},
+			"folder_name": "Breathedge",
+			"install": {
+				"install_size": "0",
+				"is_dlc": false
+			},
+			"is_installed": false,
+			"namespace": "08ae29e4f70a4b62aa055e383381aa82",
+			"is_mac_native": false,
+			"save_folder": "{InstallDir}/Breathedge/Saved/SaveGames/",
+			"title": "Breathedge",
+			"canRunOffline": true,
+			"isEAManaged": false,
+			"is_linux_native": false,
+			"runner": "legendary",
+			"store_url": "https://www.epicgames.com/store/product/breathedge"
 		},
 		{
 			"app_name": "6f73f8ed06a74026a84af9c66c4f345f",
@@ -41763,6 +41763,6 @@
 		}
 	],
 	"__timestamp": {
-		"library": "Thu Dec 03 2026 18:29:10 GMT+0530 (India Standard Time)"
+		"library": "Thu Dec 03 2026 19:05:46 GMT+0530 (India Standard Time)"
 	}
 }
