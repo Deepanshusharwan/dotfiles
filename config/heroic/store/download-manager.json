@@ -17461,6 +17461,53 @@
 			"endTime": 1795880585998,
 			"startTime": 1795880512215,
 			"status": "done"
+		},
+		{
+			"params": {
+				"appName": "2a86a842f0fa46d38228b590b9ea3dc5",
+				"path": "/home/deepanshu/Games/Heroic",
+				"installDlcs": [],
+				"sdlList": [],
+				"installLanguage": "",
+				"runner": "legendary",
+				"platformToInstall": "Windows",
+				"gameInfo": {
+					"app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+					"art_cover": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-o3xxu.jpg",
+					"art_square": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-6v9kr.jpg",
+					"cloud_save_enabled": false,
+					"developer": "Atari",
+					"extra": {
+						"about": {
+							"description": "Bread and Fred",
+							"shortDescription": ""
+						},
+						"reqs": [],
+						"storeUrl": "https://www.epicgames.com/store/product/bread-and-fred"
+					},
+					"folder_name": "BreadandFredy2rZ4",
+					"install": {
+						"install_size": "0",
+						"is_dlc": false
+					},
+					"is_installed": false,
+					"namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
+					"is_mac_native": false,
+					"save_folder": "",
+					"title": "Bread and Fred",
+					"canRunOffline": false,
+					"isEAManaged": false,
+					"is_linux_native": false,
+					"runner": "legendary",
+					"store_url": "https://www.epicgames.com/store/product/bread-and-fred"
+				},
+				"size": "370.96 MiB"
+			},
+			"type": "install",
+			"addToQueueTime": 1796297947637,
+			"endTime": 1796298010861,
+			"startTime": 1796297947657,
+			"status": "done"
 		}
 	],
 	"queue": []

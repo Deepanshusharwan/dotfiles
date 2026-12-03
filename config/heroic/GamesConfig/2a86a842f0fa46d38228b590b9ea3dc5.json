@@ -1,5 +1,5 @@
 {
-  "0a20ccd3f1b3464da750a4dbf8c80d7c": {
+  "2a86a842f0fa46d38228b590b9ea3dc5": {
     "autoInstallDxvk": true,
     "autoInstallDxvkNvapi": true,
     "autoInstallVkd3d": true,
@@ -13,7 +13,6 @@
     "nvidiaPrime": false,
     "enviromentOptions": [],
     "wrapperOptions": [],
-    "savesPath": "/home/deepanshu/Games/Heroic/Breathedge/Breathedge/Saved/SaveGames",
     "showFps": false,
     "useGameMode": false,
     "battlEyeRuntime": true,
@@ -26,10 +25,10 @@
     "enableQuickSavesMenu": false,
     "wineVersion": {
       "bin": "/home/deepanshu/.config/heroic/tools/proton/GE-Proton-latest/proton",
-      "name": "GE-Proton-latest",
+      "name": "Proton - GE-Proton-latest",
       "type": "proton"
     },
-    "winePrefix": "/home/deepanshu/Games/Heroic/Prefixes/default/Breathedge",
+    "winePrefix": "/home/deepanshu/Games/Heroic/Prefixes/default/Bread and Fred",
     "wineCrossoverBottle": ""
   },
   "version": "v0",

@@ -1,31 +1,4 @@
 {
-  "0a20ccd3f1b3464da750a4dbf8c80d7c": {
-    "app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
-    "base_urls": [
-      "https://egdownload.fastly-edge.com/Builds/Org/o-p9883lvrpllhyd7sad6tgxv53mdyh5/f4845cccefe54b3c865c68596053a5c0/default",
-      "https://epicgames-download1.akamaized.net/Builds/Org/o-p9883lvrpllhyd7sad6tgxv53mdyh5/f4845cccefe54b3c865c68596053a5c0/default",
-      "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-p9883lvrpllhyd7sad6tgxv53mdyh5/f4845cccefe54b3c865c68596053a5c0/default"
-    ],
-    "can_run_offline": true,
-    "egl_guid": "",
-    "executable": "Breathedge/Binaries/Win64/Breathedge-Win64-Shipping.exe",
-    "install_path": "/home/deepanshu/Games/Heroic/Breathedge",
-    "install_size": 11963473485,
-    "install_tags": [],
-    "is_dlc": false,
-    "launch_parameters": "",
-    "manifest_path": null,
-    "needs_verification": false,
-    "platform": "Windows",
-    "prereq_info": null,
-    "requires_ot": false,
-    "save_path": "/home/deepanshu/Games/Heroic/Breathedge/Breathedge/Saved/SaveGames",
-    "save_timestamp": null,
-    "title": "Breathedge",
-    "uninstaller": null,
-    "use_signed_url": false,
-    "version": "1.0.1.1"
-  },
   "0a2d9f6403244d12969e11da6713137b": {
     "app_name": "0a2d9f6403244d12969e11da6713137b",
     "base_urls": [
@@ -60,6 +33,33 @@
     "uninstaller": null,
     "use_signed_url": false,
     "version": "EGS_11323"
+  },
+  "2a86a842f0fa46d38228b590b9ea3dc5": {
+    "app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+    "base_urls": [
+      "https://egdownload.fastly-edge.com/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default",
+      "https://epicgames-download1.akamaized.net/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default",
+      "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default"
+    ],
+    "can_run_offline": true,
+    "egl_guid": "",
+    "executable": "Bread&Fred.exe",
+    "install_path": "/home/deepanshu/Games/Heroic/BreadandFredy2rZ4",
+    "install_size": 1041794383,
+    "install_tags": [],
+    "is_dlc": false,
+    "launch_parameters": "",
+    "manifest_path": null,
+    "needs_verification": false,
+    "platform": "Windows",
+    "prereq_info": null,
+    "requires_ot": false,
+    "save_path": null,
+    "save_timestamp": null,
+    "title": "Bread and Fred",
+    "uninstaller": null,
+    "use_signed_url": false,
+    "version": "1.2.14"
   },
   "41869934302e4b8cafac2d3c0e7c293d": {
     "app_name": "41869934302e4b8cafac2d3c0e7c293d",

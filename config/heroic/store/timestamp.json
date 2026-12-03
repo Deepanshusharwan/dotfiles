@@ -68,5 +68,10 @@
 		"firstPlayed": "2026-11-28T15:43:13.001Z",
 		"lastPlayed": "2026-11-28T15:45:30.978Z",
 		"totalPlayed": 0
+	},
+	"2a86a842f0fa46d38228b590b9ea3dc5": {
+		"firstPlayed": "2026-12-03T11:44:40.821Z",
+		"lastPlayed": "2026-12-03T11:54:07.882Z",
+		"totalPlayed": 9
 	}
 }

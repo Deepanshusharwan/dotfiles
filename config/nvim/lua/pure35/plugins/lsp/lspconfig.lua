@@ -105,22 +105,22 @@ return {
 					"svelte",
 				},
 			},
-			pylsp = {
-				settings = {
-					pylsp = {
-						plugins = {
-							pycodestyle = { enabled = false, maxLineLength = 100 },
-							pyflakes = { enabled = false },
-							autopep8 = { enabled = false },
-							yapf = { enabled = false },
-							mccabe = { enabled = false },
-							pylsp_mypy = { enabled = true },
-							pylsp_black = { enabled = false },
-							pylsp_isort = { enabled = false },
-							rope = { enabled = false },
-							rope_autoimport = { enabled = false },
-						},
-					},
+			-- Python: ruff (lint/format, tiny) + pyrefly (completion/defs/types, Rust, light)
+			ruff = {},
+			pyrefly = {},
+			-- Go: gopls in daemon mode, so every nvim instance shares one gopls process
+			gopls = {
+				cmd = { "gopls", "-remote=auto" },
+			},
+			-- C/C++: keep clangd light (no background index, few threads, PCH on disk)
+			clangd = {
+				cmd = {
+					"clangd",
+					"--background-index=false",
+					"-j=2",
+					"--pch-storage=disk",
+					"--malloc-trim",
+					"--clang-tidy=false",
 				},
 			},
 		}
@@ -137,19 +137,6 @@ return {
 			-- Enable server so it auto-attaches
 			vim.lsp.enable(name)
 		end
-
-		---------------------------------------------------------------------------
-		-- Disable hover for Ruff (same as your version)
-		---------------------------------------------------------------------------
-		vim.api.nvim_create_autocmd("LspAttach", {
-			group = vim.api.nvim_create_augroup("lsp_attach_disable_ruff_hover", { clear = true }),
-			callback = function(args)
-				local client = vim.lsp.get_client_by_id(args.data.client_id)
-				if client and client.name == "ruff" then
-					client.server_capabilities.hoverProvider = false
-				end
-			end,
-		})
 
 		---------------------------------------------------------------------------
 		-- Diagnostics config

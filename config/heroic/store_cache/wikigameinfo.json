@@ -47,14 +47,16 @@
 		"silksong": "Wed Jun 10 2026 20:23:53 GMT+0530 (India Standard Time)",
 		"Lethal Company": "Wed Aug 05 2026 11:16:24 GMT+0530 (India Standard Time)",
 		"Targeted - 10 Days": "Fri Aug 28 2026 21:36:43 GMT+0530 (India Standard Time)",
-		"Breathedge": "Fri Aug 28 2026 22:39:44 GMT+0530 (India Standard Time)",
 		"Poppy Playtime": "Tue Oct 06 2026 21:34:41 GMT+0530 (India Standard Time)",
 		"Neverwinter": "Tue Oct 06 2026 21:35:29 GMT+0530 (India Standard Time)",
 		"skate": {
 			"": "Sat Nov 28 2026 20:43:25 GMT+0530 (India Standard Time)"
 		},
 		"Honkai Star Rail": "Sat Nov 28 2026 21:09:32 GMT+0530 (India Standard Time)",
-		"Genshin Impact": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)"
+		"Genshin Impact": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)",
+		"Aniimo": "Thu Dec 03 2026 17:07:30 GMT+0530 (India Standard Time)",
+		"Bread and Fred": "Thu Dec 03 2026 17:10:00 GMT+0530 (India Standard Time)",
+		"Breathedge": "Thu Dec 03 2026 18:28:53 GMT+0530 (India Standard Time)"
 	},
 	"Tom Clancy’s Rainbow Six Siege": {
 		"pcgamingwiki": null,
@@ -147,19 +149,6 @@
 		},
 		"umuId": null
 	},
-	"Breathedge": {
-		"pcgamingwiki": null,
-		"applegamingwiki": null,
-		"howlongtobeat": null,
-		"gamesdb": {
-			"steamID": "738520"
-		},
-		"steamInfo": {
-			"compatibilityLevel": "gold",
-			"steamDeckCatagory": 1
-		},
-		"umuId": "umu-738520"
-	},
 	"Poppy Playtime": {
 		"pcgamingwiki": null,
 		"applegamingwiki": null,
@@ -214,5 +203,44 @@
 		},
 		"steamInfo": null,
 		"umuId": "umu-7d690c122fde4c60bed85405f343ad10"
+	},
+	"Aniimo": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": "4126040"
+		},
+		"steamInfo": {
+			"compatibilityLevel": "platinum",
+			"steamDeckCatagory": 2
+		},
+		"umuId": null
+	},
+	"Bread and Fred": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": "1607680"
+		},
+		"steamInfo": {
+			"compatibilityLevel": "gold",
+			"steamDeckCatagory": 2
+		},
+		"umuId": null
+	},
+	"Breathedge": {
+		"pcgamingwiki": null,
+		"applegamingwiki": null,
+		"howlongtobeat": null,
+		"gamesdb": {
+			"steamID": "738520"
+		},
+		"steamInfo": {
+			"compatibilityLevel": "gold",
+			"steamDeckCatagory": 1
+		},
+		"umuId": "umu-738520"
 	}
 }

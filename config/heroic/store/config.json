@@ -62,12 +62,16 @@
 	"window-props": {
 		"x": 0,
 		"y": 0,
-		"width": 1722,
-		"height": 936,
+		"width": 1270,
+		"height": 1404,
 		"maximized": true
 	},
 	"games": {
 		"recent": [
+			{
+				"appName": "2a86a842f0fa46d38228b590b9ea3dc5",
+				"title": "Bread and Fred"
+			},
 			{
 				"appName": "41869934302e4b8cafac2d3c0e7c293d",
 				"title": "Genshin Impact"

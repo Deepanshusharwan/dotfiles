@@ -1,0 +1,93 @@
+{
+  "app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+  "app_title": "Bread and Fred",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+      "asset_id": "2a86a842f0fa46d38228b590b9ea3dc5",
+      "build_version": "1.2.14",
+      "catalog_item_id": "f08d52644fed4412962cfbb5d1ad792d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "8539a51a39b9423588f575af2948fa39"
+      },
+      "namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [
+    "https://egdownload.fastly-edge.com/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default",
+    "https://epicgames-download1.akamaized.net/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default",
+    "https://egs-cloudfront-chunks.epicgamescdn.com/Builds/Org/o-xh5dj82gy56frdyzfntt85yf5clm2c/545b4dd8bb364c12b719268198a93ef3/default"
+  ],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-02-07T20:15:05.782Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "BreadandFredy2rZ4"
+      }
+    },
+    "description": "Bread and Fred",
+    "developer": "Atari",
+    "developerId": "o-bhpk86rgthezed539g3hb5avacecqt",
+    "endOfSupport": false,
+    "entitlementName": "f08d52644fed4412962cfbb5d1ad792d",
+    "entitlementType": "EXECUTABLE",
+    "id": "f08d52644fed4412962cfbb5d1ad792d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Bread and Fred Offer",
+        "height": 1440,
+        "md5": "7952cb002b70549584c6ee7a0761063e",
+        "size": 2507545,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-05-23T13:22:50.346Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-o3xxu.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Bread and Fred Offer",
+        "height": 1600,
+        "md5": "bc82888825cc9f463557804430c33583",
+        "size": 1253244,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-05-23T13:22:50.455Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-6v9kr.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-08-03T16:02:27.577Z",
+    "mainGameItemList": [],
+    "namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
+    "releaseInfo": [
+      {
+        "appId": "2a86a842f0fa46d38228b590b9ea3dc5",
+        "id": "462c02285cdd43218bd171b1fb79fcb4",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Bread and Fred",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "68c9b48cea324071a7a915d0663350cd"
+    },
+    "rev": 1
+  }
+}

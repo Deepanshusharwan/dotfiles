@@ -19,7 +19,19 @@ return {
 				graphql = { "prettier" },
 				liquid = { "prettier" },
 				lua = { "stylua" },
-				--				python = { "ruff_fix", "ruff_format", "ruff_organize_imports" },
+				python = { "ruff_organize_imports", "ruff_format" },
+				go = { "goimports", "gofumpt" },
+				c = { "clang-format" },
+				cpp = { "clang-format" },
+			},
+			formatters = {
+				-- no line wrapping: ruff's max line-length (320) / clang-format ColumnLimit 0
+				ruff_format = {
+					prepend_args = { "--config", "line-length=320" },
+				},
+				["clang-format"] = {
+					prepend_args = { "--fallback-style={BasedOnStyle: LLVM, ColumnLimit: 0}" },
+				},
 			},
 			-- format_on_save = {
 			--   lsp_fallback = true,

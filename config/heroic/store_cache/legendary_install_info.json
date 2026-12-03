@@ -6,11 +6,13 @@
 		"0a2d9f6403244d12969e11da6713137b": "Wed May 13 2026 23:12:19 GMT+0530 (India Standard Time)",
 		"504bf18950934ee197b398f97f2b95f5": "Sun May 17 2026 17:54:03 GMT+0530 (India Standard Time)",
 		"a3f73f8dcd81421eb2eacce130aa0ca7": "Fri Aug 28 2026 21:36:47 GMT+0530 (India Standard Time)",
-		"0a20ccd3f1b3464da750a4dbf8c80d7c": "Fri Aug 28 2026 21:38:13 GMT+0530 (India Standard Time)",
 		"246eeb03ef15431f8ea95c6c7ae1e2ca": "Tue Oct 06 2026 21:34:47 GMT+0530 (India Standard Time)",
 		"87be9bd6707748888bce1f79b025c5dd": "Tue Oct 06 2026 21:35:33 GMT+0530 (India Standard Time)",
-		"86ae9acccf8443e18fca6950e0181288": "Sat Nov 28 2026 21:09:36 GMT+0530 (India Standard Time)",
-		"41869934302e4b8cafac2d3c0e7c293d": "Sat Nov 28 2026 21:10:29 GMT+0530 (India Standard Time)"
+		"13ac50a009be47a7a6de50354c19ff5b": "Thu Dec 03 2026 17:07:39 GMT+0530 (India Standard Time)",
+		"2a86a842f0fa46d38228b590b9ea3dc5": "Thu Dec 03 2026 17:07:43 GMT+0530 (India Standard Time)",
+		"0a20ccd3f1b3464da750a4dbf8c80d7c": "Thu Dec 03 2026 18:28:59 GMT+0530 (India Standard Time)",
+		"86ae9acccf8443e18fca6950e0181288": "Thu Dec 03 2026 18:29:18 GMT+0530 (India Standard Time)",
+		"41869934302e4b8cafac2d3c0e7c293d": "Thu Dec 03 2026 18:29:22 GMT+0530 (India Standard Time)"
 	},
 	"Fortnite": {
 		"game": {
@@ -969,48 +971,6 @@
 			"use_signed_urls": false
 		}
 	},
-	"0a20ccd3f1b3464da750a4dbf8c80d7c": {
-		"game": {
-			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
-			"title": "Breathedge",
-			"version": "1.0.1.1",
-			"platform_versions": {
-				"Windows": "1.0.1.1"
-			},
-			"cloud_saves_supported": true,
-			"cloud_save_folder": "{InstallDir}/Breathedge/Saved/SaveGames/",
-			"cloud_save_folder_mac": null,
-			"is_dlc": false,
-			"external_activation": null,
-			"launch_options": [],
-			"command_line": null,
-			"owned_dlc": []
-		},
-		"install": null,
-		"manifest": {
-			"size": 2138900,
-			"type": "binary",
-			"version": 17,
-			"feature_level": 17,
-			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
-			"launch_exe": "Breathedge/Binaries/Win64/Breathedge-Win64-Shipping.exe",
-			"launch_command": "",
-			"build_version": "1.0.1.1",
-			"build_id": "AeQ6MJJI8HxTJZEfRq9eDPgdR_g",
-			"prerequisites": null,
-			"uninstaller": null,
-			"install_tags": [
-				""
-			],
-			"num_files": 43621,
-			"num_chunks": 11286,
-			"disk_size": 11963473485,
-			"download_size": 7621051170,
-			"tag_disk_size": [],
-			"tag_download_size": [],
-			"use_signed_urls": false
-		}
-	},
 	"246eeb03ef15431f8ea95c6c7ae1e2ca": {
 		"game": {
 			"app_name": "246eeb03ef15431f8ea95c6c7ae1e2ca",
@@ -1095,6 +1055,145 @@
 			"use_signed_urls": false
 		}
 	},
+	"13ac50a009be47a7a6de50354c19ff5b": {
+		"game": {
+			"app_name": "13ac50a009be47a7a6de50354c19ff5b",
+			"title": "Aniimo",
+			"version": "1.1.1-3934365",
+			"platform_versions": {
+				"Windows": "1.1.1-3934365"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 4982632,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "13ac50a009be47a7a6de50354c19ff5b",
+			"launch_exe": "Aniimo.exe",
+			"launch_command": "",
+			"build_version": "1.1.1-3934365",
+			"build_id": "HucMHWvzVkCm4v6LzqQVPw",
+			"prerequisites": null,
+			"uninstaller": {
+				"path": "UninstallCleaner.bat",
+				"args": "RUN_BY_EPIC"
+			},
+			"install_tags": [
+				""
+			],
+			"num_files": 34752,
+			"num_chunks": 36051,
+			"disk_size": 37980130734,
+			"download_size": 36235705853,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"2a86a842f0fa46d38228b590b9ea3dc5": {
+		"game": {
+			"app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+			"title": "Bread and Fred",
+			"version": "1.2.14",
+			"platform_versions": {
+				"Windows": "1.2.14"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 85792,
+			"type": "binary",
+			"version": 17,
+			"feature_level": 17,
+			"app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+			"launch_exe": "Bread&Fred.exe",
+			"launch_command": "",
+			"build_version": "1.2.14",
+			"build_id": "KvEJ6SOGfKY4KYYBq_aiWtBGiaU",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 458,
+			"num_chunks": 995,
+			"disk_size": 1041794383,
+			"download_size": 388976058,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
+	"0a20ccd3f1b3464da750a4dbf8c80d7c": {
+		"game": {
+			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
+			"title": "Breathedge",
+			"version": "1.1.0.3",
+			"platform_versions": {
+				"Windows": "1.1.0.3"
+			},
+			"cloud_saves_supported": true,
+			"cloud_save_folder": "{InstallDir}/Breathedge/Saved/SaveGames/",
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": {
+			"platform": "Windows",
+			"version": "1.0.1.1",
+			"disk_size": 11963473485,
+			"install_path": "/home/deepanshu/Games/Heroic/Breathedge",
+			"save_path": "/home/deepanshu/Games/Heroic/Breathedge/Breathedge/Saved/SaveGames",
+			"synced_egl_guid": "",
+			"install_tags": [],
+			"requires_ovt": false,
+			"installed_dlc": []
+		},
+		"manifest": {
+			"size": 483279,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "0a20ccd3f1b3464da750a4dbf8c80d7c",
+			"launch_exe": "Breathedge.exe",
+			"launch_command": "",
+			"build_version": "1.1.0.3",
+			"build_id": "Dauv_kLjzkSSMRLpNyjRGQ",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 88,
+			"num_chunks": 7372,
+			"disk_size": 7730036526,
+			"download_size": 7039083294,
+			"tag_disk_size": [],
+			"tag_download_size": [],
+			"use_signed_urls": false
+		}
+	},
 	"86ae9acccf8443e18fca6950e0181288": {
 		"game": {
 			"app_name": "86ae9acccf8443e18fca6950e0181288",
@@ -1112,7 +1211,17 @@
 			"command_line": null,
 			"owned_dlc": []
 		},
-		"install": null,
+		"install": {
+			"platform": "Windows",
+			"version": "4.7.0",
+			"disk_size": 499698974,
+			"install_path": "/home/deepanshu/Games/Heroic/HonkaiStarRail",
+			"save_path": null,
+			"synced_egl_guid": "",
+			"install_tags": [],
+			"requires_ovt": false,
+			"installed_dlc": []
+		},
 		"manifest": {
 			"size": 34603,
 			"type": "binary",
@@ -1154,7 +1263,17 @@
 			"command_line": null,
 			"owned_dlc": []
 		},
-		"install": null,
+		"install": {
+			"platform": "Windows",
+			"version": "129",
+			"disk_size": 507766470,
+			"install_path": "/home/deepanshu/Games/Heroic/GenshinImpact",
+			"save_path": null,
+			"synced_egl_guid": "",
+			"install_tags": [],
+			"requires_ovt": false,
+			"installed_dlc": []
+		},
 		"manifest": {
 			"size": 42406,
 			"type": "binary",

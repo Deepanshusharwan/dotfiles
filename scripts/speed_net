@@ -1,8 +1,8 @@
 #!/bin/sh
 
-# Module showing network traffic. Shows how much data has been received (RX) or
-# transmitted (TX) since the previous time this script ran. So if run every
-# second, gives network traffic per second.
+# Module showing network traffic. Shows how much data is being received (RX) and
+# transmitted (TX) per second, refreshing every second for one hour.
+# Usage: speed_net [seconds]   (default: 3600). Press Ctrl+C to stop early.
 
 case $BLOCK_BUTTON in
 	1) setsid -f "$TERMINAL" -e bmon ;;
@@ -11,19 +11,31 @@ case $BLOCK_BUTTON in
 	6) "$TERMINAL" -e "$EDITOR" "$0" ;;
 esac
 
-update() {
+total() {
     sum=0
     for arg; do
         read -r i < "$arg"
         sum=$(( sum + i ))
     done
-    cache=/tmp/${1##*/}
-    [ -f "$cache" ] && read -r old < "$cache" || old=0
-    printf %d\\n "$sum" > "$cache"
-    printf %d\\n $(( sum - old ))
+    printf %d\\n "$sum"
 }
 
-rx=$(update /sys/class/net/[ew]*/statistics/rx_bytes)
-tx=$(update /sys/class/net/[ew]*/statistics/tx_bytes)
+duration=${1:-3600}
+end=$(( $(date +%s) + duration ))
 
-printf "🔻%4sB 🔺%4sB\\n" $(numfmt --to=iec $rx $tx)
+old_rx=$(total /sys/class/net/[ew]*/statistics/rx_bytes)
+old_tx=$(total /sys/class/net/[ew]*/statistics/tx_bytes)
+
+trap 'echo; exit 0' INT TERM
+
+while [ "$(date +%s)" -lt "$end" ]; do
+    sleep 1
+    rx=$(total /sys/class/net/[ew]*/statistics/rx_bytes)
+    tx=$(total /sys/class/net/[ew]*/statistics/tx_bytes)
+    # \r returns to the start of the line, \033[K clears what was there
+    printf '\r\033[K🔻%6sB/s 🔺%6sB/s' \
+        $(numfmt --to=iec $(( rx - old_rx )) $(( tx - old_tx )))
+    old_rx=$rx
+    old_tx=$tx
+done
+echo

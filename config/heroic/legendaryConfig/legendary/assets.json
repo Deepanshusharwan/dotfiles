@@ -13,7 +13,7 @@
     {
       "app_name": "575efd0b5dd54429b035ffc8fe2d36d0",
       "asset_id": "575efd0b5dd54429b035ffc8fe2d36d0",
-      "build_version": "1.1.4117081",
+      "build_version": "1.1.4159728",
       "catalog_item_id": "27556e7cd968479daee8cc7bd77aebdd",
       "label_name": "Live-Windows",
       "metadata": {
@@ -34,6 +34,18 @@
         "update_type": "PATCH"
       },
       "namespace": "3e2c28241611405aa231308a39bee638",
+      "sidecar_rev": 1
+    },
+    {
+      "app_name": "ab68facc57fa457a9832de2a982048e9",
+      "asset_id": "ab68facc57fa457a9832de2a982048e9",
+      "build_version": "6.0.13.56726",
+      "catalog_item_id": "ec87baa53b3c49919ef81ba972e02add",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "b80826f13571471bab2218432389c594"
+      },
+      "namespace": "441b1561f48746059211ab905f4abc93",
       "sidecar_rev": 1
     },
     {
@@ -83,6 +95,28 @@
         "update_type": "MAJOR"
       },
       "namespace": "6f8addca2fba41539d30094249b6aa91",
+      "sidecar_rev": 1
+    },
+    {
+      "app_name": "2a86a842f0fa46d38228b590b9ea3dc5",
+      "asset_id": "2a86a842f0fa46d38228b590b9ea3dc5",
+      "build_version": "1.2.14",
+      "catalog_item_id": "f08d52644fed4412962cfbb5d1ad792d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "8539a51a39b9423588f575af2948fa39"
+      },
+      "namespace": "7e95faaa77054b80828dd7d64bbeb4ff",
+      "sidecar_rev": 1
+    },
+    {
+      "app_name": "a79746038c6948558274065d24f3faa3",
+      "asset_id": "a79746038c6948558274065d24f3faa3",
+      "build_version": "15.11.0.0.13699633-13700477-multiversion",
+      "catalog_item_id": "b9e23e5fa8e84064b356677022beb37a",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "84c76746bce94effb8e1047fabfd7eb7",
       "sidecar_rev": 1
     },
     {
@@ -186,7 +220,7 @@
     {
       "app_name": "8b6a0e1413744785a43c9f9f9547b4d6",
       "asset_id": "8b6a0e1413744785a43c9f9f9547b4d6",
-      "build_version": "aircombat_windows-epic_16158ef9_2026-11-19_13-03",
+      "build_version": "aircombat_windows-epic_d98f3900_2026-11-23_10-18",
       "catalog_item_id": "37bdf2283730476b89fa027acfab7491",
       "label_name": "Live-Windows",
       "metadata": {},
@@ -208,7 +242,7 @@
     {
       "app_name": "fa4240e57a3c46b39f169041b7811293",
       "asset_id": "fa4240e57a3c46b39f169041b7811293",
-      "build_version": "2153883",
+      "build_version": "2206568",
       "catalog_item_id": "864c7bc2c2394f7dbd1b534aa068ff56",
       "label_name": "Live-Windows",
       "metadata": {},
@@ -218,7 +252,7 @@
     {
       "app_name": "9361c8c6d2f34b42b5f2f61093eedf48",
       "asset_id": "9361c8c6d2f34b42b5f2f61093eedf48",
-      "build_version": "2611.1.2.11",
+      "build_version": "2612.1.1.47",
       "catalog_item_id": "498ff2997ac2491a9fc7c0e95991afd8",
       "label_name": "Live-Windows",
       "metadata": {

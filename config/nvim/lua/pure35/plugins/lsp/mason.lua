@@ -35,7 +35,10 @@ return {
 				"graphql",
 				"emmet_ls",
 				"prismals",
-				"pylsp", -- in place of pyright
+				"ruff",
+				"pyrefly",
+				"gopls",
+				"clangd",
 				"ts_ls",
 				-- "hyprls",
 			},
@@ -46,8 +49,12 @@ return {
 			ensure_installed = {
 				"prettier", -- prettier formatter
 				"stylua", -- lua formatter
-				"black",
-				"pylint",
+				"ruff",
+				"pyrefly",
+				"gopls",
+				"goimports",
+				"gofumpt",
+				"clang-format",
 				"eslint_d",
 			},
 		})

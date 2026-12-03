@@ -211,13 +211,15 @@ This script allows you to search the web from the command line. It opens a new C
 ---
 
 ## speed_net
-This script displays the current network traffic, showing the amount of data received (RX) and transmitted (TX). It is designed to be used with a status bar like i3blocks or Polybar.
+This script displays the current network traffic, showing the amount of data received (RX) and transmitted (TX) per second. It refreshes every second for one hour. Because it keeps running, it is meant to be run in a terminal rather than as a status bar module.
 
 **Usage:**
 ```bash
-./speed_net
+./speed_net [seconds]
 ```
-This script does not accept any command-line arguments.
+- If run without arguments, it runs for one hour.
+- `[seconds]`: How long to run for.
+- Press `Ctrl+C` to stop early.
 
 ---
 

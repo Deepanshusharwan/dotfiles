@@ -5,7 +5,7 @@
     "Windows": {
       "app_name": "575efd0b5dd54429b035ffc8fe2d36d0",
       "asset_id": "575efd0b5dd54429b035ffc8fe2d36d0",
-      "build_version": "1.1.4117081",
+      "build_version": "1.1.4159728",
       "catalog_item_id": "27556e7cd968479daee8cc7bd77aebdd",
       "label_name": "Live-Windows",
       "metadata": {
@@ -64,7 +64,7 @@
         "width": 1200
       }
     ],
-    "lastModifiedDate": "2026-11-27T06:14:38.437Z",
+    "lastModifiedDate": "2026-12-02T06:15:43.175Z",
     "mainGameItemList": [],
     "namespace": "38e211ced4e448a5a653a8d1e13fef18",
     "releaseInfo": [

@@ -800,10 +800,12 @@
 		"epic_0a2d9f6403244d12969e11da6713137b": "Wed May 13 2026 23:12:13 GMT+0530 (India Standard Time)",
 		"epic_87be9bd6707748888bce1f79b025c5dd": "Tue Oct 06 2026 21:35:28 GMT+0530 (India Standard Time)",
 		"epic_a3f73f8dcd81421eb2eacce130aa0ca7": "Fri Aug 28 2026 21:36:42 GMT+0530 (India Standard Time)",
-		"epic_0a20ccd3f1b3464da750a4dbf8c80d7c": "Fri Aug 28 2026 22:39:43 GMT+0530 (India Standard Time)",
+		"epic_0a20ccd3f1b3464da750a4dbf8c80d7c": "Thu Dec 03 2026 18:28:53 GMT+0530 (India Standard Time)",
 		"epic_246eeb03ef15431f8ea95c6c7ae1e2ca": "Tue Oct 06 2026 21:34:41 GMT+0530 (India Standard Time)",
 		"epic_86ae9acccf8443e18fca6950e0181288": "Sat Nov 28 2026 21:09:31 GMT+0530 (India Standard Time)",
-		"epic_41869934302e4b8cafac2d3c0e7c293d": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)"
+		"epic_41869934302e4b8cafac2d3c0e7c293d": "Sat Nov 28 2026 21:10:23 GMT+0530 (India Standard Time)",
+		"epic_13ac50a009be47a7a6de50354c19ff5b": "Thu Dec 03 2026 17:07:29 GMT+0530 (India Standard Time)",
+		"epic_2a86a842f0fa46d38228b590b9ea3dc5": "Thu Dec 03 2026 17:09:59 GMT+0530 (India Standard Time)"
 	},
 	"epic_Carnation": {
 		"id": "52565676397442327",
@@ -3670,6 +3672,13 @@
 					"availability": 0
 				},
 				{
+					"id": "60240405673068248",
+					"platform_id": "test",
+					"external_id": "amzn1.adg.product.eb9378f0-b38b-44d3-bbc4-f35b96059c1a",
+					"release_per_platform_id": "test_amzn1.adg.product.eb9378f0-b38b-44d3-bbc4-f35b96059c1a",
+					"availability": 0
+				},
+				{
 					"id": "51141992382475105",
 					"platform_id": "generic",
 					"external_id": "51141992382475105",
@@ -3890,15 +3899,15 @@
 			"videos": [
 				{
 					"provider": "youtube",
-					"video_id": "2SAI_qmUhmA",
-					"thumbnail_id": "2SAI_qmUhmA",
-					"name": "Trailer"
-				},
-				{
-					"provider": "youtube",
 					"video_id": "58XGHeVuT7k",
 					"thumbnail_id": "58XGHeVuT7k",
 					"name": "Launch Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "2SAI_qmUhmA",
+					"thumbnail_id": "2SAI_qmUhmA",
+					"name": "Trailer"
 				}
 			],
 			"artworks": [
@@ -3965,7 +3974,7 @@
 		"logo": {
 			"url_format": "https://images.gog.com/c60e63dfbbde60ce6222b6822e6c8605354adeeed8f8dd6fc1ada9f29c07b2ed{formatter}.{ext}?namespace=gamesdb"
 		},
-		"etag": "W/\"79dbfefb7ab6eeb68b62a0473fc9657b\""
+		"etag": "W/\"18162902ee436b764320885e652df17d\""
 	},
 	"epic_246eeb03ef15431f8ea95c6c7ae1e2ca": {
 		"id": "58375491557185272",
@@ -5303,5 +5312,829 @@
 			"url_format": "https://images.gog.com/706ccbb1420095c1d1d52b443f230db1abc87bf4018aa8681f1488046e11120f{formatter}.{ext}?namespace=gamesdb"
 		},
 		"etag": "W/\"dba6eb683eb2b88e1fc960ed4e1656a0\""
+	},
+	"epic_13ac50a009be47a7a6de50354c19ff5b": {
+		"id": "60046482558173331",
+		"game_id": "58700293585031268",
+		"platform_id": "epic",
+		"external_id": "13ac50a009be47a7a6de50354c19ff5b",
+		"dlcs_ids": [],
+		"dlcs": [],
+		"parent_id": null,
+		"supported_operating_systems": [
+			{
+				"slug": "windows",
+				"name": "Windows"
+			}
+		],
+		"available_languages": [
+			{
+				"code": "en-US"
+			}
+		],
+		"first_release_date": null,
+		"game": {
+			"id": "58700293585031268",
+			"parent_id": null,
+			"dlcs_ids": [],
+			"mods_ids": [],
+			"first_release_date": "2026-09-16T00:00:00+0000",
+			"releases": [
+				{
+					"id": "58707596153020627",
+					"platform_id": "xboxone",
+					"external_id": "1799950478",
+					"release_per_platform_id": "xboxone_1799950478",
+					"availability": 0
+				},
+				{
+					"id": "59243506859894836",
+					"platform_id": "steam",
+					"external_id": "4126040",
+					"release_per_platform_id": "steam_4126040",
+					"availability": 0
+				},
+				{
+					"id": "60015986406080154",
+					"platform_id": "psn",
+					"external_id": "PPSA35870_00",
+					"release_per_platform_id": "psn_PPSA35870_00",
+					"availability": 0
+				},
+				{
+					"id": "60046482558173331",
+					"platform_id": "epic",
+					"external_id": "13ac50a009be47a7a6de50354c19ff5b",
+					"release_per_platform_id": "epic_13ac50a009be47a7a6de50354c19ff5b",
+					"availability": 0
+				},
+				{
+					"id": "60112142834578781",
+					"platform_id": "test",
+					"external_id": "LOCAL-9AFC29E3B94F",
+					"release_per_platform_id": "test_LOCAL-9AFC29E3B94F",
+					"availability": 0
+				},
+				{
+					"id": "60112229113824605",
+					"platform_id": "test",
+					"external_id": "LOCAL-C15258D33679",
+					"release_per_platform_id": "test_LOCAL-C15258D33679",
+					"availability": 0
+				},
+				{
+					"id": "60114976511052592",
+					"platform_id": "test",
+					"external_id": "LOCAL-59FD74C3C5D9",
+					"release_per_platform_id": "test_LOCAL-59FD74C3C5D9",
+					"availability": 0
+				},
+				{
+					"id": "60114997783950389",
+					"platform_id": "test",
+					"external_id": "LOCAL-1E72BBD91561",
+					"release_per_platform_id": "test_LOCAL-1E72BBD91561",
+					"availability": 0
+				},
+				{
+					"id": "60115009732585070",
+					"platform_id": "test",
+					"external_id": "LOCAL-DE1DFD34F663",
+					"release_per_platform_id": "test_LOCAL-DE1DFD34F663",
+					"availability": 0
+				},
+				{
+					"id": "60115078318215328",
+					"platform_id": "test",
+					"external_id": "LOCAL-40FDA3CBF65E",
+					"release_per_platform_id": "test_LOCAL-40FDA3CBF65E",
+					"availability": 0
+				},
+				{
+					"id": "60115203399910137",
+					"platform_id": "test",
+					"external_id": "LOCAL-194B275BEED7",
+					"release_per_platform_id": "test_LOCAL-194B275BEED7",
+					"availability": 0
+				},
+				{
+					"id": "60115253065315005",
+					"platform_id": "test",
+					"external_id": "LOCAL-74083E293313",
+					"release_per_platform_id": "test_LOCAL-74083E293313",
+					"availability": 0
+				},
+				{
+					"id": "60115290855000284",
+					"platform_id": "test",
+					"external_id": "LOCAL-47AA3831EFD1",
+					"release_per_platform_id": "test_LOCAL-47AA3831EFD1",
+					"availability": 0
+				},
+				{
+					"id": "60115815510319010",
+					"platform_id": "test",
+					"external_id": "LOCAL-10024BD3D2F1",
+					"release_per_platform_id": "test_LOCAL-10024BD3D2F1",
+					"availability": 0
+				},
+				{
+					"id": "60115910533512128",
+					"platform_id": "test",
+					"external_id": "LOCAL-AD91C2AD0DEA",
+					"release_per_platform_id": "test_LOCAL-AD91C2AD0DEA",
+					"availability": 0
+				},
+				{
+					"id": "60117049112637648",
+					"platform_id": "test",
+					"external_id": "LOCAL-8F05F238EE58",
+					"release_per_platform_id": "test_LOCAL-8F05F238EE58",
+					"availability": 0
+				},
+				{
+					"id": "60117465594429415",
+					"platform_id": "test",
+					"external_id": "LOCAL-F6DC5368D2D1",
+					"release_per_platform_id": "test_LOCAL-F6DC5368D2D1",
+					"availability": 0
+				},
+				{
+					"id": "60117493086195579",
+					"platform_id": "test",
+					"external_id": "LOCAL-A97466B1D8AB",
+					"release_per_platform_id": "test_LOCAL-A97466B1D8AB",
+					"availability": 0
+				},
+				{
+					"id": "60117510631221212",
+					"platform_id": "test",
+					"external_id": "LOCAL-FE827BA1BA38",
+					"release_per_platform_id": "test_LOCAL-FE827BA1BA38",
+					"availability": 0
+				},
+				{
+					"id": "60117550803989536",
+					"platform_id": "test",
+					"external_id": "LOCAL-637BDAB3C393",
+					"release_per_platform_id": "test_LOCAL-637BDAB3C393",
+					"availability": 0
+				},
+				{
+					"id": "60117612096931822",
+					"platform_id": "test",
+					"external_id": "LOCAL-0BF2FE28B4C5",
+					"release_per_platform_id": "test_LOCAL-0BF2FE28B4C5",
+					"availability": 0
+				},
+				{
+					"id": "60121167119788154",
+					"platform_id": "test",
+					"external_id": "LOCAL-1D317DC8E2FB",
+					"release_per_platform_id": "test_LOCAL-1D317DC8E2FB",
+					"availability": 0
+				},
+				{
+					"id": "60121529610099504",
+					"platform_id": "test",
+					"external_id": "LOCAL-CCA6E72CCC27",
+					"release_per_platform_id": "test_LOCAL-CCA6E72CCC27",
+					"availability": 0
+				},
+				{
+					"id": "60121965013776877",
+					"platform_id": "test",
+					"external_id": "LOCAL-51DDA3F040EA",
+					"release_per_platform_id": "test_LOCAL-51DDA3F040EA",
+					"availability": 0
+				},
+				{
+					"id": "58700293585031268",
+					"platform_id": "generic",
+					"external_id": "58700293585031268",
+					"release_per_platform_id": "generic_58700293585031268",
+					"availability": 1
+				}
+			],
+			"title": {
+				"*": "Aniimo",
+				"en-US": "Aniimo"
+			},
+			"sorting_title": {
+				"*": "Aniimo",
+				"en-US": "Aniimo"
+			},
+			"type": "game",
+			"developers_ids": [
+				"58734174070458626"
+			],
+			"developers": [
+				{
+					"id": "58734174070458626",
+					"name": "Pawprint Studio",
+					"slug": "pawprint-studio"
+				}
+			],
+			"publishers_ids": [
+				"58734174070458626"
+			],
+			"publishers": [
+				{
+					"id": "58734174070458626",
+					"name": "Pawprint Studio",
+					"slug": "pawprint-studio"
+				}
+			],
+			"genres_ids": [
+				"51071842242881003",
+				"51071842251704278",
+				"51141224673762034"
+			],
+			"genres": [
+				{
+					"id": "51071842242881003",
+					"name": {
+						"*": "Role-playing (RPG)",
+						"en-US": "Role-playing (RPG)"
+					},
+					"slug": "role-playing-rpg"
+				},
+				{
+					"id": "51071842251704278",
+					"name": {
+						"*": "Adventure",
+						"en-US": "Adventure"
+					},
+					"slug": "adventure"
+				},
+				{
+					"id": "51141224673762034",
+					"name": {
+						"*": "Puzzle",
+						"en-US": "Puzzle"
+					},
+					"slug": "puzzle"
+				}
+			],
+			"themes_ids": [
+				"51071842227872529",
+				"51071842231533391",
+				"51071842246739768"
+			],
+			"themes": [
+				{
+					"id": "51071842227872529",
+					"name": {
+						"*": "Open world",
+						"en-US": "Open world"
+					},
+					"slug": "open-world"
+				},
+				{
+					"id": "51071842231533391",
+					"name": {
+						"*": "Action",
+						"en-US": "Action"
+					},
+					"slug": "action"
+				},
+				{
+					"id": "51071842246739768",
+					"name": {
+						"*": "Fantasy",
+						"en-US": "Fantasy"
+					},
+					"slug": "fantasy"
+				}
+			],
+			"screenshots": [
+				{
+					"url_format": "https://images.gog.com/727cf463af558e40acf9037ccf1849073dfe59a6697447bea26301d3a55b0da3{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/2b37d2faab4473baaf87c34c0ba279d33735705d52c5306d4e9cf61a980dbcb6{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/8b2f664b8737f70fc84f32a2c9268e40637c3ac25e8d4aecdd2984a9de141c57{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/1438f62e923778718609fc5b0dd4079100900ddab6ca0ca954eec5b5ed3e19ea{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/dad9607307ca7f68af512d6c944e64ef4ad337195f4f3274d56e1c56b3666cb6{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/692357b766a4af92b05d08528092b2f9ce507dec469479a2c10a180cc84a03ab{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/2118270538151f94314e409ff1d309003f0569f2824d9fa6510b2bb72b164730{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/0089866b577ecbea4eaf1bd36899b94718644821574ffde0d28d8ea2d6ab970e{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/e07cc7bd36c4b1786f241d2c7f2992e77b8e78bdd6f5c4b16c0f3949af9fe7f9{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/c9fc1570c667a8eea39b3acbacfeecb17175c48a38feb3e336c260cb01c7b82d{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/c04416e54cfd4ad250475160bb934721f12edd7602ddf7a51cf8e9cc007056af{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/753fec5abb0def06d5b625bf61d1bda7ba6b7d5c2a46890b024f03444ee735cc{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/7395ba9b62b683a7d2d7b231a7724749e3e2a9d99b373b84dd6b2b725a0597a0{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/9f1ef1cb95e29eaa74591f84eda89d73558023171f2cb0ee01135421ba9a5fdf{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/8d89a5318a18c4f40113cac0d6aade400eadf2693a7572481b3ed2353bbb1fb9{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/59bd4ea23ebe94f5eeb5a8de83d2742733d8272a68ecf31e8f63ce096f199865{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/79e2318e11ac36a2b189fa87a8b233249bf233ecd4297755a9082ecfd9c2bdac{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/35993f88e8a90bae08a282c6a37b27c569b0ceb6a09311f90e8ffe24fd2d1906{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"videos": [
+				{
+					"provider": "youtube",
+					"video_id": "HCOS7ZKgZ8s",
+					"thumbnail_id": "HCOS7ZKgZ8s",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "LMHKfDQfDi4",
+					"thumbnail_id": "LMHKfDQfDi4",
+					"name": "Launch Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "vgLtSXM9KEw",
+					"thumbnail_id": "vgLtSXM9KEw",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "Yh5JH0Yz75E",
+					"thumbnail_id": "Yh5JH0Yz75E",
+					"name": "Announcement Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "ZKVkNmGHGXI",
+					"thumbnail_id": "ZKVkNmGHGXI",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "JOuWSb2S_Eg",
+					"thumbnail_id": "JOuWSb2S_Eg",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "MeuEyXlfCuo",
+					"thumbnail_id": "MeuEyXlfCuo",
+					"name": "Gameplay Trailer"
+				}
+			],
+			"artworks": [
+				{
+					"url_format": "https://images.gog.com/cb8b19c1bf11cebef0825dca2e1fcd16f4d984ecf59f3d4a807d057a3f291827{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/a660be3dad41ae1b8487f70c27964a0d4078f155fc6dd7258395294dd449ec9b{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/eae4d343258109788dc1a2ea6265da42167efe90019d1f56512f661a6aa3ec6e{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/07a1e4ee53967218264435459dadace4d15cdacc793239623a8634421eab9a0e{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/edf77f5833a37d3532ba101756fc6aef8fadcf83ddf6b977733edec4c017dabf{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/047eeb3c35758baaba08e0d9dece9b65b738741153a95fcf0987b663d4c6604d{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"summary": {
+				"*": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!",
+				"en-US": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!"
+			},
+			"visible_in_library": true,
+			"aggregated_rating": null,
+			"game_modes": [
+				{
+					"id": "53051895165351137",
+					"name": "Single player",
+					"slug": "single-player"
+				},
+				{
+					"id": "53051898010278634",
+					"name": "Co-operative",
+					"slug": "co-operative"
+				},
+				{
+					"id": "53051908711988230",
+					"name": "Multiplayer",
+					"slug": "multiplayer"
+				}
+			],
+			"horizontal_artwork": {
+				"url_format": "https://images.gog.com/f6dce028507ffea35312753b0664f008563237e5f866eb4413e62431b46f4b8c{formatter}.{ext}?namespace=gamesdb"
+			},
+			"background": {
+				"url_format": "https://images.gog.com/f6dce028507ffea35312753b0664f008563237e5f866eb4413e62431b46f4b8c{formatter}.{ext}?namespace=gamesdb"
+			},
+			"vertical_cover": {
+				"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+			},
+			"cover": {
+				"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+			},
+			"logo": {
+				"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+			},
+			"icon": {
+				"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+			},
+			"square_icon": {
+				"url_format": "https://images.gog.com/cb8b19c1bf11cebef0825dca2e1fcd16f4d984ecf59f3d4a807d057a3f291827{formatter}.{ext}?namespace=gamesdb"
+			},
+			"global_popularity_all_time": 0,
+			"global_popularity_current": 0,
+			"slug": "animo"
+		},
+		"title": {
+			"*": "Aniimo",
+			"en-US": "Aniimo"
+		},
+		"sorting_title": {
+			"*": "Aniimo",
+			"en-US": "Aniimo"
+		},
+		"type": "game",
+		"summary": {
+			"*": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!",
+			"en-US": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!"
+		},
+		"videos": [],
+		"game_modes": [
+			{
+				"id": "53051895165351137",
+				"name": "Single player",
+				"slug": "single-player"
+			},
+			{
+				"id": "53051898010278634",
+				"name": "Co-operative",
+				"slug": "co-operative"
+			},
+			{
+				"id": "53051908711988230",
+				"name": "Multiplayer",
+				"slug": "multiplayer"
+			}
+		],
+		"icon": {
+			"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+		},
+		"logo": {
+			"url_format": "https://images.gog.com/115db987f2b7be82e62d5562a44d5e03110fc5a4117e5004dcfd2f0a64f383a3{formatter}.{ext}?namespace=gamesdb"
+		},
+		"etag": "W/\"b9138311f7458e82f9e0b4e372cc904c\""
+	},
+	"epic_2a86a842f0fa46d38228b590b9ea3dc5": {
+		"id": "56639832274467982",
+		"game_id": "55531519240575660",
+		"platform_id": "epic",
+		"external_id": "2a86a842f0fa46d38228b590b9ea3dc5",
+		"dlcs_ids": [],
+		"dlcs": [],
+		"parent_id": null,
+		"supported_operating_systems": [
+			{
+				"slug": "osx",
+				"name": "macOS"
+			},
+			{
+				"slug": "windows",
+				"name": "Windows"
+			}
+		],
+		"available_languages": [
+			{
+				"code": "en-US"
+			}
+		],
+		"first_release_date": null,
+		"game": {
+			"id": "55531519240575660",
+			"parent_id": null,
+			"dlcs_ids": [],
+			"mods_ids": [],
+			"first_release_date": "2023-05-23T00:00:00+0000",
+			"releases": [
+				{
+					"id": "55762571801849446",
+					"platform_id": "steam",
+					"external_id": "1607680",
+					"release_per_platform_id": "steam_1607680",
+					"availability": 0
+				},
+				{
+					"id": "56088439435578574",
+					"platform_id": "gog",
+					"external_id": "1089321138",
+					"release_per_platform_id": "gog_1089321138",
+					"availability": 1
+				},
+				{
+					"id": "56130787899676008",
+					"platform_id": "gog",
+					"external_id": "1122367125",
+					"release_per_platform_id": "gog_1122367125",
+					"availability": 1
+				},
+				{
+					"id": "56639832274467982",
+					"platform_id": "epic",
+					"external_id": "2a86a842f0fa46d38228b590b9ea3dc5",
+					"release_per_platform_id": "epic_2a86a842f0fa46d38228b590b9ea3dc5",
+					"availability": 0
+				},
+				{
+					"id": "56842118455387970",
+					"platform_id": "humble",
+					"external_id": "breadfred_steam",
+					"release_per_platform_id": "humble_breadfred_steam",
+					"availability": 0
+				},
+				{
+					"id": "57639182858947999",
+					"platform_id": "humble",
+					"external_id": "breadandfred_bundle_steam",
+					"release_per_platform_id": "humble_breadandfred_bundle_steam",
+					"availability": 0
+				},
+				{
+					"id": "58577840663739198",
+					"platform_id": "test",
+					"external_id": "ad3243-bread-and-fred",
+					"release_per_platform_id": "test_ad3243-bread-and-fred",
+					"availability": 0
+				},
+				{
+					"id": "59471896999532748",
+					"platform_id": "xboxone",
+					"external_id": "2091426729",
+					"release_per_platform_id": "xboxone_2091426729",
+					"availability": 0
+				},
+				{
+					"id": "59478203452869349",
+					"platform_id": "humble",
+					"external_id": "breadfred_row_choice_steam",
+					"release_per_platform_id": "humble_breadfred_row_choice_steam",
+					"availability": 0
+				},
+				{
+					"id": "59521029132676376",
+					"platform_id": "humble",
+					"external_id": "breadfred_me_choice_steam",
+					"release_per_platform_id": "humble_breadfred_me_choice_steam",
+					"availability": 0
+				},
+				{
+					"id": "59574031180796195",
+					"platform_id": "humble",
+					"external_id": "breadfred_sea_choice_steam",
+					"release_per_platform_id": "humble_breadfred_sea_choice_steam",
+					"availability": 0
+				},
+				{
+					"id": "59759075948410740",
+					"platform_id": "humble",
+					"external_id": "breadfred_latam_choice_steam",
+					"release_per_platform_id": "humble_breadfred_latam_choice_steam",
+					"availability": 0
+				},
+				{
+					"id": "59863814714777215",
+					"platform_id": "psn",
+					"external_id": "PPSA28463_00",
+					"release_per_platform_id": "psn_PPSA28463_00",
+					"availability": 0
+				},
+				{
+					"id": "59863846157601094",
+					"platform_id": "psn",
+					"external_id": "CUSA53453_00",
+					"release_per_platform_id": "psn_CUSA53453_00",
+					"availability": 0
+				},
+				{
+					"id": "55531519240575660",
+					"platform_id": "generic",
+					"external_id": "55531519240575660",
+					"release_per_platform_id": "generic_55531519240575660",
+					"availability": 1
+				}
+			],
+			"title": {
+				"*": "Bread & Fred",
+				"en-US": "Bread & Fred"
+			},
+			"sorting_title": {
+				"*": "Bread and Fred",
+				"en-US": "Bread and Fred"
+			},
+			"type": "game",
+			"developers_ids": [
+				"55534421073963792"
+			],
+			"developers": [
+				{
+					"id": "55534421073963792",
+					"name": "SandCastles Studio",
+					"slug": "sandcastles-studio"
+				}
+			],
+			"publishers_ids": [
+				"54530532764905769"
+			],
+			"publishers": [
+				{
+					"id": "54530532764905769",
+					"name": "Apogee Entertainment",
+					"slug": "apogee-entertainment"
+				}
+			],
+			"genres_ids": [
+				"51121492616405278",
+				"51141224662579279"
+			],
+			"genres": [
+				{
+					"id": "51121492616405278",
+					"name": {
+						"*": "Indie",
+						"en-US": "Indie"
+					},
+					"slug": "indie"
+				},
+				{
+					"id": "51141224662579279",
+					"name": {
+						"*": "Platform",
+						"en-US": "Platform"
+					},
+					"slug": "platform"
+				}
+			],
+			"themes_ids": [
+				"51071842231533391",
+				"51141226196252910"
+			],
+			"themes": [
+				{
+					"id": "51071842231533391",
+					"name": {
+						"*": "Action",
+						"en-US": "Action"
+					},
+					"slug": "action"
+				},
+				{
+					"id": "51141226196252910",
+					"name": {
+						"*": "Party",
+						"en-US": "Party"
+					},
+					"slug": "party"
+				}
+			],
+			"screenshots": [
+				{
+					"url_format": "https://images.gog.com/a04a5df0d34360b90fd6106c4e9eacd32a44a429321d6feeea7a0f3679af19f4{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/fd7b24c62383f0d6cbb5973c68f609b62ef673a9f25a5eae176f3be552debb2a{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/4fa500930569721ef7729637539dd89d3e07adf2e95a00b228721697d520c0f3{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/09cca3f81a165427ef5c2acef6f4eac51c6a14231cde0f4759b7a66386b389f3{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/7d0041632fa037d5904a78dd3ca3dc04c94735dc8abeff3cfade076d2901cbde{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/3008c39041d5fff1a4d22a382086da4eb81daf73382bac9f89188d02f49cd4fb{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/1b33713a066a1305f1cde92dc2c5440a21cd5f5ba9c1ad8bc70e9c739e0eaf01{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/7cbf3f8a4615128d32ab30925d4b1ea4889bcb59af65855c7c197aecdd22f7d7{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/ab490623a023efedcb82c7d1cb4371d15ea43d645f26e40dc26b7c61501a8abf{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"videos": [
+				{
+					"provider": "youtube",
+					"video_id": "21cNbNTmDsY",
+					"thumbnail_id": "21cNbNTmDsY",
+					"name": "Trailer"
+				}
+			],
+			"artworks": [
+				{
+					"url_format": "https://images.gog.com/18022905f9aa031577ed5a10bf72c2d284db9d400da30b2d18ae06028d400176{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"summary": {
+				"*": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
+				"en-US": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain."
+			},
+			"visible_in_library": true,
+			"aggregated_rating": null,
+			"game_modes": [
+				{
+					"id": "53051895165351137",
+					"name": "Single player",
+					"slug": "single-player"
+				},
+				{
+					"id": "53051898010278634",
+					"name": "Co-operative",
+					"slug": "co-operative"
+				}
+			],
+			"horizontal_artwork": {
+				"url_format": "https://images.gog.com/1b60be1e95b6834a2d305d28555faa8aebfb0b0cdc04cd4419dfaaa6223f1f6b{formatter}.{ext}?namespace=gamesdb"
+			},
+			"background": {
+				"url_format": "https://images.gog.com/1b60be1e95b6834a2d305d28555faa8aebfb0b0cdc04cd4419dfaaa6223f1f6b{formatter}.{ext}?namespace=gamesdb"
+			},
+			"vertical_cover": {
+				"url_format": "https://images.gog.com/fdc605f6a65dfa50143b6ae481f4b5c832e6dc24c98aac7f3729c576af8ce07a{formatter}.{ext}?namespace=gamesdb"
+			},
+			"cover": {
+				"url_format": "https://images.gog.com/fdc605f6a65dfa50143b6ae481f4b5c832e6dc24c98aac7f3729c576af8ce07a{formatter}.{ext}?namespace=gamesdb"
+			},
+			"logo": {
+				"url_format": "https://images.gog.com/3678bb68387c80801f3ef3a6a7f4cc290c288622eb10476f5df1a18a5226138f{formatter}.{ext}?namespace=gamesdb"
+			},
+			"square_icon": {
+				"url_format": "https://images.gog.com/b48aa18df4d66846b756689624f20eadb30f8bc888f848c393c2c37f135cd911{formatter}.{ext}?namespace=gamesdb"
+			},
+			"global_popularity_all_time": 0,
+			"global_popularity_current": 0,
+			"slug": "bread-fred-2023"
+		},
+		"title": {
+			"*": "Bread and Fred",
+			"en-US": "Bread & Fred"
+		},
+		"sorting_title": {
+			"*": "Bread and Fred",
+			"en-US": "Bread and Fred"
+		},
+		"type": "game",
+		"summary": {
+			"*": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
+			"en-US": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain."
+		},
+		"videos": [],
+		"game_modes": [
+			{
+				"id": "53051895165351137",
+				"name": "Single player",
+				"slug": "single-player"
+			},
+			{
+				"id": "53051898010278634",
+				"name": "Co-operative",
+				"slug": "co-operative"
+			}
+		],
+		"logo": {
+			"url_format": "https://images.gog.com/3678bb68387c80801f3ef3a6a7f4cc290c288622eb10476f5df1a18a5226138f{formatter}.{ext}?namespace=gamesdb"
+		},
+		"etag": "W/\"85f1aefad47db2603e49ba098bbcd66e\""
 	}
 }
