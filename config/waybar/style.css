@@ -142,3 +142,23 @@ button:hover {
     padding-left: 6px;
     padding-right: 6px;
 }
+
+#custom-claude {
+    color: @peach;
+    border-bottom: 2px solid @peach;
+    margin: 2px 4px;
+    padding: 0 4px;
+}
+#custom-claude.warning { color: @yellow; border-bottom-color: @yellow; }
+#custom-claude.critical { color: @red; border-bottom-color: @red; }
+
+#custom-swaync {
+    color: @mauve;
+    border-bottom: 2px solid @mauve;
+    margin: 2px 4px;
+    padding: 0 6px 0 4px;
+    font-family: "Nimbus Sans", "Symbols Nerd Font Mono";
+}
+#custom-swaync.notification { color: @pink; border-bottom-color: @pink; }
+#custom-swaync.dnd-none,
+#custom-swaync.dnd-notification { color: @overlay1; border-bottom-color: @overlay1; }

@@ -1,0 +1,195 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "right",
+  "positionY": "top",
+  "layer": "overlay",
+  "control-center-layer": "top",
+  "cssPriority": "user",
+  "control-center-margin-top": 8,
+  "control-center-margin-bottom": 8,
+  "control-center-margin-right": 8,
+  "control-center-margin-left": 0,
+  "control-center-width": 440,
+  "fit-to-screen": true,
+  "notification-window-width": 400,
+  "notification-icon-size": 48,
+  "notification-body-image-height": 100,
+  "notification-body-image-width": 200,
+  "notification-grouping": false,
+  "relative-timestamps": true,
+  "timeout": 10,
+  "timeout-low": 5,
+  "timeout-critical": 0,
+  "keyboard-shortcuts": true,
+  "image-visibility": "when-available",
+  "transition-time": 200,
+  "hide-on-clear": false,
+  "hide-on-action": true,
+  "script-fail-notify": true,
+  "text-empty": "All caught up",
+  "widgets": [
+    "menubar",
+    "buttons-grid",
+    "volume",
+    "buttons-grid#output",
+    "backlight",
+    "buttons-grid#media",
+    "mpris",
+    "slider#wavebar",
+    "title",
+    "dnd",
+    "notifications",
+    "buttons-grid#clearfab"
+  ],
+  "widget-config": {
+    "menubar": {
+      "menu#power": {
+        "label": "󰐥  Power",
+        "position": "right",
+        "actions": [
+          {
+            "label": "󰒲  Suspend",
+            "command": "systemctl suspend"
+          },
+          {
+            "label": "󰍃  Log out",
+            "command": "hyprctl dispatch 'hl.dsp.exit()'"
+          },
+          {
+            "label": "󰜉  Restart",
+            "command": "systemctl reboot"
+          },
+          {
+            "label": "󰐥  Shut down",
+            "command": "systemctl poweroff"
+          }
+        ]
+      }
+    },
+    "buttons-grid": {
+      "buttons-per-row": 6,
+      "actions": [
+        {
+          "label": "󰖩",
+          "type": "toggle",
+          "command": "/home/deepanshu/.config/swaync/toggle.sh wifi set",
+          "update-command": "/home/deepanshu/.config/swaync/toggle.sh wifi get"
+        },
+        {
+          "label": "󰂯",
+          "type": "toggle",
+          "command": "/home/deepanshu/.config/swaync/toggle.sh bt set",
+          "update-command": "/home/deepanshu/.config/swaync/toggle.sh bt get"
+        },
+        {
+          "label": "󰖁",
+          "type": "toggle",
+          "command": "/home/deepanshu/.config/swaync/toggle.sh sink set",
+          "update-command": "/home/deepanshu/.config/swaync/toggle.sh sink get"
+        },
+        {
+          "label": "󰍭",
+          "type": "toggle",
+          "command": "/home/deepanshu/.config/swaync/toggle.sh mic set",
+          "update-command": "/home/deepanshu/.config/swaync/toggle.sh mic get"
+        },
+        {
+          "label": "󰹑",
+          "command": "sh -c 'swaync-client -cp; sleep 0.5; hyprshot -m region -o \"$HOME/Pictures/Screenshots\"'"
+        },
+        {
+          "label": "󰌾",
+          "command": "sh -c 'swaync-client -cp; sleep 0.3; pidof hyprlock || hyprlock'"
+        }
+      ]
+    },
+    "volume": {
+      "label": "󰕾"
+    },
+    "backlight": {
+      "label": "󰃠",
+      "device": "intel_backlight"
+    },
+    "mpris": {
+      "autohide": true
+    },
+    "title": {
+      "text": "Notifications",
+      "clear-all-button": false,
+      "button-text": "Clear"
+    },
+    "dnd": {
+      "text": "Do Not Disturb"
+    },
+    "notifications": {
+      "vexpand": true
+    },
+    "buttons-grid#clearfab": {
+      "buttons-per-row": 1,
+      "actions": [
+        {
+          "label": "󰎟  Clear all",
+          "command": "swaync-client -C -sw"
+        }
+      ]
+    },
+    "buttons-grid#media": {
+      "buttons-per-row": 5,
+      "actions": [
+        {
+          "label": "󰒮",
+          "command": "playerctl previous"
+        },
+        {
+          "label": "󰑟",
+          "command": "playerctl position 10-"
+        },
+        {
+          "label": "󰐎",
+          "command": "playerctl play-pause"
+        },
+        {
+          "label": "󰈑",
+          "command": "playerctl position 10+"
+        },
+        {
+          "label": "󰒭",
+          "command": "playerctl next"
+        }
+      ]
+    },
+    "slider#wavebar": {
+      "label": "",
+      "cmd_getter": "/home/deepanshu/.config/swaync/wavebar.py get",
+      "cmd_setter": "sh -c '/home/deepanshu/.config/swaync/wavebar.py seek $value'",
+      "min": 0,
+      "max": 1000,
+      "min_limit": 0,
+      "max_limit": 1000,
+      "value_scale": 0
+    },
+    "buttons-grid#output": {
+      "buttons-per-row": 3,
+      "actions": [
+        {
+          "label": "󰓃  Speakers",
+          "type": "toggle",
+          "command": "sh -c 'swaync-client -cp; /home/deepanshu/.config/swaync/audio-output.sh speakers'",
+          "update-command": "/home/deepanshu/.config/swaync/audio-output.sh is speakers"
+        },
+        {
+          "label": "󰋋  Headphones",
+          "type": "toggle",
+          "command": "sh -c 'swaync-client -cp; /home/deepanshu/.config/swaync/audio-output.sh headphones'",
+          "update-command": "/home/deepanshu/.config/swaync/audio-output.sh is headphones"
+        },
+        {
+          "label": "󰍹  Monitor",
+          "type": "toggle",
+          "command": "sh -c 'swaync-client -cp; /home/deepanshu/.config/swaync/audio-output.sh monitor'",
+          "update-command": "/home/deepanshu/.config/swaync/audio-output.sh is monitor"
+        }
+      ]
+    }
+  }
+}

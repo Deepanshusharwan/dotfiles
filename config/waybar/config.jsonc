@@ -2,7 +2,7 @@
   "position": "top",
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["hyprland/window"],
-  "modules-right": ["custom/swaync","network", "cpu","memory","temperature","pulseaudio","backlight", "battery", "clock","tray"],
+  "modules-right": ["custom/claude","network", "cpu","memory","temperature","pulseaudio","backlight", "custom/swaync", "battery", "clock","tray"],
   "clock": {
     "format": "<span foreground='#f5c2e7'></span>{:%a %d %H:%M}",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
@@ -56,13 +56,29 @@
         // "icon-size": 21,
         "spacing": 10
   },
+  "custom/claude": {
+      "exec": "/home/deepanshu/.config/waybar/claude_usage.py waybar",
+      "return-type": "json",
+      "interval": 30,
+      "on-click": "kitty --class claude-usage -o background_opacity=0.96 -o window_padding_width=14 --title 'Claude usage' -e /home/deepanshu/.config/waybar/claude_usage.py details"
+  },
   "custom/swaync":{
-      "format": "●", // bell icon
-  "tooltip": false,
-  "on-click": "swaync-client -t",   // toggle notification center
-  "on-click-right": "swaync-client -d", // dismiss all
-  "interval": 1,
-  "exec": "swaync-client -D", // checks if any unread notifications
+      "format": "<span size='13000'>{icon}</span>{text}", // sliders icon, followed by the number of notifications
+      "format-icons": {
+          "none": "󰘮",
+          "notification": "󰘮",
+          "dnd-none": "󰘮",
+          "dnd-notification": "󰘮",
+          "inhibited-none": "󰘮",
+          "inhibited-notification": "󰘮",
+          "dnd-inhibited-none": "󰘮",
+          "dnd-inhibited-notification": "󰘮"
+      },
+      "return-type": "json",
+      "tooltip": false,
+      "on-click": "swaync-client -t -sw",         // toggle notification center
+      "on-click-right": "swaync-client -d -sw",   // toggle do not disturb
+      "exec": "swaync-client -swb | jq -c --unbuffered 'if .text == \"0\" then .text = \"\" else .text = \"  \" + .text end'"
   },
   "backlight": {
         "device": "acpi_video1",

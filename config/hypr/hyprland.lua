@@ -98,6 +98,7 @@ local notes = "OBSIDIAN_USE_WAYLAND=1 obsidian -enable-features=UseOzonePlatform
 hl.on("hyprland.start", function()
     hl.exec_cmd("waybar")
     hl.exec_cmd("swaync & hypridle")
+    hl.exec_cmd(os.getenv("HOME") .. "/.config/swaync/wavebar.py") -- squiggly media progress bar
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("kdeconnectd")
     hl.exec_cmd("waypaper --wallpaper ~/Pictures/wallpaper/backiee-121292-landscape.jpg")
@@ -293,6 +294,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(notes))
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("swaync-client -t -sw")) -- notification centre
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + ALT + space", hl.dsp.exec_cmd(menuAnother))
 hl.bind(mainMod .. " + SHIFT + space", hl.dsp.exec_cmd(menuWofi))
@@ -320,6 +322,34 @@ hl.bind("ALT + Tab", hl.dsp.exec_cmd("/home/deepanshu/scripts/alt_swticher.sh"))
 hl.bind("ALT + SHIFT + Tab", hl.dsp.window.cycle_next({ next = false })) --cycles to the previous app
 hl.bind("ALT + SHIFT + Tab", hl.dsp.window.alter_zorder({ mode = "top" }))
 
+-- While V or B is held (see "Volume" below), up/down keys adjust that instead
+local steps = {
+    volume = {
+        up   = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+",
+        down = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+    },
+    brightness = {
+        up   = "brightnessctl set 5%+",
+        down = "brightnessctl -n1 set 5%-", -- -n1 stops it going fully black
+    },
+}
+-- Asks Hyprland whether the key is down right now, so a missed release can't leave a mode stuck
+local function held_mode()
+    if hl.is_key_down("v") or hl.is_key_down("V") then return "volume" end
+    if hl.is_key_down("b") or hl.is_key_down("B") then return "brightness" end
+end
+local function adjust(direction)
+    return function()
+        local mode = held_mode()
+        if mode then hl.dispatch(hl.dsp.exec_cmd(steps[mode][direction])) end
+    end
+end
+local function unless_held(action)
+    return function()
+        if not held_mode() then hl.dispatch(action) end
+    end
+end
+
 -- Switch workspaces with mainMod + [0-9]
 hl.bind(mainMod .. " + 1", hl.dsp.focus({ workspace = 1 }))
 hl.bind(mainMod .. " + 2", hl.dsp.focus({ workspace = 2 }))
@@ -333,10 +363,10 @@ hl.bind(mainMod .. " + 9", hl.dsp.focus({ workspace = 9 }))
 hl.bind(mainMod .. " + 0", hl.dsp.focus({ workspace = 10 }))
 hl.bind(mainMod .. " + ALT + left",  hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + ALT + h",     hl.dsp.focus({ workspace = "e-1" }))
-hl.bind(mainMod .. " + ALT + j",     hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + ALT + j",     unless_held(hl.dsp.focus({ workspace = "e-1" })))
 hl.bind(mainMod .. " + ALT + right", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + ALT + l",     hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + ALT + k",     hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + ALT + k",     unless_held(hl.dsp.focus({ workspace = "e+1" })))
 
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 hl.bind(mainMod .. " + SHIFT + 1", hl.dsp.window.move({ workspace = 1 }))
@@ -376,6 +406,11 @@ hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+-- tells the media progress bar (swaync/wavebar.py) that a drag has ended; clicks still reach apps
+hl.bind("mouse:272", function()
+    local f = io.open(os.getenv("XDG_RUNTIME_DIR") .. "/wavebar-release", "w")
+    if f then f:write("1") f:close() end
+end, { release = true, non_consuming = true })
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind("XF86AudioRaiseVolume",          hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"),    { locked = true, repeating = true })
@@ -386,23 +421,41 @@ hl.bind("XF86MonBrightnessDown",         hl.dsp.exec_cmd("brightnessctl s 1%-"),
 hl.bind("SHIFT + XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl s 10%-"),                         { locked = true, repeating = true })
 hl.bind("SHIFT + XF86MonBrightnessUp",   hl.dsp.exec_cmd("brightnessctl s 10%+"),                         { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessUp",           hl.dsp.exec_cmd("brightnessctl s 1%+"),                          { locked = true, repeating = true })
+-- Volume: hold mainMod + ALT + V, then use k/up or j/down
+-- Brightness: hold mainMod + ALT + B, then use k/up or j/down
+-- (J/K also switch workspaces, see above, when neither V nor B is held)
+-- these two only stop the key combination from reaching the focused app
+hl.bind(mainMod .. " + ALT + V", function() end)
+hl.bind(mainMod .. " + ALT + B", function() end)
+hl.bind(mainMod .. " + ALT + k",    adjust("up"),   { repeating = true })
+hl.bind(mainMod .. " + ALT + j",    adjust("down"), { repeating = true })
+hl.bind(mainMod .. " + ALT + up",   adjust("up"),   { repeating = true })
+hl.bind(mainMod .. " + ALT + down", adjust("down"), { repeating = true })
+-- hold V, then M to mute or unmute the speaker
+hl.bind(mainMod .. " + ALT + M", function()
+    if held_mode() == "volume" then hl.dispatch(hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle")) end
+end)
 
 -- Requires playerctl
 hl.bind("XF86AudioNext",  hl.dsp.exec_cmd("playerctl next"),       { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
+-- The same controls from the main keyboard
+hl.bind(mainMod .. " + ALT + period", hl.dsp.exec_cmd("playerctl next"),       { locked = true })
+hl.bind(mainMod .. " + ALT + comma",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
+hl.bind(mainMod .. " + ALT + slash",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 
 -- Waybar
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("killall -SIGUSR1 waybar"))
 
 -- Screenshots
-hl.bind("Print",             hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
-hl.bind("SHIFT + mouse:273", hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
-hl.bind("SHIFT + Print",     hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
-hl.bind("SHIFT + mouse:272", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
-hl.bind("SHIFT + mouse:274", hl.dsp.exec_cmd("hyprshot -m window -o ~/Pictures/Screenshots"))
-hl.bind("ALT + Print",       hl.dsp.exec_cmd("hyprshot -m window -o ~/Pictures/Screenshots"))
+-- hl.bind("Print",             hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
+-- hl.bind("SHIFT + mouse:273", hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
+-- hl.bind("SHIFT + Print",     hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
+-- hl.bind("SHIFT + mouse:272", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
+-- hl.bind("SHIFT + mouse:274", hl.dsp.exec_cmd("hyprshot -m window -o ~/Pictures/Screenshots"))
+-- hl.bind("ALT + Print",       hl.dsp.exec_cmd("hyprshot -m window -o ~/Pictures/Screenshots"))
 
 --############################
 --## WINDOWS AND WORKSPACES ###
@@ -440,3 +493,10 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")   -- for Qt apps
 -- The old config had `wayland { force_zero_scaling = true }`, which never took effect
 -- (the option belongs to `xwayland`). Uncomment to actually enable it:
 -- hl.config({ xwayland = { force_zero_scaling = true } })
+
+-- Blur behind the notification centre and notification popups (swaync)
+hl.layer_rule({ match = { namespace = "^swaync-control-center$" }, blur = true, ignore_alpha = 0.5 })
+hl.layer_rule({ match = { namespace = "^swaync-notification-window$" }, blur = true, ignore_alpha = 0.5 })
+
+-- Claude usage window, opened from Waybar
+hl.window_rule({ name = "claude-usage", match = { class = "^claude-usage$" }, float = true, size = { 720, 820 }, center = true })

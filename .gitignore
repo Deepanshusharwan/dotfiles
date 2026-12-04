@@ -1,0 +1,23 @@
+config/heroic/
+config/obsidian*/
+config/MongoDB Compass/
+config/gh/
+config/gsconnect/
+config/kdeconnect/
+config/Electron/
+config/yarn/
+config/libreoffice/
+config/Google/
+config/.wrangler/
+config/evolution/
+config/pulse/
+config/go/
+config/LanguageTool/
+config/Slack/
+config/slack/
+config/chromium/
+config/google-chrom*/
+config/Code*/
+**/Cookies*
+**/Login Data*
+*.pem

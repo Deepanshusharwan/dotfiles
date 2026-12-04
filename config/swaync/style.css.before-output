@@ -1,0 +1,350 @@
+/* Catppuccin Mocha, matching Waybar. Built on top of the stock stylesheet. */
+@import url("/etc/xdg/swaync/style.css");
+@import url("../waybar/mocha.css");
+@import url("file:///home/deepanshu/.cache/swaync-wavebar/wavebar.css");   /* written by wavebar.py */
+
+:root {
+  --cc-bg: alpha(@crust, 0.92);
+  --noti-border-color: @surface0;
+  --noti-bg: 30, 30, 46;          /* base */
+  --noti-bg-alpha: 0.95;
+  --noti-bg-darker: @mantle;
+  --noti-bg-hover: @surface0;
+  --noti-bg-focus: alpha(@surface0, 0.5);
+  --noti-close-bg: @surface1;
+  --noti-close-bg-hover: @red;
+  --text-color: @text;
+  --text-color-disabled: @overlay0;
+  --bg-selected: @mauve;
+  --border: 1px solid @surface0;
+  --border-radius: 10px;
+  --notification-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --font-size-summary: 14px;
+  --font-size-body: 13px;
+  --widget-volume-row-icon-size: 20px;
+  --mpris-album-art-icon-size: 110px;
+}
+
+* {
+  font-family: "Nimbus Sans", "Symbols Nerd Font";
+}
+
+/* ---------- panel ---------- */
+.control-center {
+  border: 1px solid @surface1;
+  border-radius: 14px;
+  padding: 6px;
+}
+
+.widget {
+  margin: 4px 6px;
+  padding: 8px;
+}
+
+/* ---------- power menu ---------- */
+.widget-menubar { padding: 0; }
+
+.widget-menubar > .menu-button-bar > .end { margin-right: 0; }
+
+.widget-menubar button {
+  background: @base;
+  color: @text;
+  border: 1px solid @surface0;
+  box-shadow: none;
+  padding: 6px 14px;
+  font-weight: bold;
+}
+
+.widget-menubar > .menu-button-bar button:hover,
+.widget-menubar > .menu-button-bar button:checked {
+  color: @red;
+  border-color: @red;
+}
+
+.widget-menubar > revealer button:hover {
+  background: @surface0;
+  color: @mauve;
+}
+
+/* ---------- quick toggles ---------- */
+.widget-buttons-grid {
+  background: @base;
+  border: 1px solid @surface0;
+}
+
+.widget-buttons-grid flowboxchild { padding: 0; min-width: 0; }
+
+.widget-buttons-grid flowboxchild > button {
+  min-width: 0;
+  min-height: 40px;
+  margin: 0 2px;
+  padding: 0;
+  background: @surface0;
+  color: @text;
+  border: none;
+  box-shadow: none;
+  font-size: 18px;
+}
+
+.widget-buttons-grid flowboxchild > button:hover {
+  background: @surface1;
+  color: @mauve;
+}
+
+.widget-buttons-grid flowboxchild > button.toggle:checked,
+.widget-buttons-grid flowboxchild > button.toggle.active {
+  background: @mauve;
+  color: @crust;
+}
+
+/* ---------- sliders ---------- */
+.widget-volume,
+.widget-backlight {
+  background: @base;
+  border: 1px solid @surface0;
+  font-size: 18px;
+}
+
+.widget-volume { color: @blue; margin-bottom: 0; }
+.widget-backlight { color: @yellow; }
+
+.widget-volume scale trough,
+.widget-backlight scale trough {
+  min-height: 8px;
+  border-radius: 8px;
+  background: @surface0;
+}
+
+.widget-volume scale highlight { background: @blue; border-radius: 8px; }
+.widget-backlight scale highlight { background: @yellow; border-radius: 8px; }
+
+.widget-volume scale slider,
+.widget-backlight scale slider {
+  min-width: 14px;
+  min-height: 14px;
+  background: @text;
+  border: none;
+  box-shadow: none;
+}
+
+/* ---------- media ---------- */
+.widget-mpris .widget-mpris-player { margin: 4px 0; box-shadow: none; }
+.widget-mpris .widget-mpris-player .mpris-overlay { padding: 12px; }
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-title { font-size: 15px; }
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-subtitle { font-size: 13px; }
+
+/* ---------- title and do-not-disturb ---------- */
+.widget-title { margin-bottom: 0; }
+
+.widget-title > label {
+  font-size: 18px;
+  font-weight: bold;
+  color: @mauve;
+}
+
+.widget-title > button {
+  background: @surface0;
+  color: @text;
+  border: none;
+  box-shadow: none;
+  padding: 4px 14px;
+}
+
+.widget-title > button:hover { background: @red; color: @crust; }
+
+.widget-dnd { margin-top: 0; }
+.widget-dnd label { font-size: 13px; color: @subtext0; }
+.widget-dnd switch { background: @surface0; border: none; }
+.widget-dnd switch:checked { background: @mauve; }
+.widget-dnd switch slider { background: @text; }
+
+/* ---------- notifications ---------- */
+.notification-row .notification-background { padding: 4px 6px; }
+
+.notification-row .notification-background .notification {
+  border-left: 3px solid @mauve;
+}
+
+.notification-row .notification-background .notification.low { border-left-color: @teal; }
+
+.notification-row .notification-background .notification.critical {
+  border: 1px solid @red;
+  border-left-width: 3px;
+}
+
+.notification-row .notification-background .notification .notification-default-action {
+  padding: 10px;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .time {
+  font-size: 12px;
+  font-weight: normal;
+  color: @overlay1;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .body {
+  color: @subtext1;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content .image {
+  border-radius: 10px;
+}
+
+.notification-row .notification-background .notification .notification-action > button {
+  background: @surface0;
+  border: none;
+}
+
+.notification-row .notification-background .notification .notification-action > button:hover {
+  background: @surface1;
+  color: @mauve;
+}
+
+.notification-row .notification-background .notification progressbar highlight {
+  background: @mauve;
+}
+
+.control-center .control-center-list-placeholder { color: @overlay1; opacity: 1; }
+
+/* ---------- shapes ---------- */
+/* One system: panel 22px, cards 18px, every control fully round. */
+.control-center { border-radius: 22px; padding: 8px; }
+
+.widget-buttons-grid,
+.widget-volume,
+.widget-backlight { border-radius: 18px; }
+
+/* round quick toggles */
+.widget-buttons-grid { padding: 10px 4px; }
+.widget-buttons-grid flowboxchild > button {
+  min-width: 48px;
+  min-height: 48px;
+  margin: 0 8px;
+  padding: 0;
+  border-radius: 999px;
+}
+
+/* pill sliders */
+.widget-volume,
+.widget-backlight { padding: 6px 12px; }
+.widget-volume scale trough,
+.widget-backlight scale trough { min-height: 14px; border-radius: 999px; }
+.widget-volume scale highlight,
+.widget-backlight scale highlight { min-height: 14px; border-radius: 999px; }
+.widget-volume scale slider,
+.widget-backlight scale slider {
+  min-width: 18px;
+  min-height: 18px;
+  margin: -2px;
+  border-radius: 999px;
+}
+
+/* pill buttons */
+.widget-menubar button,
+.widget-title > button,
+.widget-dnd switch,
+.widget-dnd switch slider,
+.notification-row .notification-background .notification .notification-action > button { border-radius: 999px; }
+
+.close-button { border-radius: 999px; }
+
+/* notification cards: even outline in the urgency colour, no side stripe */
+.notification-row,
+.notification-row:focus,
+.notification-row .notification-background,
+.notification-group,
+.notification-group:focus { border-radius: 18px; background: transparent; }
+
+.notification-row .notification-background .notification {
+  border-radius: 18px;
+  border: 1px solid alpha(@mauve, 0.35);
+}
+.notification-row .notification-background .notification.low { border-color: alpha(@teal, 0.35); }
+.notification-row .notification-background .notification.critical { border: 1px solid @red; }
+.notification-row:focus .notification-background .notification { border-color: @mauve; }
+
+.notification-row .notification-background .notification .notification-default-action { border-radius: 18px; padding: 12px; }
+.notification-row .notification-background .notification .notification-default-action:not(:only-child) {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.notification-row .notification-background .notification .notification-default-action .notification-content .image { border-radius: 14px; }
+
+.widget-mpris .widget-mpris-player,
+.widget-mpris .widget-mpris-player .mpris-overlay,
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-album-art { border-radius: 18px; }
+
+.widget-menubar > .menu-button-bar > .widget-menubar-container button,
+.widget-menubar > revealer button { border-radius: 999px; padding: 6px 16px; }
+
+.notification-group .notification-group-headers .notification-group-header { font-size: 14px; font-weight: bold; }
+.notification-group .notification-group-headers .notification-group-icon { -gtk-icon-size: 20px; }
+
+/* ---------- floating "Clear all" button ---------- */
+/* The negative top margin lifts it over the bottom of the notification list. */
+.widget-buttons-grid.clearfab {
+  margin: -76px 18px 8px 18px;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+.widget-buttons-grid.clearfab flowboxchild > button {
+  min-height: 56px;
+  margin: 0;
+  border-radius: 999px;
+  background: @mauve;
+  color: @crust;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+}
+.widget-buttons-grid.clearfab flowboxchild > button:hover { background: @red; color: @crust; }
+
+/* room to scroll the last notification clear of the button */
+.control-center .control-center-list { padding-bottom: 80px; }
+
+/* ---------- media controls ---------- */
+.widget-buttons-grid.media { padding: 8px 4px; border-radius: 999px; }
+.widget-buttons-grid.media flowboxchild > button {
+  min-height: 40px;
+  margin: 0 4px;
+  background: transparent;
+  color: @text;
+  font-size: 20px;
+}
+.widget-buttons-grid.media flowboxchild > button:hover { background: @surface0; color: @mauve; }
+.widget-buttons-grid.media flowboxchild:nth-child(3) > button { background: @mauve; color: @crust; }
+.widget-buttons-grid.media flowboxchild:nth-child(3) > button:hover { background: @pink; color: @crust; }
+
+/* ---------- media card with cover art ---------- */
+.widget-mpris .widget-mpris-player { background: @base; border: 1px solid @surface0; }
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-title,
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-subtitle { color: @text; text-shadow: 0 1px 4px black; }
+
+/* ---------- squiggly progress bar (drawn by wavebar.py) ---------- */
+/* An invisible slider on top of the drawing makes it draggable. */
+.widget-slider.wavebar { margin: 0; padding: 0; min-height: 0; background: transparent; border: none; }
+.widget-slider.wavebar label { font-size: 1px; margin: 0; padding: 0; }
+.widget-slider.wavebar scale { margin: 0; padding: 0; min-height: 0; }
+.widget-slider.wavebar scale trough { min-height: 0; background-color: transparent; border: none; box-shadow: none; }
+.widget-slider.wavebar scale highlight { background: transparent; border: none; box-shadow: none; }
+.widget-slider.wavebar scale slider {
+  min-width: 12px; min-height: 0; margin: 0;
+  background: transparent; border: none; box-shadow: none; outline: none;
+}
+
+/* while dragging, GTK's own slider takes over so the wave follows the pointer */
+.control-center .widget-slider.wavebar scale:active trough {
+  min-height: 24px;
+  background-image: linear-gradient(@surface1, @surface1);
+  background-size: 100% 4px; background-position: center; background-repeat: no-repeat;
+}
+.control-center .widget-slider.wavebar scale:active highlight {
+  min-height: 24px;
+  background-image: url("file:///home/deepanshu/.cache/swaync-wavebar/tile.svg");
+  background-size: 22px 24px; background-repeat: repeat-x;
+}
+.control-center .widget-slider.wavebar scale:active slider {
+  min-width: 12px; min-height: 18px; margin: 3px 0;
+  background: @mauve; border-radius: 999px;
+}
