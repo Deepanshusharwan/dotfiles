@@ -21,3 +21,10 @@ config/Code*/
 **/Cookies*
 **/Login Data*
 *.pem
+config/lgogdownloader/
+config/clerk/
+config/configstore/
+config/connections.db
+config/balenaEtcher/
+config/zoom*
+config/obs-studio/plugin_config/obs-websocket/

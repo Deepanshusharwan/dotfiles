@@ -11,7 +11,7 @@ repo_path="$HOME/github_repos/my_repositories/dotfiles"
 
 # so first lets backup the config directory with the rsync
 echo "Setting up the rsync to backup everything to dotfiles/config"
-rsync -avh --progress --delete --exclude={'chromium','gcloud','Code*','VirtualBox','Slack','slack','pritunl','QtProject*','dconf','obsidian*','google-chrom*','JetBrains','BraveSoftwar*','/heroic','/MongoDB Compass','/gh','/gsconnect','/kdeconnect','/Electron','/yarn','/libreoffice','/Google','/.wrangler','/evolution','/pulse','/go','/LanguageTool','Cookies*','Login Data*','*.pem'} "$HOME/.config/." "$repo_path/config/"
+rsync -avh --progress --delete --exclude={'chromium','gcloud','Code*','VirtualBox','Slack','slack','pritunl','QtProject*','dconf','obsidian*','google-chrom*','JetBrains','BraveSoftwar*','/heroic','/MongoDB Compass','/gh','/gsconnect','/kdeconnect','/Electron','/yarn','/libreoffice','/Google','/.wrangler','/evolution','/pulse','/go','/LanguageTool','/lgogdownloader','/clerk','/configstore','/connections.db','/balenaEtcher','/zoom*','/obs-studio/plugin_config/obs-websocket','Cookies*','Login Data*','*.pem'} "$HOME/.config/." "$repo_path/config/"
 
 # now we will backup everything in the bashrc
 echo ""
